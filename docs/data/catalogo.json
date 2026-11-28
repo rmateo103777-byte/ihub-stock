@@ -6,29 +6,9 @@
    "categoria": "iphone",
    "color": "DEEP PURPLE",
    "capacidad": "256GB",
-   "bateria": 77,
+   "bateria": 86,
    "sim": "eSIM",
    "precio": 599.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 14 PRO",
-   "categoria": "iphone",
-   "color": "SPACE BLACK",
-   "capacidad": "256GB",
-   "bateria": 78,
-   "sim": "eSIM",
-   "precio": 599.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 14 PRO",
-   "categoria": "iphone",
-   "color": "DEEP PURPLE",
-   "capacidad": "512GB",
-   "bateria": 72,
-   "sim": "eSIM",
-   "precio": 619.99
   },
   {
    "lista": "openbox",
@@ -116,7 +96,7 @@
    "categoria": "iphone",
    "color": "PINK",
    "capacidad": "256GB",
-   "bateria": 87,
+   "bateria": 89,
    "sim": "eSIM",
    "precio": 809.99
   },
@@ -196,7 +176,7 @@
    "categoria": "iphone",
    "color": "LAVENDER",
    "capacidad": "256GB",
-   "bateria": 99,
+   "bateria": 100,
    "sim": "eSIM",
    "precio": 885.0
   },
@@ -620,8 +600,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-11-27T21:49:59+00:00",
- "revisado": "2026-11-28T16:29:41+00:00",
+ "actualizado": "2026-11-28T17:26:48+00:00",
+ "revisado": "2026-11-28T17:26:48+00:00",
  "noticias": null,
  "ingresos": [
   {
