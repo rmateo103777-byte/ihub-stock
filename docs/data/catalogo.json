@@ -2,16 +2,6 @@
  "productos": [
   {
    "lista": "openbox",
-   "modelo": "IPHONE 14 PRO",
-   "categoria": "iphone",
-   "color": "SPACE BLACK",
-   "capacidad": "128GB",
-   "bateria": 85,
-   "sim": "eSIM",
-   "precio": 579.99
-  },
-  {
-   "lista": "openbox",
    "modelo": "IPHONE 15",
    "categoria": "iphone",
    "color": "BLACK",
@@ -162,16 +152,6 @@
   },
   {
    "lista": "openbox",
-   "modelo": "IPHONE 17 PRO",
-   "categoria": "iphone",
-   "color": "SILVER",
-   "capacidad": "256GB",
-   "bateria": 90,
-   "sim": "eSIM",
-   "precio": 1119.99
-  },
-  {
-   "lista": "openbox",
    "modelo": "IPHONE 17E",
    "categoria": "iphone",
    "color": "SOFT PINK",
@@ -265,17 +245,6 @@
    "bateria": 100,
    "sim": "",
    "precio": 1009.99,
-   "grupo": "android_alta"
-  },
-  {
-   "lista": "nuevos",
-   "modelo": "XIAOMI 17T 12RAM",
-   "categoria": "android",
-   "color": "OPAL WHITE",
-   "capacidad": "512GB",
-   "bateria": 100,
-   "sim": "",
-   "precio": 669.99,
    "grupo": "android_alta"
   },
   {
@@ -569,14 +538,10 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-11-28T18:23:39+00:00",
- "revisado": "2026-11-28T18:23:39+00:00",
+ "actualizado": "2026-11-28T19:33:49+00:00",
+ "revisado": "2026-11-28T19:33:49+00:00",
  "noticias": null,
  "ingresos": [
-  {
-   "clave": "openbox|IPHONE 14 PRO|SPACE BLACK|128GB",
-   "desde": "2026-11-28T18:23:39+00:00"
-  },
   {
    "clave": "nuevos|IPHONE 17|LAVENDER|256GB",
    "desde": "2026-11-26T21:47:48+00:00"
