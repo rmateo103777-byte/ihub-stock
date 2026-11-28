@@ -4,11 +4,11 @@
    "lista": "openbox",
    "modelo": "IPHONE 14 PRO",
    "categoria": "iphone",
-   "color": "DEEP PURPLE",
-   "capacidad": "256GB",
-   "bateria": 86,
+   "color": "SPACE BLACK",
+   "capacidad": "128GB",
+   "bateria": 85,
    "sim": "eSIM",
-   "precio": 599.99
+   "precio": 579.99
   },
   {
    "lista": "openbox",
@@ -142,16 +142,6 @@
   },
   {
    "lista": "openbox",
-   "modelo": "IPHONE 16 PRO",
-   "categoria": "iphone",
-   "color": "DESERT TITANIUM",
-   "capacidad": "128GB",
-   "bateria": 92,
-   "sim": "eSIM",
-   "precio": 855.0
-  },
-  {
-   "lista": "openbox",
    "modelo": "IPHONE 17 AIR",
    "categoria": "iphone",
    "color": "LIGHT GOLD",
@@ -169,16 +159,6 @@
    "bateria": 91,
    "sim": "eSIM",
    "precio": 919.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 17",
-   "categoria": "iphone",
-   "color": "LAVENDER",
-   "capacidad": "256GB",
-   "bateria": 100,
-   "sim": "eSIM",
-   "precio": 885.0
   },
   {
    "lista": "openbox",
@@ -285,17 +265,6 @@
    "bateria": 100,
    "sim": "",
    "precio": 1009.99,
-   "grupo": "android_alta"
-  },
-  {
-   "lista": "nuevos",
-   "modelo": "SAMSUNG GALAXY S26 ULTRA",
-   "categoria": "android",
-   "color": "BLACK",
-   "capacidad": "512GB",
-   "bateria": 100,
-   "sim": "",
-   "precio": 1269.99,
    "grupo": "android_alta"
   },
   {
@@ -600,16 +569,16 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-11-28T17:26:48+00:00",
- "revisado": "2026-11-28T17:26:48+00:00",
+ "actualizado": "2026-11-28T18:23:39+00:00",
+ "revisado": "2026-11-28T18:23:39+00:00",
  "noticias": null,
  "ingresos": [
   {
-   "clave": "nuevos|IPHONE 17|LAVENDER|256GB",
-   "desde": "2026-11-26T21:47:48+00:00"
+   "clave": "openbox|IPHONE 14 PRO|SPACE BLACK|128GB",
+   "desde": "2026-11-28T18:23:39+00:00"
   },
   {
-   "clave": "nuevos|SAMSUNG GALAXY S26 ULTRA|BLACK|512GB",
+   "clave": "nuevos|IPHONE 17|LAVENDER|256GB",
    "desde": "2026-11-26T21:47:48+00:00"
   },
   {
