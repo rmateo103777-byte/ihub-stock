@@ -1162,7 +1162,7 @@ function promo() {
 function ofertas() {
   const gs = ordenar(grupos(p => p.oferta));
   return `<div class="wrap"><div class="crumbs"><a href="#/">Inicio</a>›<b>Ofertas</b></div>
-    <div class="cat-head"><h1>Ofertas</h1><p>Precios especiales por tiempo limitado${gs[0]?.hasta ? `, ${finTexto(gs[0].hasta)}` : ""}.</p>${reloj(gs[0]?.hasta)}</div>
+    <div class="cat-head"><h1>Ofertas</h1><p>Precios especiales por tiempo limitado${gs[0]?.hasta ? `, ${finTexto(gs[0].hasta)}` : ""}${/\.$/.test(finTexto(gs[0]?.hasta)) ? "" : "."}</p>${reloj(gs[0]?.hasta)}</div>
     ${gs.length ? `<div class="grid">${gs.map(tarjeta).join("")}</div>` : `<div class="empty">No hay ofertas activas ahora mismo.</div>`}<div style="height:70px"></div></div>`;
 }
 
