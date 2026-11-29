@@ -96,27 +96,7 @@
    "categoria": "iphone",
    "color": "BLACK",
    "capacidad": "128GB",
-   "bateria": 94,
-   "sim": "eSIM",
-   "precio": 755.0
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 16 PLUS",
-   "categoria": "iphone",
-   "color": "TEAL",
-   "capacidad": "128GB",
-   "bateria": 92,
-   "sim": "eSIM",
-   "precio": 755.0
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 16 PLUS",
-   "categoria": "iphone",
-   "color": "ULTRAMARINE",
-   "capacidad": "128GB",
-   "bateria": 90,
+   "bateria": 96,
    "sim": "eSIM",
    "precio": 755.0
   },
@@ -517,8 +497,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-11-28T23:22:10+00:00",
- "revisado": "2026-11-28T23:22:10+00:00",
+ "actualizado": "2026-11-29T00:21:38+00:00",
+ "revisado": "2026-11-29T00:21:38+00:00",
  "noticias": null,
  "ingresos": [
   {
