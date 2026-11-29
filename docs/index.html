@@ -860,9 +860,11 @@ $("form-registro").addEventListener("submit", e => {
 });
 
 /* ---------- Ofertas (se configuran en tienda/tienda.json; vencen solas) ---------- */
-const finDe = h => h ? Date.parse(h + "T23:59:59-05:00") : Infinity;
+var HORA_FIN = "";  // "hora_fin": "HH:MM" en tienda.json → las ofertas terminan a esa hora del día "hasta" (Ecuador)
+const finDe = h => h ? Date.parse(h + "T" + (HORA_FIN ? HORA_FIN + ":00" : "23:59:59") + "-05:00") : Infinity;
+const horaTexto = () => { if (!HORA_FIN) return ""; const [H, M] = HORA_FIN.split(":").map(Number); return ` a las ${H % 12 || 12}${M ? ":" + String(M).padStart(2, "0") : ""} ${H >= 12 ? "p. m." : "a. m."}`; };
 const DIAS = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"], MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
-function finTexto(h) { if (!h) return ""; const [y, m, d] = h.split("-").map(Number); const f = new Date(Date.UTC(y, m - 1, d)); return `hasta el ${DIAS[f.getUTCDay()]} ${d} de ${MESES[m - 1]}`; }
+function finTexto(h) { if (!h) return ""; const [y, m, d] = h.split("-").map(Number); const f = new Date(Date.UTC(y, m - 1, d)); return `hasta el ${DIAS[f.getUTCDay()]} ${d} de ${MESES[m - 1]}${horaTexto()}`; }
 function quedan(h) {
   const ms = finDe(h) - Date.now(); if (!isFinite(ms)) return ""; if (ms <= 0) return "Terminó";
   const d = Math.floor(ms / 864e5), hr = Math.floor(ms % 864e5 / 36e5), mi = Math.floor(ms % 36e5 / 6e4);
@@ -870,7 +872,7 @@ function quedan(h) {
 }
 async function leerOfertas() {
   try { const r = await fetch("tienda/tienda.json?t=" + Date.now(), { cache: "no-store" }); if (!r.ok) return [];
-    const cfg = await r.json(); CAMPANA = cfg.campana || "";
+    const cfg = await r.json(); CAMPANA = cfg.campana || ""; HORA_FIN = cfg.hora_fin || "";
     const hc = cfg.hero_campana; HERO = hc && Date.now() <= finDe(hc.hasta) ? { ...hc, fotos: (cfg.imagenes || {})[hc.destacado] || [] } : null;
     const now = Date.now(); return (cfg.ofertas || []).filter(o => now <= finDe(o.hasta) && (!o.desde || now >= Date.parse(o.desde + "T00:00:00-05:00")));
   } catch { return []; }
