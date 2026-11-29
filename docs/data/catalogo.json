@@ -158,7 +158,7 @@
    "categoria": "android",
    "color": "TITANIUM BLACK",
    "capacidad": "512GB",
-   "bateria": 97,
+   "bateria": 98,
    "sim": "",
    "precio": 919.99,
    "grupo": "android_alta"
@@ -172,17 +172,6 @@
    "bateria": 100,
    "sim": "Chip físico",
    "precio": 1059.99
-  },
-  {
-   "lista": "nuevos",
-   "modelo": "SAMSUNG GALAXY S25 ULTRA",
-   "categoria": "android",
-   "color": "TITANIUM BLACK",
-   "capacidad": "512GB",
-   "bateria": 100,
-   "sim": "",
-   "precio": 1009.99,
-   "grupo": "android_alta"
   },
   {
    "lista": "nuevos",
@@ -497,8 +486,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-11-29T00:21:38+00:00",
- "revisado": "2026-11-29T16:28:05+00:00",
+ "actualizado": "2026-11-29T17:26:36+00:00",
+ "revisado": "2026-11-29T17:26:36+00:00",
  "noticias": null,
  "ingresos": [
   {
