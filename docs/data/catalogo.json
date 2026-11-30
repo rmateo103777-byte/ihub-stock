@@ -54,16 +54,6 @@
    "lista": "openbox",
    "modelo": "IPHONE 16",
    "categoria": "iphone",
-   "color": "BLACK",
-   "capacidad": "256GB",
-   "bateria": 92,
-   "sim": "eSIM",
-   "precio": 809.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 16",
-   "categoria": "iphone",
    "color": "PINK",
    "capacidad": "256GB",
    "bateria": 89,
@@ -333,16 +323,6 @@
   },
   {
    "lista": "gadgets",
-   "modelo": "IPAD AIR M4 11\"",
-   "categoria": "ipad",
-   "color": "PURPLE",
-   "capacidad": "128GB",
-   "bateria": 100,
-   "sim": "",
-   "precio": 859.99
-  },
-  {
-   "lista": "gadgets",
    "modelo": "MACBOOK AIR M5 13\"",
    "categoria": "macbook",
    "color": "MIDNIGHT",
@@ -402,8 +382,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-11-30T20:24:07+00:00",
- "revisado": "2026-11-30T20:24:07+00:00",
+ "actualizado": "2026-11-30T21:32:57+00:00",
+ "revisado": "2026-11-30T21:32:57+00:00",
  "noticias": null,
  "ingresos": [
   {
