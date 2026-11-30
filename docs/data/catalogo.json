@@ -144,16 +144,6 @@
   },
   {
    "lista": "nuevos",
-   "modelo": "IPHONE 17",
-   "categoria": "iphone",
-   "color": "LAVENDER",
-   "capacidad": "256GB",
-   "bateria": 100,
-   "sim": "Chip físico",
-   "precio": 1059.99
-  },
-  {
-   "lista": "nuevos",
    "modelo": "SAMSUNG GALAXY S25 ULTRA",
    "categoria": "android",
    "color": "TITANIUM WHITESILVER",
@@ -412,14 +402,10 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-11-30T19:29:54+00:00",
- "revisado": "2026-11-30T19:29:54+00:00",
+ "actualizado": "2026-11-30T20:24:07+00:00",
+ "revisado": "2026-11-30T20:24:07+00:00",
  "noticias": null,
  "ingresos": [
-  {
-   "clave": "nuevos|IPHONE 17|LAVENDER|256GB",
-   "desde": "2026-11-26T21:47:48+00:00"
-  },
   {
    "clave": "gadgets|AIRPODS 5 GEN (WCC)|WHITE|",
    "desde": "2026-11-26T21:47:48+00:00"
