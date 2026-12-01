@@ -2,16 +2,6 @@
  "productos": [
   {
    "lista": "openbox",
-   "modelo": "IPHONE 15",
-   "categoria": "iphone",
-   "color": "BLACK",
-   "capacidad": "128GB",
-   "bateria": 88,
-   "sim": "eSIM",
-   "precio": 579.99
-  },
-  {
-   "lista": "openbox",
    "modelo": "IPHONE 16",
    "categoria": "iphone",
    "color": "BLACK",
@@ -292,6 +282,16 @@
   },
   {
    "lista": "gadgets",
+   "modelo": "DUALSENSE PS5 GALACTIC PURPLE V2",
+   "categoria": "palancas",
+   "color": "",
+   "capacidad": "",
+   "bateria": null,
+   "sim": "",
+   "precio": 104.99
+  },
+  {
+   "lista": "gadgets",
    "modelo": "IPAD A16 11VA GEN 11\"",
    "categoria": "ipad",
    "color": "BLUE",
@@ -371,13 +371,17 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-01T15:33:53+00:00",
- "revisado": "2026-12-01T15:33:53+00:00",
+ "actualizado": "2026-12-01T17:27:30+00:00",
+ "revisado": "2026-12-01T17:27:30+00:00",
  "noticias": null,
  "ingresos": [
   {
    "clave": "gadgets|AIRPODS 5 GEN (WCC)|WHITE|",
    "desde": "2026-11-26T21:47:48+00:00"
+  },
+  {
+   "clave": "gadgets|DUALSENSE PS5 GALACTIC PURPLE V2||",
+   "desde": "2026-12-01T17:27:30+00:00"
   }
  ]
 }
