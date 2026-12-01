@@ -793,5 +793,8 @@
     "etiqueta": "Precio más bajo: −$100",
     "hasta": "2026-11-30"
   },
-  "hora_fin": "14:00"
+  "hora_fin": "14:00",
+  "navidad": {
+    "hasta": "2026-12-31"
+  }
 }
