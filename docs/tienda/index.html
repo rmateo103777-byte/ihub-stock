@@ -370,6 +370,39 @@ img[data-nz].nz-raw { opacity: 1; }
 .of-clock::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--offer); animation: ofp 1.2s ease-in-out infinite; }
 @keyframes ofp { 50% { opacity: .25; } }
 .ofz { background: linear-gradient(120deg, #1A0610, #4A0A1E 55%, #E11D48); color: #fff; }
+/* ---------- Navidad (tienda.json → "navidad": {"hasta": "AAAA-MM-DD"}) ---------- */
+.nav26 { position: relative; overflow: hidden; color: #fff; background: radial-gradient(900px 380px at 82% 10%, rgba(242,201,76,.16), transparent 65%), linear-gradient(135deg, #06261B 0%, #0B3B2A 48%, #5B0E1E 100%); }
+.nav26::before, .nav26::after { content: ""; position: absolute; inset: 0; pointer-events: none; background-repeat: repeat; }
+.nav26::before { background-image: radial-gradient(2px 2px at 20px 30px, #fff, transparent 60%), radial-gradient(1.5px 1.5px at 90px 120px, #fff, transparent 60%), radial-gradient(2.5px 2.5px at 150px 60px, rgba(255,255,255,.9), transparent 60%), radial-gradient(1.5px 1.5px at 60px 170px, #fff, transparent 60%); background-size: 200px 200px; opacity: .55; }
+.nav26::after { background-image: radial-gradient(3px 3px at 40px 80px, rgba(255,255,255,.85), transparent 60%), radial-gradient(2px 2px at 220px 20px, #fff, transparent 60%), radial-gradient(3.5px 3.5px at 160px 230px, rgba(255,255,255,.7), transparent 60%); background-size: 300px 300px; opacity: .4; }
+@media (prefers-reduced-motion: no-preference) {
+  .nav26::before { animation: nieve1 14s linear infinite; }
+  .nav26::after { animation: nieve2 22s linear infinite; }
+  .nav26-art .orn { animation: mece 4s ease-in-out infinite; transform-origin: 50% 0; transform-box: fill-box; }
+  .nav26-art .orn:nth-child(2) { animation-delay: -1.3s; } .nav26-art .orn:nth-child(3) { animation-delay: -2.6s; }
+}
+@keyframes nieve1 { to { background-position: 20px 200px, -20px 200px, 10px 200px, 0 200px; } }
+@keyframes nieve2 { to { background-position: -30px 300px, 15px 300px, 0 300px; } }
+@keyframes mece { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+.nav26 .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: center; gap: 24px 40px; padding-top: 52px; padding-bottom: 52px; }
+.nav26-tag { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,.1); border: 1px solid rgba(242,201,76,.45); color: #F2C94C; font-weight: 800; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; padding: 7px 14px; border-radius: 999px; }
+.nav26 h2 { color: #fff; font-size: clamp(40px, 7vw, 76px); line-height: .98; letter-spacing: -.02em; margin: 18px 0 6px; overflow-wrap: anywhere; }
+.nav26 h2 em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 400; color: #F2C94C; }
+.nav26-big { display: inline-block; margin: 6px 0 14px; font-weight: 800; font-size: clamp(20px, 3vw, 30px); letter-spacing: .01em; background: #E11D48; color: #fff; padding: 6px 16px 7px; border-radius: 12px; transform: rotate(-1.5deg); box-shadow: 0 10px 30px rgba(225,29,72,.35); }
+.nav26 p.nav26-sub { color: #D5E8DE; margin: 0 0 22px; max-width: 520px; font-size: 16px; line-height: 1.5; }
+.nav26-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+.nav26-btns .btn { min-height: 48px; }
+.nav26-gold { background: #F2C94C; color: #1A1405; border: 0; font-weight: 700; }
+.nav26-gold:hover { background: #FFD966; }
+.nav26-ghost { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,.55); }
+.nav26-ghost:hover { background: rgba(255,255,255,.1); }
+.nav26-art { justify-self: center; width: 100%; max-width: 380px; }
+.nav26-art svg { display: block; width: 100%; height: auto; overflow: visible; }
+@media (max-width: 760px) {
+  .nav26 .wrap { grid-template-columns: 1fr; padding-top: 40px; padding-bottom: 40px; }
+  .nav26-art { order: -1; max-width: 240px; }
+  .nav26-btns .btn { flex: 1 1 100%; justify-content: center; }
+}
 .ofz .wrap { display: grid; gap: 28px; padding-top: 48px; padding-bottom: 52px; }
 .ofz-txt { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 18px 32px; }
 .ofz-txt > div:first-child { max-width: 720px; }
@@ -771,6 +804,7 @@ function inicio() {
       <span class="pill b">${esc(hc.etiqueta || "Nuevo: " + nombre(destacado))}</span>
     </div>
   </div></section>
+  ${navidad(cfg)}
   ${promo()}
   <section class="trust"><div class="wrap">
     <span>${ICO.live}<b>${enStock}</b> equipos en bodega</span>
@@ -1142,6 +1176,25 @@ function pintarMenu(actual) {
   $("menu").innerHTML = links;
   $("sheet-nav").innerHTML = `<a href="#/">Inicio</a>` + links + `<a href="#/como-comprar">Cómo comprar</a><a href="#/garantia">Garantía</a><a href="#/nosotros">Quiénes somos</a>`;
   $("foot-cats").innerHTML = conStock.map(s => `<li><a href="#/c/${s.id}">${s.nombre}</a></li>`).join("") + `<li><a href="#/c/iphone/openbox">iPhone Open Box</a></li>`;
+}
+function navidad(cfg) {
+  const n = cfg.navidad; if (!n || Date.now() > Date.parse((n.hasta || "2026-12-31") + "T23:59:59-05:00")) return "";
+  const act = ofertasActivas(cfg), h = act[0]?.hasta;  // "Grandes descuentos" solo si hay ofertas activas de verdad
+  const orn = (x, len, r, c1, c2) => `<g class="orn"><line x1="${x}" y1="0" x2="${x}" y2="${len}" stroke="#F2C94C" stroke-opacity=".6" stroke-width="1.5"/><rect x="${x - 6}" y="${len - 2}" width="12" height="9" rx="2" fill="#C9A23A"/><circle cx="${x}" cy="${len + 7 + r}" r="${r}" fill="${c1}"/><path d="M${x - r * .55} ${len + 7 + r * .45}a${r * .65} ${r * .65} 0 0 1 ${r * .5}-${r * .7}" stroke="#fff" stroke-opacity=".55" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M${x - r} ${len + 7 + r}h${r * 2}" stroke="${c2}" stroke-width="4" stroke-opacity=".7"/></g>`;
+  return `<section class="nav26" aria-label="Felices Fiestas"><div class="wrap">
+    <div>
+      <span class="nav26-tag">✦ Navidad IHUB ✦</span>
+      <h2>Felices <em>Fiestas</em></h2>
+      ${act.length ? `<span class="nav26-big">Grandes descuentos</span>` : ""}
+      <p class="nav26-sub">${act.length ? `Regala tecnología a precio de bodega. Precios especiales ${h ? finTexto(h) + " " : ""}o hasta agotar stock.` : `Regala tecnología a precio de bodega: sellados con 12 meses de garantía y Open Box verificado. Envíos a todo Ecuador.`}</p>
+      <div class="nav26-btns">${act.length ? `<a class="btn nav26-gold" href="#/ofertas">Ver descuentos</a><a class="btn nav26-ghost" href="#/c/iphone">Ver iPhones</a>` : `<a class="btn nav26-gold" href="#/c/iphone">Ver regalos</a><a class="btn nav26-ghost" href="${wa("Hola IHUB, busco un regalo para Navidad.")}" target="_blank" rel="noopener">Pedir por WhatsApp</a>`}</div>
+    </div>
+    <div class="nav26-art" aria-hidden="true"><svg viewBox="0 0 380 300">
+      ${orn(70, 60, 26, "#E11D48", "#8E0E2C")}${orn(190, 24, 32, "#F2C94C", "#A37C14")}${orn(310, 74, 22, "#1FA37A", "#0B5C43")}
+      <g transform="translate(118 168)"><rect x="0" y="34" width="144" height="98" rx="8" fill="#E11D48"/><rect x="-8" y="14" width="160" height="30" rx="6" fill="#F04A6E"/><rect x="62" y="14" width="20" height="118" fill="#F2C94C"/><path d="M72 14c-22-30-56-22-46-4 8 13 46 4 46 4zm0 0c22-30 56-22 46-4-8 13-46 4-46 4z" fill="none" stroke="#F2C94C" stroke-width="8" stroke-linejoin="round"/></g>
+      <g fill="#F2C94C"><path d="M30 160l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M350 150l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z"/><path d="M300 250l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+    </svg></div>
+  </div></section>`;
 }
 function promo() {
   const gs = ordenar(grupos(p => p.oferta)); if (!gs.length) return "";
