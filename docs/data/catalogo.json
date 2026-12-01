@@ -92,16 +92,6 @@
   },
   {
    "lista": "openbox",
-   "modelo": "IPHONE 17E",
-   "categoria": "iphone",
-   "color": "SOFT PINK",
-   "capacidad": "256GB",
-   "bateria": 100,
-   "sim": "eSIM",
-   "precio": 649.99
-  },
-  {
-   "lista": "openbox",
    "modelo": "SAMSUNG GALAXY S25 FE",
    "categoria": "android",
    "color": "NAVY",
@@ -292,16 +282,6 @@
   },
   {
    "lista": "gadgets",
-   "modelo": "IPAD A16 11VA GEN 11\"",
-   "categoria": "ipad",
-   "color": "BLUE",
-   "capacidad": "128GB",
-   "bateria": 100,
-   "sim": "",
-   "precio": 579.99
-  },
-  {
-   "lista": "gadgets",
    "modelo": "IPAD AIR M4 11\"",
    "categoria": "ipad",
    "color": "BLUE",
@@ -371,8 +351,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-01T17:27:30+00:00",
- "revisado": "2026-12-01T17:27:30+00:00",
+ "actualizado": "2026-12-01T19:29:27+00:00",
+ "revisado": "2026-12-01T19:29:27+00:00",
  "noticias": null,
  "ingresos": [
   {
