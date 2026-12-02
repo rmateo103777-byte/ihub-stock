@@ -66,7 +66,7 @@
    "categoria": "iphone",
    "color": "BLACK",
    "capacidad": "128GB",
-   "bateria": 97,
+   "bateria": 99,
    "sim": "eSIM",
    "precio": 755.0
   },
@@ -96,7 +96,7 @@
    "categoria": "android",
    "color": "NAVY",
    "capacidad": "128GB",
-   "bateria": 98,
+   "bateria": 99,
    "sim": "",
    "precio": 509.99,
    "grupo": "android_media"
@@ -319,8 +319,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-02T19:32:24+00:00",
- "revisado": "2026-12-02T19:32:24+00:00",
+ "actualizado": "2026-12-02T21:38:38+00:00",
+ "revisado": "2026-12-02T21:38:38+00:00",
  "noticias": null,
  "ingresos": [
   {
