@@ -879,7 +879,7 @@ async function leerOfertas() {
 }
 function aplicarOfertas(productos, ofertas) {
   return productos.map(p => {
-    const o = ofertas.find(o => o.modelo === p.modelo && (!o.lista || o.lista === p.lista));
+    const o = ofertas.find(o => o.modelo === p.modelo && (!o.lista || o.lista === p.lista)) || ofertas.find(o => o.modelo === "*" && (!o.lista || o.lista === p.lista));  // "*" = todo el stock
     if (!o || !(+o.descuento > 0)) return p;
     const base = p._publico ?? p.precio, conOferta = Math.max(0, Math.round((base - o.descuento) * 100) / 100);
     if (conOferta >= p.precio) return p;   // mayorista: su precio ya es menor que la oferta al público
@@ -893,7 +893,7 @@ function renderPromo() {
   const mods = [...new Set(con.map(p => p.modelo))].map(m => m.replace(/^IPHONE/, "iPhone").replace(/ PRO MAX$/, " Pro Max").replace(/ PRO$/, " Pro"));
   const lista = mods.length > 1 ? mods.slice(0, -1).join(", ") + " y " + mods.at(-1) : mods[0];
   const desc = Math.max(...OFERTAS.map(o => +o.descuento || 0)), h = con.find(p => p._hasta)?._hasta || "";
-  $("promo-title").textContent = mods.length > 4 ? `Hasta $${desc} de descuento en todo el stock` : (desc ? `$${desc} de descuento en ` : "Precio especial en ") + lista;
+  $("promo-title").textContent = OFERTAS.some(o => o.modelo === "*") && OFERTAS.every(o => +o.descuento === desc) ? `$${desc} de descuento en todo el stock` : mods.length > 4 ? `Hasta $${desc} de descuento en todo el stock` : (desc ? `$${desc} de descuento en ` : "Precio especial en ") + lista;
   document.querySelector("#promo .promo-tag").textContent = CAMPANA || "Oferta por tiempo limitado";
   $("promo-sub").textContent = (h ? `Válido ${finTexto(h)}` : "Por tiempo limitado") + " o hasta agotar stock." + "";
   $("promo-clock").dataset.fin = h; $("promo-clock").textContent = quedan(h); $("promo-clock").hidden = !h;
