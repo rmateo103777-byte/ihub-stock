@@ -239,17 +239,6 @@
   },
   {
    "lista": "gadgets",
-   "modelo": "APPLE WATCH ULTRA 4 49MM",
-   "categoria": "otros",
-   "color": "NATURAL TITANIUM",
-   "capacidad": "64GB",
-   "bateria": 100,
-   "sim": "",
-   "precio": 949.99,
-   "grupo": "watch"
-  },
-  {
-   "lista": "gadgets",
    "modelo": "IPAD AIR M4 11\"",
    "categoria": "ipad",
    "color": "BLUE",
@@ -319,8 +308,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-02T21:38:38+00:00",
- "revisado": "2026-12-03T15:51:27+00:00",
+ "actualizado": "2026-12-03T17:55:04+00:00",
+ "revisado": "2026-12-03T17:55:04+00:00",
  "noticias": null,
  "ingresos": [
   {
