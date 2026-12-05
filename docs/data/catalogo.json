@@ -82,16 +82,6 @@
   },
   {
    "lista": "openbox",
-   "modelo": "IPHONE 17 AIR",
-   "categoria": "iphone",
-   "color": "SPACE BLACK",
-   "capacidad": "256GB",
-   "bateria": 93,
-   "sim": "eSIM",
-   "precio": 919.99
-  },
-  {
-   "lista": "openbox",
    "modelo": "SAMSUNG GALAXY S25 FE",
    "categoria": "android",
    "color": "NAVY",
@@ -229,16 +219,6 @@
   },
   {
    "lista": "gadgets",
-   "modelo": "IPAD AIR M4 11\"",
-   "categoria": "ipad",
-   "color": "BLUE",
-   "capacidad": "128GB",
-   "bateria": 100,
-   "sim": "",
-   "precio": 859.99
-  },
-  {
-   "lista": "gadgets",
    "modelo": "MACBOOK AIR M5 13\"",
    "categoria": "macbook",
    "color": "MIDNIGHT",
@@ -298,8 +278,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-05T16:06:52+00:00",
- "revisado": "2026-12-05T17:11:25+00:00",
+ "actualizado": "2026-12-05T18:03:12+00:00",
+ "revisado": "2026-12-05T18:03:12+00:00",
  "noticias": null,
  "ingresos": []
 }
