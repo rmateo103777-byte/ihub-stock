@@ -61,27 +61,6 @@
    "precio": 755.0
   },
   {
-   "lista": "openbox",
-   "modelo": "IPHONE 17 AIR",
-   "categoria": "iphone",
-   "color": "LIGHT GOLD",
-   "capacidad": "256GB",
-   "bateria": 89,
-   "sim": "eSIM",
-   "precio": 919.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "SAMSUNG GALAXY S25 FE",
-   "categoria": "android",
-   "color": "NAVY",
-   "capacidad": "128GB",
-   "bateria": 99,
-   "sim": "",
-   "precio": 509.99,
-   "grupo": "android_media"
-  },
-  {
    "lista": "nuevos",
    "modelo": "XIAOMI REDMI NOTE 17 PRO 8GB RAM",
    "categoria": "android",
@@ -257,8 +236,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-08T16:49:40+00:00",
- "revisado": "2026-12-08T20:00:56+00:00",
+ "actualizado": "2026-12-08T20:56:15+00:00",
+ "revisado": "2026-12-08T20:56:15+00:00",
  "noticias": null,
  "ingresos": []
 }
