@@ -4,16 +4,6 @@
    "lista": "openbox",
    "modelo": "IPHONE 16",
    "categoria": "iphone",
-   "color": "BLACK",
-   "capacidad": "128GB",
-   "bateria": 100,
-   "sim": "eSIM",
-   "precio": 769.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 16",
-   "categoria": "iphone",
    "color": "PINK",
    "capacidad": "128GB",
    "bateria": 87,
@@ -278,8 +268,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-05T18:03:12+00:00",
- "revisado": "2026-12-08T14:38:15+00:00",
+ "actualizado": "2026-12-08T15:43:07+00:00",
+ "revisado": "2026-12-08T15:43:07+00:00",
  "noticias": null,
  "ingresos": []
 }
