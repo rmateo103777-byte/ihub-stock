@@ -16,6 +16,36 @@
   "ofertas": [
     {
       "modelo": "*",
+      "descuento": 10,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "SAMSUNG GALAXY S25 FE",
+      "descuento": 30,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "XIAOMI REDMI NOTE 17 PRO 8GB RAM",
+      "descuento": 30,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "XIAOMI REDMI NOTE 17 PRO MAX 8GB RAM",
+      "descuento": 30,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "ZTE NUVIA V80 MAX",
+      "descuento": 30,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "ORIGINAL 20W USB-C POWER ADAPTER",
       "descuento": 30,
       "texto": "Descuento Navidad",
       "hasta": "2026-12-25"
