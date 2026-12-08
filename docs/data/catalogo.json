@@ -82,17 +82,6 @@
    "grupo": "android_media"
   },
   {
-   "lista": "openbox",
-   "modelo": "SAMSUNG GALAXY S25 ULTRA",
-   "categoria": "android",
-   "color": "TITANIUM BLACK",
-   "capacidad": "512GB",
-   "bateria": 98,
-   "sim": "",
-   "precio": 919.99,
-   "grupo": "android_alta"
-  },
-  {
    "lista": "nuevos",
    "modelo": "XIAOMI REDMI NOTE 17 PRO 8GB RAM",
    "categoria": "android",
@@ -268,8 +257,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-08T15:43:07+00:00",
- "revisado": "2026-12-08T15:43:07+00:00",
+ "actualizado": "2026-12-08T16:49:40+00:00",
+ "revisado": "2026-12-08T16:49:40+00:00",
  "noticias": null,
  "ingresos": []
 }
