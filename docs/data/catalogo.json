@@ -56,7 +56,7 @@
    "categoria": "iphone",
    "color": "BLACK",
    "capacidad": "128GB",
-   "bateria": 99,
+   "bateria": 100,
    "sim": "eSIM",
    "precio": 755.0
   },
@@ -236,8 +236,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-08T20:56:15+00:00",
- "revisado": "2026-12-09T14:30:52+00:00",
+ "actualizado": "2026-12-09T16:17:58+00:00",
+ "revisado": "2026-12-09T16:17:58+00:00",
  "noticias": null,
  "ingresos": []
 }
