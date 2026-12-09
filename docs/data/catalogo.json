@@ -187,6 +187,46 @@
   },
   {
    "lista": "gadgets",
+   "modelo": "DUALSENSE PS5 CAMUFLAJE",
+   "categoria": "palancas",
+   "color": "",
+   "capacidad": "",
+   "bateria": null,
+   "sim": "",
+   "precio": 104.99
+  },
+  {
+   "lista": "gadgets",
+   "modelo": "DUALSENSE PS5 COSMIC RED",
+   "categoria": "palancas",
+   "color": "",
+   "capacidad": "",
+   "bateria": null,
+   "sim": "",
+   "precio": 104.99
+  },
+  {
+   "lista": "gadgets",
+   "modelo": "DUALSENSE PS5 GALACTIC PURPLE V2",
+   "categoria": "palancas",
+   "color": "",
+   "capacidad": "",
+   "bateria": null,
+   "sim": "",
+   "precio": 104.99
+  },
+  {
+   "lista": "gadgets",
+   "modelo": "DUALSENSE PS5 STARLIGHT BLUE V2",
+   "categoria": "palancas",
+   "color": "",
+   "capacidad": "",
+   "bateria": null,
+   "sim": "",
+   "precio": 104.99
+  },
+  {
+   "lista": "gadgets",
    "modelo": "MACBOOK AIR M5 13\"",
    "categoria": "macbook",
    "color": "MIDNIGHT",
@@ -227,6 +267,16 @@
   },
   {
    "lista": "gadgets",
+   "modelo": "PS5 DISCO SLIM SIN JUEGO",
+   "categoria": "otros",
+   "color": "WHITE",
+   "capacidad": "1TB",
+   "bateria": 100,
+   "sim": "",
+   "precio": 924.99
+  },
+  {
+   "lista": "gadgets",
    "modelo": "REDMI PAD 2 8GB RAM",
    "categoria": "android",
    "color": "GRAPHITE GRAY",
@@ -246,13 +296,33 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-09T17:52:34+00:00",
- "revisado": "2026-12-09T19:02:51+00:00",
+ "actualizado": "2026-12-09T20:10:42+00:00",
+ "revisado": "2026-12-09T20:10:42+00:00",
  "noticias": null,
  "ingresos": [
   {
    "clave": "openbox|IPHONE 17E|SOFT PINK|256GB",
    "desde": "2026-12-09T17:52:34+00:00"
+  },
+  {
+   "clave": "gadgets|DUALSENSE PS5 CAMUFLAJE||",
+   "desde": "2026-12-09T20:10:42+00:00"
+  },
+  {
+   "clave": "gadgets|DUALSENSE PS5 COSMIC RED||",
+   "desde": "2026-12-09T20:10:42+00:00"
+  },
+  {
+   "clave": "gadgets|DUALSENSE PS5 GALACTIC PURPLE V2||",
+   "desde": "2026-12-09T20:10:42+00:00"
+  },
+  {
+   "clave": "gadgets|DUALSENSE PS5 STARLIGHT BLUE V2||",
+   "desde": "2026-12-09T20:10:42+00:00"
+  },
+  {
+   "clave": "gadgets|PS5 DISCO SLIM SIN JUEGO|WHITE|1TB",
+   "desde": "2026-12-09T20:10:42+00:00"
   }
  ]
 }
