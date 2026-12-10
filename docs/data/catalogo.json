@@ -61,6 +61,16 @@
    "precio": 755.0
   },
   {
+   "lista": "openbox",
+   "modelo": "IPHONE 17E",
+   "categoria": "iphone",
+   "color": "SOFT PINK",
+   "capacidad": "256GB",
+   "bateria": 100,
+   "sim": "eSIM",
+   "precio": 649.99
+  },
+  {
    "lista": "nuevos",
    "modelo": "IPHONE DUO",
    "categoria": "iphone",
@@ -326,10 +336,14 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-10T16:17:59+00:00",
- "revisado": "2026-12-10T19:15:39+00:00",
+ "actualizado": "2026-12-10T20:45:17+00:00",
+ "revisado": "2026-12-10T20:45:17+00:00",
  "noticias": null,
  "ingresos": [
+  {
+   "clave": "openbox|IPHONE 17E|SOFT PINK|256GB",
+   "desde": "2026-12-10T20:45:17+00:00"
+  },
   {
    "clave": "nuevos|IPHONE DUO|NIGHT SKY|256GB",
    "desde": "2026-12-09T22:45:06+00:00"
