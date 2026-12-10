@@ -72,16 +72,6 @@
   },
   {
    "lista": "nuevos",
-   "modelo": "IPHONE 18 PRO MAX",
-   "categoria": "iphone",
-   "color": "BLACK",
-   "capacidad": "512GB",
-   "bateria": 100,
-   "sim": "eSIM",
-   "precio": 1789.99
-  },
-  {
-   "lista": "nuevos",
    "modelo": "IPHONE DUO",
    "categoria": "iphone",
    "color": "NIGHT SKY",
@@ -346,16 +336,12 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-09T23:56:04+00:00",
- "revisado": "2026-12-09T23:56:04+00:00",
+ "actualizado": "2026-12-10T01:23:15+00:00",
+ "revisado": "2026-12-10T01:23:15+00:00",
  "noticias": null,
  "ingresos": [
   {
    "clave": "nuevos|IPHONE 18 PRO|SILVER|512GB",
-   "desde": "2026-12-09T22:45:06+00:00"
-  },
-  {
-   "clave": "nuevos|IPHONE 18 PRO MAX|BLACK|512GB",
    "desde": "2026-12-09T22:45:06+00:00"
   },
   {
