@@ -2,6 +2,16 @@
  "productos": [
   {
    "lista": "openbox",
+   "modelo": "IPHONE 15 PRO",
+   "categoria": "iphone",
+   "color": "BLACK TITANIUM",
+   "capacidad": "256GB",
+   "bateria": 86,
+   "sim": "eSIM",
+   "precio": 735.0
+  },
+  {
+   "lista": "openbox",
    "modelo": "IPHONE 16",
    "categoria": "iphone",
    "color": "PINK",
@@ -336,10 +346,14 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-10T20:45:17+00:00",
- "revisado": "2026-12-10T22:12:02+00:00",
+ "actualizado": "2026-12-10T23:40:54+00:00",
+ "revisado": "2026-12-10T23:40:54+00:00",
  "noticias": null,
  "ingresos": [
+  {
+   "clave": "openbox|IPHONE 15 PRO|BLACK TITANIUM|256GB",
+   "desde": "2026-12-10T23:40:54+00:00"
+  },
   {
    "clave": "openbox|IPHONE 17E|SOFT PINK|256GB",
    "desde": "2026-12-10T20:45:17+00:00"
