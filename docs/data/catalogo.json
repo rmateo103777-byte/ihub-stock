@@ -277,16 +277,6 @@
   },
   {
    "lista": "gadgets",
-   "modelo": "DUALSENSE PS5 STARLIGHT BLUE V2",
-   "categoria": "palancas",
-   "color": "",
-   "capacidad": "",
-   "bateria": null,
-   "sim": "",
-   "precio": 104.99
-  },
-  {
-   "lista": "gadgets",
    "modelo": "MACBOOK AIR M5 13\"",
    "categoria": "macbook",
    "color": "MIDNIGHT",
@@ -346,8 +336,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-10T23:40:54+00:00",
- "revisado": "2026-12-11T14:07:25+00:00",
+ "actualizado": "2026-12-11T15:53:54+00:00",
+ "revisado": "2026-12-11T15:53:54+00:00",
  "noticias": null,
  "ingresos": [
   {
@@ -388,10 +378,6 @@
   },
   {
    "clave": "gadgets|DUALSENSE PS5 GALACTIC PURPLE V2||",
-   "desde": "2026-12-09T20:10:42+00:00"
-  },
-  {
-   "clave": "gadgets|DUALSENSE PS5 STARLIGHT BLUE V2||",
    "desde": "2026-12-09T20:10:42+00:00"
   }
  ]
