@@ -61,14 +61,84 @@
    "precio": 809.99
   },
   {
-   "lista": "openbox",
-   "modelo": "IPHONE 16 PLUS",
+   "lista": "nuevos",
+   "modelo": "IPHONE 16 FC",
    "categoria": "iphone",
    "color": "BLACK",
    "capacidad": "128GB",
    "bateria": 100,
-   "sim": "eSIM",
-   "precio": 755.0
+   "sim": "Chip físico",
+   "precio": 959.99
+  },
+  {
+   "lista": "nuevos",
+   "modelo": "IPHONE 16 FC",
+   "categoria": "iphone",
+   "color": "PINK",
+   "capacidad": "128GB",
+   "bateria": 100,
+   "sim": "Chip físico",
+   "precio": 959.99
+  },
+  {
+   "lista": "nuevos",
+   "modelo": "IPHONE 16 FC",
+   "categoria": "iphone",
+   "color": "TEAL",
+   "capacidad": "128GB",
+   "bateria": 100,
+   "sim": "Chip físico",
+   "precio": 959.99
+  },
+  {
+   "lista": "nuevos",
+   "modelo": "IPHONE 16 FC",
+   "categoria": "iphone",
+   "color": "ULTRAMARINE",
+   "capacidad": "128GB",
+   "bateria": 100,
+   "sim": "Chip físico",
+   "precio": 959.99
+  },
+  {
+   "lista": "nuevos",
+   "modelo": "IPHONE 16 FC",
+   "categoria": "iphone",
+   "color": "WHITE",
+   "capacidad": "128GB",
+   "bateria": 100,
+   "sim": "Chip físico",
+   "precio": 959.99
+  },
+  {
+   "lista": "nuevos",
+   "modelo": "IPHONE 17 FC",
+   "categoria": "iphone",
+   "color": "BLACK",
+   "capacidad": "256GB",
+   "bateria": 100,
+   "sim": "Chip físico",
+   "precio": 1169.99
+  },
+  {
+   "lista": "nuevos",
+   "modelo": "IPHONE 17 FC",
+   "categoria": "iphone",
+   "color": "LAVENDER",
+   "capacidad": "256GB",
+   "bateria": 100,
+   "sim": "Chip físico",
+   "precio": 1169.99
+  },
+  {
+   "lista": "nuevos",
+   "modelo": "IPHONE 17 FC",
+   "categoria": "iphone",
+   "color": "WHITE",
+   "capacidad": "256GB",
+   "bateria": 100,
+   "sim": "Chip físico",
+   "precio": 1169.99
   },
   {
    "lista": "nuevos",
@@ -306,13 +376,45 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-14T16:19:10+00:00",
- "revisado": "2026-12-14T19:17:04+00:00",
+ "actualizado": "2026-12-14T20:44:26+00:00",
+ "revisado": "2026-12-14T20:44:26+00:00",
  "noticias": null,
  "ingresos": [
   {
    "clave": "openbox|IPHONE 15 PRO|BLACK TITANIUM|256GB",
    "desde": "2026-12-10T23:40:54+00:00"
+  },
+  {
+   "clave": "nuevos|IPHONE 16 FC|BLACK|128GB",
+   "desde": "2026-12-14T20:44:26+00:00"
+  },
+  {
+   "clave": "nuevos|IPHONE 16 FC|PINK|128GB",
+   "desde": "2026-12-14T20:44:26+00:00"
+  },
+  {
+   "clave": "nuevos|IPHONE 16 FC|TEAL|128GB",
+   "desde": "2026-12-14T20:44:26+00:00"
+  },
+  {
+   "clave": "nuevos|IPHONE 16 FC|ULTRAMARINE|128GB",
+   "desde": "2026-12-14T20:44:26+00:00"
+  },
+  {
+   "clave": "nuevos|IPHONE 16 FC|WHITE|128GB",
+   "desde": "2026-12-14T20:44:26+00:00"
+  },
+  {
+   "clave": "nuevos|IPHONE 17 FC|BLACK|256GB",
+   "desde": "2026-12-14T20:44:26+00:00"
+  },
+  {
+   "clave": "nuevos|IPHONE 17 FC|LAVENDER|256GB",
+   "desde": "2026-12-14T20:44:26+00:00"
+  },
+  {
+   "clave": "nuevos|IPHONE 17 FC|WHITE|256GB",
+   "desde": "2026-12-14T20:44:26+00:00"
   },
   {
    "clave": "nuevos|IPHONE DUO|NIGHT SKY|256GB",
