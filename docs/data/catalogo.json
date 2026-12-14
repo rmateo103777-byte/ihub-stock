@@ -2,13 +2,63 @@
  "productos": [
   {
    "lista": "openbox",
-   "modelo": "IPHONE 15 PRO",
+   "modelo": "IPHONE 15 FC",
+   "categoria": "iphone",
+   "color": "BLACK",
+   "capacidad": "128GB",
+   "bateria": 89,
+   "sim": "eSIM",
+   "precio": 615.0
+  },
+  {
+   "lista": "openbox",
+   "modelo": "IPHONE 15 FC",
+   "categoria": "iphone",
+   "color": "BLUE",
+   "capacidad": "128GB",
+   "bateria": 87,
+   "sim": "eSIM",
+   "precio": 615.0
+  },
+  {
+   "lista": "openbox",
+   "modelo": "IPHONE 15 FC",
+   "categoria": "iphone",
+   "color": "GREEN",
+   "capacidad": "128GB",
+   "bateria": 87,
+   "sim": "eSIM",
+   "precio": 615.0
+  },
+  {
+   "lista": "openbox",
+   "modelo": "IPHONE 15 FC",
+   "categoria": "iphone",
+   "color": "PINK",
+   "capacidad": "128GB",
+   "bateria": 82,
+   "sim": "eSIM",
+   "precio": 615.0
+  },
+  {
+   "lista": "openbox",
+   "modelo": "IPHONE 15 PRO FC",
    "categoria": "iphone",
    "color": "BLACK TITANIUM",
-   "capacidad": "256GB",
-   "bateria": 86,
+   "capacidad": "128GB",
+   "bateria": 82,
    "sim": "eSIM",
-   "precio": 735.0
+   "precio": 645.0
+  },
+  {
+   "lista": "openbox",
+   "modelo": "IPHONE 15 PRO FC",
+   "categoria": "iphone",
+   "color": "BLUE TITANIUM",
+   "capacidad": "128GB",
+   "bateria": 83,
+   "sim": "eSIM",
+   "precio": 645.0
   },
   {
    "lista": "openbox",
@@ -59,6 +109,26 @@
    "bateria": 89,
    "sim": "eSIM",
    "precio": 809.99
+  },
+  {
+   "lista": "openbox",
+   "modelo": "IPHONE 17 PRO MAX FC",
+   "categoria": "iphone",
+   "color": "COSMIC ORANGE",
+   "capacidad": "256GB",
+   "bateria": 93,
+   "sim": "eSIM",
+   "precio": 1339.99
+  },
+  {
+   "lista": "openbox",
+   "modelo": "IPHONE 17 PRO MAX FC",
+   "categoria": "iphone",
+   "color": "DEEP BLUE",
+   "capacidad": "256GB",
+   "bateria": 92,
+   "sim": "eSIM",
+   "precio": 1339.99
   },
   {
    "lista": "nuevos",
@@ -376,13 +446,41 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-14T20:44:26+00:00",
- "revisado": "2026-12-14T20:44:26+00:00",
+ "actualizado": "2026-12-14T21:55:37+00:00",
+ "revisado": "2026-12-14T21:55:37+00:00",
  "noticias": null,
  "ingresos": [
   {
-   "clave": "openbox|IPHONE 15 PRO|BLACK TITANIUM|256GB",
-   "desde": "2026-12-10T23:40:54+00:00"
+   "clave": "openbox|IPHONE 15 FC|BLACK|128GB",
+   "desde": "2026-12-14T21:55:37+00:00"
+  },
+  {
+   "clave": "openbox|IPHONE 15 FC|BLUE|128GB",
+   "desde": "2026-12-14T21:55:37+00:00"
+  },
+  {
+   "clave": "openbox|IPHONE 15 FC|GREEN|128GB",
+   "desde": "2026-12-14T21:55:37+00:00"
+  },
+  {
+   "clave": "openbox|IPHONE 15 FC|PINK|128GB",
+   "desde": "2026-12-14T21:55:37+00:00"
+  },
+  {
+   "clave": "openbox|IPHONE 15 PRO FC|BLACK TITANIUM|128GB",
+   "desde": "2026-12-14T21:55:37+00:00"
+  },
+  {
+   "clave": "openbox|IPHONE 15 PRO FC|BLUE TITANIUM|128GB",
+   "desde": "2026-12-14T21:55:37+00:00"
+  },
+  {
+   "clave": "openbox|IPHONE 17 PRO MAX FC|COSMIC ORANGE|256GB",
+   "desde": "2026-12-14T21:55:37+00:00"
+  },
+  {
+   "clave": "openbox|IPHONE 17 PRO MAX FC|DEEP BLUE|256GB",
+   "desde": "2026-12-14T21:55:37+00:00"
   },
   {
    "clave": "nuevos|IPHONE 16 FC|BLACK|128GB",
