@@ -237,16 +237,6 @@
   },
   {
    "lista": "gadgets",
-   "modelo": "DUALSENSE PS5 COSMIC RED",
-   "categoria": "palancas",
-   "color": "",
-   "capacidad": "",
-   "bateria": null,
-   "sim": "",
-   "precio": 104.99
-  },
-  {
-   "lista": "gadgets",
    "modelo": "DUALSENSE PS5 GALACTIC PURPLE V2",
    "categoria": "palancas",
    "color": "",
@@ -316,8 +306,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-12T19:38:41+00:00",
- "revisado": "2026-12-14T14:36:25+00:00",
+ "actualizado": "2026-12-14T16:19:10+00:00",
+ "revisado": "2026-12-14T16:19:10+00:00",
  "noticias": null,
  "ingresos": [
   {
@@ -342,10 +332,6 @@
   },
   {
    "clave": "gadgets|DUALSENSE PS5 CAMUFLAJE||",
-   "desde": "2026-12-09T20:10:42+00:00"
-  },
-  {
-   "clave": "gadgets|DUALSENSE PS5 COSMIC RED||",
    "desde": "2026-12-09T20:10:42+00:00"
   },
   {
