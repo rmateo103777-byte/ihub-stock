@@ -224,16 +224,6 @@
    "lista": "nuevos",
    "modelo": "IPHONE DUO",
    "categoria": "iphone",
-   "color": "NIGHT SKY",
-   "capacidad": "512GB",
-   "bateria": 100,
-   "sim": "",
-   "precio": 2739.99
-  },
-  {
-   "lista": "nuevos",
-   "modelo": "IPHONE DUO",
-   "categoria": "iphone",
    "color": "STAR WHITE",
    "capacidad": "512GB",
    "bateria": 100,
@@ -446,8 +436,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-14T21:55:37+00:00",
- "revisado": "2026-12-14T21:55:37+00:00",
+ "actualizado": "2026-12-14T23:13:31+00:00",
+ "revisado": "2026-12-14T23:13:31+00:00",
  "noticias": null,
  "ingresos": [
   {
@@ -516,10 +506,6 @@
   },
   {
    "clave": "nuevos|IPHONE DUO|NIGHT SKY|256GB",
-   "desde": "2026-12-09T22:45:06+00:00"
-  },
-  {
-   "clave": "nuevos|IPHONE DUO|NIGHT SKY|512GB",
    "desde": "2026-12-09T22:45:06+00:00"
   },
   {
