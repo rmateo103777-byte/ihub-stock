@@ -6,27 +6,7 @@
    "categoria": "iphone",
    "color": "BLACK",
    "capacidad": "128GB",
-   "bateria": 89,
-   "sim": "eSIM",
-   "precio": 615.0
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 15 FC",
-   "categoria": "iphone",
-   "color": "BLUE",
-   "capacidad": "128GB",
-   "bateria": 87,
-   "sim": "eSIM",
-   "precio": 615.0
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 15 FC",
-   "categoria": "iphone",
-   "color": "GREEN",
-   "capacidad": "128GB",
-   "bateria": 87,
+   "bateria": 100,
    "sim": "eSIM",
    "precio": 615.0
   },
@@ -44,19 +24,9 @@
    "lista": "openbox",
    "modelo": "IPHONE 15 PRO FC",
    "categoria": "iphone",
-   "color": "BLACK TITANIUM",
-   "capacidad": "128GB",
-   "bateria": 82,
-   "sim": "eSIM",
-   "precio": 645.0
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 15 PRO FC",
-   "categoria": "iphone",
    "color": "BLUE TITANIUM",
    "capacidad": "128GB",
-   "bateria": 83,
+   "bateria": 85,
    "sim": "eSIM",
    "precio": 645.0
   },
@@ -436,8 +406,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-15T00:33:07+00:00",
- "revisado": "2026-12-15T14:32:30+00:00",
+ "actualizado": "2026-12-15T16:14:11+00:00",
+ "revisado": "2026-12-15T16:14:11+00:00",
  "noticias": null,
  "ingresos": [
   {
@@ -445,19 +415,7 @@
    "desde": "2026-12-14T21:55:37+00:00"
   },
   {
-   "clave": "openbox|IPHONE 15 FC|BLUE|128GB",
-   "desde": "2026-12-14T21:55:37+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 15 FC|GREEN|128GB",
-   "desde": "2026-12-14T21:55:37+00:00"
-  },
-  {
    "clave": "openbox|IPHONE 15 FC|PINK|128GB",
-   "desde": "2026-12-14T21:55:37+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 15 PRO FC|BLACK TITANIUM|128GB",
    "desde": "2026-12-14T21:55:37+00:00"
   },
   {
