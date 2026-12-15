@@ -2,26 +2,6 @@
  "productos": [
   {
    "lista": "openbox",
-   "modelo": "IPHONE 15 FC",
-   "categoria": "iphone",
-   "color": "BLACK",
-   "capacidad": "128GB",
-   "bateria": 100,
-   "sim": "eSIM",
-   "precio": 615.0
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 15 FC",
-   "categoria": "iphone",
-   "color": "PINK",
-   "capacidad": "128GB",
-   "bateria": 82,
-   "sim": "eSIM",
-   "precio": 615.0
-  },
-  {
-   "lista": "openbox",
    "modelo": "IPHONE 16",
    "categoria": "iphone",
    "color": "PINK",
@@ -89,6 +69,17 @@
    "bateria": 93,
    "sim": "eSIM",
    "precio": 1339.99
+  },
+  {
+   "lista": "openbox",
+   "modelo": "SAMSUNG GALAXY S25 ULTRA",
+   "categoria": "android",
+   "color": "TITANIUM BLACK",
+   "capacidad": "512GB",
+   "bateria": 98,
+   "sim": "",
+   "precio": 919.99,
+   "grupo": "android_alta"
   },
   {
    "lista": "nuevos",
@@ -327,7 +318,27 @@
   },
   {
    "lista": "gadgets",
+   "modelo": "DUALSENSE PS5 COSMIC RED",
+   "categoria": "palancas",
+   "color": "",
+   "capacidad": "",
+   "bateria": null,
+   "sim": "",
+   "precio": 104.99
+  },
+  {
+   "lista": "gadgets",
    "modelo": "DUALSENSE PS5 GALACTIC PURPLE V2",
+   "categoria": "palancas",
+   "color": "",
+   "capacidad": "",
+   "bateria": null,
+   "sim": "",
+   "precio": 104.99
+  },
+  {
+   "lista": "gadgets",
+   "modelo": "DUALSENSE PS5 STARLIGHT BLUE V2",
    "categoria": "palancas",
    "color": "",
    "capacidad": "",
@@ -377,6 +388,16 @@
   },
   {
    "lista": "gadgets",
+   "modelo": "PS5 DISCO SLIM SIN JUEGO",
+   "categoria": "otros",
+   "color": "WHITE",
+   "capacidad": "1TB",
+   "bateria": 100,
+   "sim": "",
+   "precio": 934.99
+  },
+  {
+   "lista": "gadgets",
    "modelo": "REDMI PAD 2 8GB RAM",
    "categoria": "android",
    "color": "GRAPHITE GRAY",
@@ -396,18 +417,10 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-15T17:48:14+00:00",
- "revisado": "2026-12-15T17:48:14+00:00",
+ "actualizado": "2026-12-15T19:12:49+00:00",
+ "revisado": "2026-12-15T19:12:49+00:00",
  "noticias": null,
  "ingresos": [
-  {
-   "clave": "openbox|IPHONE 15 FC|BLACK|128GB",
-   "desde": "2026-12-14T21:55:37+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 15 FC|PINK|128GB",
-   "desde": "2026-12-14T21:55:37+00:00"
-  },
   {
    "clave": "openbox|IPHONE 17 PRO MAX FC|COSMIC ORANGE|256GB",
    "desde": "2026-12-14T21:55:37+00:00"
@@ -415,6 +428,10 @@
   {
    "clave": "openbox|IPHONE 17 PRO MAX FC|DEEP BLUE|256GB",
    "desde": "2026-12-14T21:55:37+00:00"
+  },
+  {
+   "clave": "openbox|SAMSUNG GALAXY S25 ULTRA|TITANIUM BLACK|512GB",
+   "desde": "2026-12-15T19:12:49+00:00"
   },
   {
    "clave": "nuevos|IPHONE 16 FC|BLACK|128GB",
@@ -465,8 +482,20 @@
    "desde": "2026-12-09T20:10:42+00:00"
   },
   {
+   "clave": "gadgets|DUALSENSE PS5 COSMIC RED||",
+   "desde": "2026-12-15T19:12:49+00:00"
+  },
+  {
    "clave": "gadgets|DUALSENSE PS5 GALACTIC PURPLE V2||",
    "desde": "2026-12-09T20:10:42+00:00"
+  },
+  {
+   "clave": "gadgets|DUALSENSE PS5 STARLIGHT BLUE V2||",
+   "desde": "2026-12-15T19:12:49+00:00"
+  },
+  {
+   "clave": "gadgets|PS5 DISCO SLIM SIN JUEGO|WHITE|1TB",
+   "desde": "2026-12-15T19:12:49+00:00"
   }
  ]
 }
