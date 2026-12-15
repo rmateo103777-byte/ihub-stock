@@ -22,16 +22,6 @@
   },
   {
    "lista": "openbox",
-   "modelo": "IPHONE 15 PRO FC",
-   "categoria": "iphone",
-   "color": "BLUE TITANIUM",
-   "capacidad": "128GB",
-   "bateria": 85,
-   "sim": "eSIM",
-   "precio": 645.0
-  },
-  {
-   "lista": "openbox",
    "modelo": "IPHONE 16",
    "categoria": "iphone",
    "color": "PINK",
@@ -406,8 +396,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-15T16:14:11+00:00",
- "revisado": "2026-12-15T16:14:11+00:00",
+ "actualizado": "2026-12-15T17:48:14+00:00",
+ "revisado": "2026-12-15T17:48:14+00:00",
  "noticias": null,
  "ingresos": [
   {
@@ -416,10 +406,6 @@
   },
   {
    "clave": "openbox|IPHONE 15 FC|PINK|128GB",
-   "desde": "2026-12-14T21:55:37+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 15 PRO FC|BLUE TITANIUM|128GB",
    "desde": "2026-12-14T21:55:37+00:00"
   },
   {
