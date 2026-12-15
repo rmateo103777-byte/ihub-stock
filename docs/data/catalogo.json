@@ -46,7 +46,7 @@
    "categoria": "iphone",
    "color": "ULTRAMARINE",
    "capacidad": "256GB",
-   "bateria": 89,
+   "bateria": 90,
    "sim": "eSIM",
    "precio": 809.99
   },
@@ -318,27 +318,7 @@
   },
   {
    "lista": "gadgets",
-   "modelo": "DUALSENSE PS5 COSMIC RED",
-   "categoria": "palancas",
-   "color": "",
-   "capacidad": "",
-   "bateria": null,
-   "sim": "",
-   "precio": 104.99
-  },
-  {
-   "lista": "gadgets",
    "modelo": "DUALSENSE PS5 GALACTIC PURPLE V2",
-   "categoria": "palancas",
-   "color": "",
-   "capacidad": "",
-   "bateria": null,
-   "sim": "",
-   "precio": 104.99
-  },
-  {
-   "lista": "gadgets",
-   "modelo": "DUALSENSE PS5 STARLIGHT BLUE V2",
    "categoria": "palancas",
    "color": "",
    "capacidad": "",
@@ -407,8 +387,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-15T20:38:33+00:00",
- "revisado": "2026-12-15T20:38:33+00:00",
+ "actualizado": "2026-12-15T21:50:08+00:00",
+ "revisado": "2026-12-15T21:50:08+00:00",
  "noticias": null,
  "ingresos": [
   {
@@ -472,16 +452,8 @@
    "desde": "2026-12-09T20:10:42+00:00"
   },
   {
-   "clave": "gadgets|DUALSENSE PS5 COSMIC RED||",
-   "desde": "2026-12-15T19:12:49+00:00"
-  },
-  {
    "clave": "gadgets|DUALSENSE PS5 GALACTIC PURPLE V2||",
    "desde": "2026-12-09T20:10:42+00:00"
-  },
-  {
-   "clave": "gadgets|DUALSENSE PS5 STARLIGHT BLUE V2||",
-   "desde": "2026-12-15T19:12:49+00:00"
   }
  ]
 }
