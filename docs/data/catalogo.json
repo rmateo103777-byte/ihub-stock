@@ -388,16 +388,6 @@
   },
   {
    "lista": "gadgets",
-   "modelo": "PS5 DISCO SLIM SIN JUEGO",
-   "categoria": "otros",
-   "color": "WHITE",
-   "capacidad": "1TB",
-   "bateria": 100,
-   "sim": "",
-   "precio": 934.99
-  },
-  {
-   "lista": "gadgets",
    "modelo": "REDMI PAD 2 8GB RAM",
    "categoria": "android",
    "color": "GRAPHITE GRAY",
@@ -417,8 +407,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-15T19:12:49+00:00",
- "revisado": "2026-12-15T19:12:49+00:00",
+ "actualizado": "2026-12-15T20:38:33+00:00",
+ "revisado": "2026-12-15T20:38:33+00:00",
  "noticias": null,
  "ingresos": [
   {
@@ -491,10 +481,6 @@
   },
   {
    "clave": "gadgets|DUALSENSE PS5 STARLIGHT BLUE V2||",
-   "desde": "2026-12-15T19:12:49+00:00"
-  },
-  {
-   "clave": "gadgets|PS5 DISCO SLIM SIN JUEGO|WHITE|1TB",
    "desde": "2026-12-15T19:12:49+00:00"
   }
  ]
