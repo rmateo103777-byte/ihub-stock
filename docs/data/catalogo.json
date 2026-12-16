@@ -56,7 +56,7 @@
    "categoria": "iphone",
    "color": "COSMIC ORANGE",
    "capacidad": "256GB",
-   "bateria": 93,
+   "bateria": 94,
    "sim": "eSIM",
    "precio": 1339.99
   },
@@ -66,7 +66,7 @@
    "categoria": "iphone",
    "color": "DEEP BLUE",
    "capacidad": "256GB",
-   "bateria": 93,
+   "bateria": 97,
    "sim": "eSIM",
    "precio": 1339.99
   },
@@ -76,7 +76,7 @@
    "categoria": "android",
    "color": "TITANIUM BLACK",
    "capacidad": "512GB",
-   "bateria": 98,
+   "bateria": 100,
    "sim": "",
    "precio": 919.99,
    "grupo": "android_alta"
@@ -387,8 +387,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-15T21:50:08+00:00",
- "revisado": "2026-12-16T11:39:46+00:00",
+ "actualizado": "2026-12-16T20:26:18+00:00",
+ "revisado": "2026-12-16T20:26:18+00:00",
  "noticias": null,
  "ingresos": [
   {
@@ -446,14 +446,6 @@
   {
    "clave": "nuevos|IPHONE DUO|NIGHT SKY|1TB",
    "desde": "2026-12-09T21:28:33+00:00"
-  },
-  {
-   "clave": "gadgets|DUALSENSE PS5 CAMUFLAJE||",
-   "desde": "2026-12-09T20:10:42+00:00"
-  },
-  {
-   "clave": "gadgets|DUALSENSE PS5 GALACTIC PURPLE V2||",
-   "desde": "2026-12-09T20:10:42+00:00"
   }
  ]
 }
