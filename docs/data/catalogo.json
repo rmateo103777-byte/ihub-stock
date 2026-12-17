@@ -52,16 +52,6 @@
   },
   {
    "lista": "openbox",
-   "modelo": "IPHONE 17 PRO MAX FC",
-   "categoria": "iphone",
-   "color": "DEEP BLUE",
-   "capacidad": "256GB",
-   "bateria": 93,
-   "sim": "eSIM",
-   "precio": 1339.99
-  },
-  {
-   "lista": "openbox",
    "modelo": "SAMSUNG GALAXY S25 ULTRA",
    "categoria": "android",
    "color": "TITANIUM BLACK",
@@ -143,23 +133,13 @@
   },
   {
    "lista": "nuevos",
-   "modelo": "IPHONE DUO",
+   "modelo": "IPHONE 18 PRO FC",
    "categoria": "iphone",
-   "color": "NIGHT SKY",
+   "color": "BURGUNDY",
    "capacidad": "256GB",
    "bateria": 100,
-   "sim": "",
-   "precio": 2539.99
-  },
-  {
-   "lista": "nuevos",
-   "modelo": "IPHONE DUO",
-   "categoria": "iphone",
-   "color": "STAR WHITE",
-   "capacidad": "512GB",
-   "bateria": 100,
-   "sim": "",
-   "precio": 2739.99
+   "sim": "eSIM",
+   "precio": 1649.99
   },
   {
    "lista": "nuevos",
@@ -367,16 +347,12 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-17T01:36:26+00:00",
- "revisado": "2026-12-17T17:06:54+00:00",
+ "actualizado": "2026-12-17T21:20:44+00:00",
+ "revisado": "2026-12-17T21:20:44+00:00",
  "noticias": null,
  "ingresos": [
   {
    "clave": "openbox|IPHONE 17 PRO MAX FC|COSMIC ORANGE|256GB",
-   "desde": "2026-12-14T21:55:37+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 17 PRO MAX FC|DEEP BLUE|256GB",
    "desde": "2026-12-14T21:55:37+00:00"
   },
   {
@@ -410,6 +386,10 @@
   {
    "clave": "nuevos|IPHONE 17 FC|WHITE|256GB",
    "desde": "2026-12-14T20:44:26+00:00"
+  },
+  {
+   "clave": "nuevos|IPHONE 18 PRO FC|BURGUNDY|256GB",
+   "desde": "2026-12-17T21:20:44+00:00"
   }
  ]
 }
