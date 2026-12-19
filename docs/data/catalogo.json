@@ -51,17 +51,6 @@
    "precio": 1339.99
   },
   {
-   "lista": "openbox",
-   "modelo": "SAMSUNG GALAXY S25 ULTRA",
-   "categoria": "android",
-   "color": "TITANIUM BLACK",
-   "capacidad": "512GB",
-   "bateria": 100,
-   "sim": "",
-   "precio": 919.99,
-   "grupo": "android_alta"
-  },
-  {
    "lista": "nuevos",
    "modelo": "IPHONE 16 FC",
    "categoria": "iphone",
@@ -278,6 +267,16 @@
   },
   {
    "lista": "gadgets",
+   "modelo": "DUALSENSE PS5 STARLIGHT BLUE V2",
+   "categoria": "palancas",
+   "color": "",
+   "capacidad": "",
+   "bateria": null,
+   "sim": "",
+   "precio": 104.99
+  },
+  {
+   "lista": "gadgets",
    "modelo": "MACBOOK AIR M5 13\"",
    "categoria": "macbook",
    "color": "MIDNIGHT",
@@ -337,17 +336,13 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-18T20:49:10+00:00",
- "revisado": "2026-12-19T15:42:44+00:00",
+ "actualizado": "2026-12-19T19:33:53+00:00",
+ "revisado": "2026-12-19T19:33:53+00:00",
  "noticias": null,
  "ingresos": [
   {
    "clave": "openbox|IPHONE 17 PRO MAX FC|COSMIC ORANGE|256GB",
    "desde": "2026-12-14T21:55:37+00:00"
-  },
-  {
-   "clave": "openbox|SAMSUNG GALAXY S25 ULTRA|TITANIUM BLACK|512GB",
-   "desde": "2026-12-15T19:12:49+00:00"
   },
   {
    "clave": "nuevos|IPHONE 16 FC|PINK|128GB",
@@ -376,6 +371,10 @@
   {
    "clave": "nuevos|IPHONE 17 FC|WHITE|256GB",
    "desde": "2026-12-14T20:44:26+00:00"
+  },
+  {
+   "clave": "gadgets|DUALSENSE PS5 STARLIGHT BLUE V2||",
+   "desde": "2026-12-19T19:33:53+00:00"
   }
  ]
 }
