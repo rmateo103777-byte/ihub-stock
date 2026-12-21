@@ -400,7 +400,7 @@ img[data-nz].nz-raw { opacity: 1; }
 <div class="util"><div class="wrap">
   <span class="loc"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg>Bodega IHUB · despachos a todo Ecuador</span>
   <span class="sep hide-s"></span><a class="hide-s" href="#/nosotros">Quiénes somos</a><a class="hide-s" href="#/contacto">Contacto</a>
-  <div class="r"><a href="https://instagram.com/ihub_ec" target="_blank" rel="noopener" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a><span class="sep"></span><a href="#/mayoristas" title="Precios por mayor">Mayoristas</a></div>
+  <div class="r"><a href="https://instagram.com/ihub_ec" target="_blank" rel="noopener" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></div>
 </div></div>
 <header class="top">
   <div class="wrap">
@@ -434,7 +434,6 @@ img[data-nz].nz-raw { opacity: 1; }
         <li><a href="#/garantia">Garantía y términos</a></li>
         <li><a href="#/como-comprar">Cómo comprar</a></li>
         <li><a href="#/nosotros">Quiénes somos</a></li>
-        <li><a href="#/mayoristas">Precios por mayor</a></li>
       </ul></div>
       <div><h4>Contáctanos</h4><ul>
         <li style="color:#8C98AB;font-size:12px">Ventas por WhatsApp</li>
@@ -759,7 +758,7 @@ function inicio() {
   const agotados = (cfg.siempre || []).filter(m => !sellados.some(g => g.modelo === m)).slice(0, Math.max(0, 8 - sellados.length));
   const enStock = D.productos.length, modelosN = new Set(D.productos.map(p => p.modelo)).size;
   const desdeOB = Math.min(...D.productos.filter(p => p.lista === "openbox" && p.sec === "iphone").map(p => p.precio));
-  const banner = cfg.banner || { etiqueta: "BODEGA", texto: "Precio de bodega, directo y sin intermediarios. ¿Tienes un negocio? Pide tu acceso de mayorista.", boton: "Ver precios por mayor", link: "#/mayoristas" };
+  const banner = cfg.banner || { etiqueta: "BODEGA", texto: "Precio de bodega, directo y sin intermediarios. Pide tu equipo por WhatsApp y te lo enviamos a todo Ecuador.", boton: "Cómo comprar", link: "#/como-comprar" };
 
   const bloques = ["mac", "ipad", "watch"].map((id, i) => bloque(id, todos, i)).join("");
   const audio = ordenar(todos.filter(g => g.sec === "airpods"));
@@ -864,7 +863,6 @@ function inicio() {
       <li>Open Box revisado uno por uno, con batería real indicada.</li>
       <li>Stock en vivo: si está en la web, está en bodega.</li>
       <li>Envíos a todo Ecuador desde Quito.</li>
-      <li>Precios por mayor para negocios y revendedores.</li>
     </ul>
     <a class="link" href="#/nosotros">Conoce más de IHUB ${ICO.arrow}</a>
   </div></section>`;
@@ -1041,8 +1039,7 @@ function nosotros() {
     <p>Para visitar un showroom, escríbenos antes por WhatsApp y te confirmamos dirección y que el equipo que buscas esté disponible.</p>
     <h3 id="contacto">Contacto</h3>
     <p>WhatsApp: <a class="link" target="_blank" rel="noopener" href="${wa("Hola IHUB")}">+593 96 260 8262</a><br>Instagram: <a class="link" href="https://instagram.com/ihub_ec" target="_blank" rel="noopener">@ihub_ec</a></p>
-    <h3>Mayoristas</h3><p>¿Tienes un negocio de celulares o tecnología? Pide tu acceso para ver nuestros precios por mayor.</p>
-    <p><a class="btn btn-p" href="#/mayoristas">Ver precios por mayor</a></p>`);
+`);
 }
 function mayoristas() {
   const APP = "../";
@@ -1148,7 +1145,7 @@ function pintarMenu(actual) {
   const conStock = SECCIONES.filter(s => s.id === "iphone" || D.productos.some(p => p.sec === s.id));
   const hayOferta = D.productos.some(p => p.oferta);
   const links = conStock.map(s => `<a href="#/c/${s.id}" class="${s.id === actual ? "on" : ""}">${s.nombre}</a>`).join("")
-    + `<a href="#/c/iphone/openbox" class="hot">Open Box</a>` + (hayOferta ? `<a href="#/ofertas" class="hot">Ofertas</a>` : "") + `<a href="#/mayoristas" class="green">Mayoristas</a>`;
+    + `<a href="#/c/iphone/openbox" class="hot">Open Box</a>` + (hayOferta ? `<a href="#/ofertas" class="hot">Ofertas</a>` : "");
   $("menu").innerHTML = links;
   $("sheet-nav").innerHTML = `<a href="#/">Inicio</a>` + links + `<a href="#/como-comprar">Cómo comprar</a><a href="#/garantia">Garantía</a><a href="#/nosotros">Quiénes somos</a>`;
   $("foot-cats").innerHTML = conStock.map(s => `<li><a href="#/c/${s.id}">${s.nombre}</a></li>`).join("") + `<li><a href="#/c/iphone/openbox">iPhone Open Box</a></li>`;
@@ -1239,7 +1236,6 @@ function ruta() {
   else if (a === "garantia") html = garantia();
   else if (a === "nosotros" || a === "contacto") html = nosotros();
   else if (a === "como-comprar") html = comoComprar();
-  else if (a === "mayoristas") html = mayoristas();
   else html = inicio();
   $("app").innerHTML = html;
   pintarMenu(a === "c" ? b : a === "p" && SEL ? SEL.g.sec : "");
@@ -1268,7 +1264,7 @@ async function cargar(primera) {
     if (!primera) { pintarCarrito(); return; }
     const mins = Math.round((Date.now() - Date.parse(D.revisado)) / 60000);
     $("upd").textContent = isFinite(mins) ? `Stock revisado hace ${mins < 60 ? mins + " min" : Math.round(mins / 60) + " h"}` : "";
-    const msgs = cfg.mensajes || ["Precio de bodega", "Sellados con 12 meses de garantía", "Open Box con batería verificada", "Envíos a todo Ecuador", "Showrooms autorizados en Guaranda", "Stock en vivo: si está en la web, está en bodega", "Pedidos por WhatsApp", "Precios por mayor para negocios", "Contrato de compraventa con IMEI"];
+    const msgs = cfg.mensajes || ["Precio de bodega", "Sellados con 12 meses de garantía", "Open Box con batería verificada", "Envíos a todo Ecuador", "Showrooms autorizados en Guaranda", "Stock en vivo: si está en la web, está en bodega", "Pedidos por WhatsApp", "Contrato de compraventa con IMEI"];
     const ofs = ofertasActivas(cfg), dmax = Math.max(0, ...ofs.map(o => +o.descuento || 0));
     if (ofs.some(o => o.modelo === "*") && !cfg.mensajes) msgs.unshift(`🎄 ${cfg.campana || "Ofertas"}: ${ofs.every(o => +o.descuento === dmax) ? "" : "hasta "}-$${dmax} en todo el stock ${finTexto(ofs.find(o => o.modelo === "*").hasta)}`.trim());
     else if (ofs.length > 4 && !cfg.mensajes) msgs.unshift(`🔥 ${cfg.campana || "Ofertas"}: hasta -$${dmax} en todo el stock ${finTexto(ofs[0].hasta)}`.trim());
