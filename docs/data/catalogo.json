@@ -8,7 +8,7 @@
    "capacidad": "128GB",
    "bateria": 87,
    "sim": "eSIM",
-   "precio": 769.99
+   "precio": 799.99
   },
   {
    "lista": "openbox",
@@ -18,7 +18,7 @@
    "capacidad": "128GB",
    "bateria": 88,
    "sim": "eSIM",
-   "precio": 769.99
+   "precio": 799.99
   },
   {
    "lista": "openbox",
@@ -28,7 +28,7 @@
    "capacidad": "128GB",
    "bateria": 89,
    "sim": "eSIM",
-   "precio": 769.99
+   "precio": 799.99
   },
   {
    "lista": "openbox",
@@ -38,7 +38,7 @@
    "capacidad": "256GB",
    "bateria": 89,
    "sim": "eSIM",
-   "precio": 809.99
+   "precio": 839.99
   },
   {
    "lista": "openbox",
@@ -48,7 +48,7 @@
    "capacidad": "256GB",
    "bateria": 94,
    "sim": "eSIM",
-   "precio": 1339.99
+   "precio": 1369.99
   },
   {
    "lista": "nuevos",
@@ -58,7 +58,7 @@
    "capacidad": "128GB",
    "bateria": 100,
    "sim": "Chip físico",
-   "precio": 959.99
+   "precio": 989.99
   },
   {
    "lista": "nuevos",
@@ -68,7 +68,7 @@
    "capacidad": "128GB",
    "bateria": 100,
    "sim": "Chip físico",
-   "precio": 959.99
+   "precio": 989.99
   },
   {
    "lista": "nuevos",
@@ -78,7 +78,7 @@
    "capacidad": "128GB",
    "bateria": 100,
    "sim": "Chip físico",
-   "precio": 959.99
+   "precio": 989.99
   },
   {
    "lista": "nuevos",
@@ -88,7 +88,7 @@
    "capacidad": "128GB",
    "bateria": 100,
    "sim": "Chip físico",
-   "precio": 959.99
+   "precio": 989.99
   },
   {
    "lista": "nuevos",
@@ -98,7 +98,7 @@
    "capacidad": "256GB",
    "bateria": 100,
    "sim": "Chip físico",
-   "precio": 1169.99
+   "precio": 1199.99
   },
   {
    "lista": "nuevos",
@@ -108,7 +108,7 @@
    "capacidad": "256GB",
    "bateria": 100,
    "sim": "Chip físico",
-   "precio": 1169.99
+   "precio": 1199.99
   },
   {
    "lista": "nuevos",
@@ -118,7 +118,7 @@
    "capacidad": "1TB",
    "bateria": 100,
    "sim": "",
-   "precio": 3119.99
+   "precio": 3149.99
   },
   {
    "lista": "nuevos",
@@ -172,7 +172,7 @@
    "capacidad": "256GB",
    "bateria": 100,
    "sim": "",
-   "precio": 205.0
+   "precio": 202.0
   },
   {
    "lista": "nuevos",
@@ -182,7 +182,7 @@
    "capacidad": "256GB",
    "bateria": 100,
    "sim": "",
-   "precio": 205.0
+   "precio": 202.0
   },
   {
    "lista": "gadgets",
@@ -202,7 +202,8 @@
    "capacidad": "",
    "bateria": 100,
    "sim": "",
-   "precio": 204.99
+   "precio": 229.98,
+   "grupo": "airpods"
   },
   {
    "lista": "gadgets",
@@ -212,7 +213,8 @@
    "capacidad": "",
    "bateria": 100,
    "sim": "",
-   "precio": 290.0
+   "precio": 314.99,
+   "grupo": "airpods"
   },
   {
    "lista": "gadgets",
@@ -262,7 +264,7 @@
    "capacidad": "512GB",
    "bateria": 100,
    "sim": "",
-   "precio": 1519.99
+   "precio": 1529.99
   },
   {
    "lista": "gadgets",
@@ -272,7 +274,7 @@
    "capacidad": "512GB",
    "bateria": 100,
    "sim": "",
-   "precio": 1519.99
+   "precio": 1529.99
   },
   {
    "lista": "gadgets",
@@ -282,7 +284,7 @@
    "capacidad": "512GB",
    "bateria": 100,
    "sim": "",
-   "precio": 1519.99
+   "precio": 1529.99
   },
   {
    "lista": "gadgets",
@@ -312,7 +314,8 @@
    "capacidad": "256GB",
    "bateria": 100,
    "sim": "",
-   "precio": 295.0
+   "precio": 305.0,
+   "grupo": "tablet_android"
   },
   {
    "lista": "gadgets",
@@ -322,11 +325,12 @@
    "capacidad": "256GB",
    "bateria": 100,
    "sim": "",
-   "precio": 295.0
+   "precio": 305.0,
+   "grupo": "tablet_android"
   }
  ],
- "actualizado": "2026-12-21T20:06:02+00:00",
- "revisado": "2026-12-21T21:21:21+00:00",
+ "actualizado": "2026-12-21T21:38:02+00:00",
+ "revisado": "2026-12-21T21:38:02+00:00",
  "noticias": null,
  "ingresos": [
   {
