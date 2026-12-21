@@ -752,7 +752,9 @@ function tarjetaAgotada(modelo) {
 function inicio() {
   const cfg = D.cfg, todos = grupos();
   const hc = cfg.hero_campana && Date.now() <= finDe(cfg.hero_campana.hasta) ? cfg.hero_campana : {};  // portada temporal (vuelve sola al pasar "hasta")
-  const destacado = hc.destacado || cfg.destacado || "IPHONE 18 PRO MAX";
+  const quiere = hc.destacado || cfg.destacado || "IPHONE 18 PRO MAX";
+  const haySellado = m => D.productos.some(p => p.modelo === m && p.lista === "nuevos");  // la portada nunca muestra un equipo agotado
+  const destacado = haySellado(quiere) ? quiere : ((cfg.siempre || []).find(haySellado) || (D.productos.find(p => p.lista === "nuevos" && p.sec === "iphone") || {}).modelo || quiere);
   const heroImg = cfg.imagen_destacado || fotoReal(destacado, "") || IMG960(imagen(destacado));
   const sellados = ordenar(todos.filter(g => g.sec === "iphone" && g.lista === "nuevos"));
   const agotados = (cfg.siempre || []).filter(m => !sellados.some(g => g.modelo === m)).slice(0, Math.max(0, 8 - sellados.length));
