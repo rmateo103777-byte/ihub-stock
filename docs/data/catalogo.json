@@ -104,16 +104,6 @@
    "lista": "nuevos",
    "modelo": "IPHONE 17 FC",
    "categoria": "iphone",
-   "color": "LAVENDER",
-   "capacidad": "256GB",
-   "bateria": 100,
-   "sim": "Chip físico",
-   "precio": 1169.99
-  },
-  {
-   "lista": "nuevos",
-   "modelo": "IPHONE 17 FC",
-   "categoria": "iphone",
    "color": "WHITE",
    "capacidad": "256GB",
    "bateria": 100,
@@ -236,17 +226,6 @@
   },
   {
    "lista": "gadgets",
-   "modelo": "APPLE WATCH SE 3 44MM",
-   "categoria": "otros",
-   "color": "MIDNIGHT",
-   "capacidad": "32GB",
-   "bateria": 100,
-   "sim": "",
-   "precio": 405.0,
-   "grupo": "watch"
-  },
-  {
-   "lista": "gadgets",
    "modelo": "DUALSENSE PS5 CAMUFLAJE",
    "categoria": "palancas",
    "color": "",
@@ -317,6 +296,16 @@
   },
   {
    "lista": "gadgets",
+   "modelo": "PS5 DISCO SLIM SIN JUEGO",
+   "categoria": "otros",
+   "color": "WHITE",
+   "capacidad": "1TB",
+   "bateria": 100,
+   "sim": "",
+   "precio": 934.99
+  },
+  {
+   "lista": "gadgets",
    "modelo": "REDMI PAD 2 8GB RAM",
    "categoria": "android",
    "color": "GRAPHITE GRAY",
@@ -336,8 +325,8 @@
    "precio": 295.0
   }
  ],
- "actualizado": "2026-12-20T19:54:34+00:00",
- "revisado": "2026-12-21T09:16:17+00:00",
+ "actualizado": "2026-12-21T20:06:02+00:00",
+ "revisado": "2026-12-21T20:06:02+00:00",
  "noticias": null,
  "ingresos": [
   {
@@ -365,10 +354,6 @@
    "desde": "2026-12-14T20:44:26+00:00"
   },
   {
-   "clave": "nuevos|IPHONE 17 FC|LAVENDER|256GB",
-   "desde": "2026-12-14T20:44:26+00:00"
-  },
-  {
    "clave": "nuevos|IPHONE 17 FC|WHITE|256GB",
    "desde": "2026-12-14T20:44:26+00:00"
   },
@@ -386,10 +371,6 @@
   },
   {
    "clave": "gadgets|APPLE PENCIL PRO|WHITE|",
-   "desde": "2026-12-20T19:54:34+00:00"
-  },
-  {
-   "clave": "gadgets|APPLE WATCH SE 3 44MM|MIDNIGHT|32GB",
    "desde": "2026-12-20T19:54:34+00:00"
   },
   {
@@ -419,6 +400,10 @@
   {
    "clave": "gadgets|ORIGINAL 20W USB-C POWER ADAPTER|WHITE|",
    "desde": "2026-12-20T19:54:34+00:00"
+  },
+  {
+   "clave": "gadgets|PS5 DISCO SLIM SIN JUEGO|WHITE|1TB",
+   "desde": "2026-12-21T20:06:02+00:00"
   },
   {
    "clave": "gadgets|REDMI PAD 2 8GB RAM|GRAPHITE GRAY|256GB",
