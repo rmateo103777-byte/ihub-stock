@@ -298,16 +298,6 @@
   },
   {
    "lista": "gadgets",
-   "modelo": "PS5 DISCO SLIM SIN JUEGO",
-   "categoria": "otros",
-   "color": "WHITE",
-   "capacidad": "1TB",
-   "bateria": 100,
-   "sim": "",
-   "precio": 934.99
-  },
-  {
-   "lista": "gadgets",
    "modelo": "REDMI PAD 2 8GB RAM",
    "categoria": "android",
    "color": "GRAPHITE GRAY",
@@ -329,8 +319,8 @@
    "grupo": "tablet_android"
   }
  ],
- "actualizado": "2026-12-21T21:38:02+00:00",
- "revisado": "2026-12-21T21:38:02+00:00",
+ "actualizado": "2026-12-21T21:41:45+00:00",
+ "revisado": "2026-12-21T21:41:45+00:00",
  "noticias": null,
  "ingresos": [
   {
@@ -380,10 +370,6 @@
   {
    "clave": "gadgets|ORIGINAL 20W USB-C POWER ADAPTER|WHITE|",
    "desde": "2026-12-20T19:54:34+00:00"
-  },
-  {
-   "clave": "gadgets|PS5 DISCO SLIM SIN JUEGO|WHITE|1TB",
-   "desde": "2026-12-21T20:06:02+00:00"
   },
   {
    "clave": "gadgets|REDMI PAD 2 8GB RAM|GRAPHITE GRAY|256GB",
