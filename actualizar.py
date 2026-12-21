@@ -34,7 +34,7 @@ if os.environ.get("MARGENES_JSON"):  # en GitHub Actions: secreto con el conteni
 DIAS_NUEVO = 7  # cuántos días un producto recién llegado lleva la etiqueta "Nuevo"
 ANDROID_GAMA_ALTA = 500  # Android con precio de lista desde este monto (S23 Ultra en adelante) usa el margen "android_alta"
 ANDROID_GAMA_MEDIA = 300  # desde este monto y bajo la gama alta (S24+, S25 FE, Note 17 Pro…) usa "android_media"
-GRUPOS_EXTRA = ("android_alta", "android_media", "watch")  # márgenes opcionales; si faltan se usa la categoría normal
+GRUPOS_EXTRA = ("android_alta", "android_media", "watch", "airpods", "tablet_android")  # márgenes opcionales; si faltan se usa la categoría normal
 CATEGORIAS = ("iphone", "macbook_ultima_generacion", "macbook_anterior", "ipad",
               "android", "cubos", "palancas", "otros")
 
@@ -78,10 +78,14 @@ def categoria(modelo):
 def grupo_margen(modelo, base, ultimo_chip_mac):
     """Categoría de margen: la de la lista, con Android por gama y Apple Watch aparte."""
     cat = categoria(modelo)
+    if cat == "android" and re.search(r"\b(PAD|TAB)\b", modelo.upper()) and "tablet_android" in MARGENES:
+        return "tablet_android"  # Redmi Pad, Galaxy Tab… margen propio
     if cat == "android" and base >= ANDROID_GAMA_ALTA and "android_alta" in MARGENES:
         return "android_alta"
     if cat == "android" and base >= ANDROID_GAMA_MEDIA and "android_media" in MARGENES:
         return "android_media"
+    if cat == "otros" and "AIRPODS" in modelo.upper() and "airpods" in MARGENES:
+        return "airpods"
     if cat == "otros" and "APPLE WATCH" in modelo.upper() and "watch" in MARGENES:
         return "watch"
     if cat == "macbook":
