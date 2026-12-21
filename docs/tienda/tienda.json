@@ -27,6 +27,12 @@
       "hasta": "2026-12-25"
     },
     {
+      "modelo": "SAMSUNG GALAXY S25 ULTRA",
+      "descuento": 30,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
       "modelo": "XIAOMI REDMI NOTE 17 PRO 8GB RAM",
       "descuento": 30,
       "texto": "Descuento Navidad",
@@ -39,14 +45,212 @@
       "hasta": "2026-12-25"
     },
     {
-      "modelo": "ZTE NUVIA V80 MAX",
+      "modelo": "ORIGINAL 20W USB-C POWER ADAPTER",
       "descuento": 30,
       "texto": "Descuento Navidad",
       "hasta": "2026-12-25"
     },
     {
-      "modelo": "ORIGINAL 20W USB-C POWER ADAPTER",
-      "descuento": 30,
+      "modelo": "IPHONE 18 PRO MAX",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 18 PRO",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE DUO",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 17 PRO MAX",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 17 PRO MAX FC",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 17 PRO",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 17 PRO FC",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 17 AIR",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 17",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 17 FC",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 17E",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 16 PRO MAX",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 16 PRO",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 16 PLUS",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 16",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 16 FC",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 16E",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 15 PRO MAX",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 15 PRO",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 15 PLUS",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 15",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 14 PRO MAX",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 14 PRO",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 14 PLUS",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 14",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 13 PRO MAX",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 13 PRO",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "IPHONE 13",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "MACBOOK AIR M5 13\"",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "MACBOOK AIR M5 15\"",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "MACBOOK AIR M4 13\"",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "MACBOOK AIR M4 15\"",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "MACBOOK PRO M5 14\"",
+      "descuento": 50,
+      "texto": "Descuento Navidad",
+      "hasta": "2026-12-25"
+    },
+    {
+      "modelo": "MACBOOK PRO M4 14\"",
+      "descuento": 50,
       "texto": "Descuento Navidad",
       "hasta": "2026-12-25"
     }
