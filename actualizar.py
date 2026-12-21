@@ -242,15 +242,17 @@ def leer_fuente():
         listas = [o for o in opciones if o and not o.upper().startswith("SELECCIONA")]
         print("Listas encontradas:", listas)
 
+        previa = None
         for lista in listas:
-            filas = leer_lista(pag, app, combo, lista)
+            filas = leer_lista(pag, app, combo, lista, previa)
+            previa = filas
             print(f"  {lista}: {len(filas)} productos")
             crudo += [(lista, *f) for f in filas if f[0] and f[2]]
         nav.close()
     return crudo, noticias
 
 
-def leer_lista(pag, app, combo, lista, intentos=4):
+def leer_lista(pag, app, combo, lista, previa=None, intentos=4):
     """Abre una lista y espera a que estén TODAS sus tarjetas (las que dice "· N modelos").
     Si no cuadran después de varios intentos, aborta para no publicar un stock incompleto."""
     for intento in range(1, intentos + 1):
@@ -270,8 +272,12 @@ def leer_lista(pag, app, combo, lista, intentos=4):
                 e.querySelector('.item-detalle')?.innerText || '',
                 e.querySelector('.item-precio')?.innerText || ''])"""
         )
-        if len(filas) == esperado:
+        if len(filas) == esperado and filas != previa:
             return filas
+        if filas == previa:  # la fuente dejó dibujadas las tarjetas de la lista anterior (pasó el 19-dic)
+            print(f"  {lista}: salieron las mismas tarjetas de la lista anterior; reintento {intento}/{intentos}…")
+            pag.wait_for_timeout(3000)
+            continue
         print(f"  {lista}: leí {len(filas)} de {esperado}; reintento {intento}/{intentos}…")
         pag.wait_for_timeout(2000)
     sys.exit(f"{lista}: no se pudieron leer los {esperado} productos; no se publica nada para no dejar el stock incompleto.")
