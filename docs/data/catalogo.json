@@ -92,16 +92,6 @@
   },
   {
    "lista": "nuevos",
-   "modelo": "IPHONE 17 FC",
-   "categoria": "iphone",
-   "color": "WHITE",
-   "capacidad": "256GB",
-   "bateria": 100,
-   "sim": "Chip físico",
-   "precio": 1199.99
-  },
-  {
-   "lista": "nuevos",
    "modelo": "IPHONE DUO",
    "categoria": "iphone",
    "color": "NIGHT SKY",
@@ -309,8 +299,8 @@
    "grupo": "tablet_android"
   }
  ],
- "actualizado": "2026-12-22T02:13:28+00:00",
- "revisado": "2026-12-22T09:09:40+00:00",
+ "actualizado": "2026-12-22T17:51:57+00:00",
+ "revisado": "2026-12-22T17:51:57+00:00",
  "noticias": null,
  "ingresos": [
   {
