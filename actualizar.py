@@ -317,6 +317,21 @@ def calcular_ingresos(productos, anterior, ahora):
     return ingresos
 
 
+def avisar_fotos_faltantes(productos):
+    """Avisa en el registro qué modelo + color no tiene foto propia en tienda.json. Nunca detiene la actualización."""
+    try:
+        fotos = json.loads((RAIZ / "docs" / "tienda" / "tienda.json").read_text(encoding="utf-8")).get("imagenes", {})
+        for modelo, color in sorted({(p["modelo"], (p.get("color") or "").upper()) for p in productos}):
+            clave = max((k for k in fotos if modelo.startswith(k)), key=len, default=None)
+            colores = [str(f.get("color") or "").upper() for f in fotos.get(clave, []) if isinstance(f, dict)]
+            if not clave:
+                print(f"::warning::Sin foto: {modelo} {color}")
+            elif color and any(colores) and not any(c and c in color for c in colores):
+                print(f"::warning::Falta la foto en color {color}: {modelo}")
+    except Exception as e:
+        print("No se pudo revisar las fotos:", e)
+
+
 def main():
     global MARGENES
     if SUPABASE_URL and SUPABASE_KEY:
@@ -351,6 +366,7 @@ def main():
     SALIDA.write_text(json.dumps(nuevo, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"Catálogo actualizado: {len(productos)} productos." if cambio else "Sin cambios en el stock (revisado).")
     print(f"Recién llegados (últimos {DIAS_NUEVO} días): {len(nuevo['ingresos'])}")
+    avisar_fotos_faltantes(productos)
 
     if SUPABASE_URL and SUPABASE_KEY:
         r = supabase("rpc/publicar_catalogo", {"productos": productos, "revisado": ahora})
