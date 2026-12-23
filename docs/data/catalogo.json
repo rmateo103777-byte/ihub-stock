@@ -6,7 +6,7 @@
    "categoria": "iphone",
    "color": "BLUE",
    "capacidad": "128GB",
-   "bateria": 77,
+   "bateria": 85,
    "sim": "eSIM",
    "precio": 479.99
   },
@@ -16,89 +16,9 @@
    "categoria": "iphone",
    "color": "PURPLE",
    "capacidad": "128GB",
-   "bateria": 71,
-   "sim": "eSIM",
-   "precio": 479.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 14 DAI",
-   "categoria": "iphone",
-   "color": "STARLIGHT",
-   "capacidad": "128GB",
-   "bateria": 77,
-   "sim": "eSIM",
-   "precio": 479.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 14 PRO DAI",
-   "categoria": "iphone",
-   "color": "DEEP PURPLE",
-   "capacidad": "128GB",
-   "bateria": 82,
-   "sim": "eSIM",
-   "precio": 619.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 14 PRO DAI",
-   "categoria": "iphone",
-   "color": "DEEP PURPLE",
-   "capacidad": "256GB",
-   "bateria": 88,
-   "sim": "eSIM",
-   "precio": 645.0
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 14 PRO DAI",
-   "categoria": "iphone",
-   "color": "SILVER",
-   "capacidad": "256GB",
-   "bateria": 76,
-   "sim": "eSIM",
-   "precio": 645.0
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 14 PRO DAI",
-   "categoria": "iphone",
-   "color": "SPACE BLACK",
-   "capacidad": "256GB",
-   "bateria": 74,
-   "sim": "eSIM",
-   "precio": 645.0
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 14 PRO DAI",
-   "categoria": "iphone",
-   "color": "DEEP PURPLE",
-   "capacidad": "512GB",
-   "bateria": 75,
-   "sim": "eSIM",
-   "precio": 655.0
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 14 PRO MAX DAI",
-   "categoria": "iphone",
-   "color": "DEEP PURPLE",
-   "capacidad": "128GB",
    "bateria": 85,
    "sim": "eSIM",
-   "precio": 659.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 14 PRO MAX DAI",
-   "categoria": "iphone",
-   "color": "SPACE BLACK",
-   "capacidad": "128GB",
-   "bateria": 75,
-   "sim": "eSIM",
-   "precio": 659.99
+   "precio": 479.99
   },
   {
    "lista": "openbox",
@@ -106,7 +26,7 @@
    "categoria": "iphone",
    "color": "BLACK",
    "capacidad": "128GB",
-   "bateria": 80,
+   "bateria": 81,
    "sim": "eSIM",
    "precio": 629.99
   },
@@ -116,7 +36,7 @@
    "categoria": "iphone",
    "color": "BLUE",
    "capacidad": "128GB",
-   "bateria": 74,
+   "bateria": 76,
    "sim": "eSIM",
    "precio": 629.99
   },
@@ -136,49 +56,9 @@
    "categoria": "iphone",
    "color": "PINK",
    "capacidad": "128GB",
-   "bateria": 76,
-   "sim": "eSIM",
-   "precio": 629.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 15 PRO DAI",
-   "categoria": "iphone",
-   "color": "BLACK TITANIUM",
-   "capacidad": "128GB",
    "bateria": 83,
    "sim": "eSIM",
-   "precio": 689.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 15 PRO DAI",
-   "categoria": "iphone",
-   "color": "WHITE TITANIUM",
-   "capacidad": "128GB",
-   "bateria": 73,
-   "sim": "eSIM",
-   "precio": 689.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 15 PRO DAI",
-   "categoria": "iphone",
-   "color": "BLACK TITANIUM",
-   "capacidad": "256GB",
-   "bateria": 79,
-   "sim": "eSIM",
-   "precio": 719.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 15 PRO DAI",
-   "categoria": "iphone",
-   "color": "NATURAL TITANIUM",
-   "capacidad": "256GB",
-   "bateria": 87,
-   "sim": "eSIM",
-   "precio": 719.99
+   "precio": 629.99
   },
   {
    "lista": "openbox",
@@ -212,41 +92,11 @@
   },
   {
    "lista": "openbox",
-   "modelo": "IPHONE 16 PRO DAI",
-   "categoria": "iphone",
-   "color": "DESERT TITANIUM",
-   "capacidad": "256GB",
-   "bateria": 82,
-   "sim": "eSIM",
-   "precio": 819.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 17 DAI",
-   "categoria": "iphone",
-   "color": "LAVENDER",
-   "capacidad": "256GB",
-   "bateria": 90,
-   "sim": "eSIM",
-   "precio": 959.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 17 PRO DAI",
-   "categoria": "iphone",
-   "color": "COSMIC ORANGE",
-   "capacidad": "256GB",
-   "bateria": 92,
-   "sim": "eSIM",
-   "precio": 1219.99
-  },
-  {
-   "lista": "openbox",
    "modelo": "IPHONE 17 PRO MAX FC",
    "categoria": "iphone",
    "color": "COSMIC ORANGE",
    "capacidad": "256GB",
-   "bateria": 94,
+   "bateria": 99,
    "sim": "eSIM",
    "precio": 1369.99
   },
@@ -479,8 +329,8 @@
    "grupo": "tablet_android"
   }
  ],
- "actualizado": "2026-12-23T17:46:03+00:00",
- "revisado": "2026-12-23T17:46:03+00:00",
+ "actualizado": "2026-12-23T20:25:56+00:00",
+ "revisado": "2026-12-23T20:25:56+00:00",
  "noticias": null,
  "ingresos": [
   {
@@ -489,38 +339,6 @@
   },
   {
    "clave": "openbox|IPHONE 14 DAI|PURPLE|128GB",
-   "desde": "2026-12-23T17:18:21+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 14 DAI|STARLIGHT|128GB",
-   "desde": "2026-12-23T17:18:21+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 14 PRO DAI|DEEP PURPLE|128GB",
-   "desde": "2026-12-23T17:18:21+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 14 PRO DAI|DEEP PURPLE|256GB",
-   "desde": "2026-12-23T17:18:21+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 14 PRO DAI|SILVER|256GB",
-   "desde": "2026-12-23T17:18:21+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 14 PRO DAI|SPACE BLACK|256GB",
-   "desde": "2026-12-23T17:18:21+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 14 PRO DAI|DEEP PURPLE|512GB",
-   "desde": "2026-12-23T17:18:21+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 14 PRO MAX DAI|DEEP PURPLE|128GB",
-   "desde": "2026-12-23T17:18:21+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 14 PRO MAX DAI|SPACE BLACK|128GB",
    "desde": "2026-12-23T17:18:21+00:00"
   },
   {
@@ -537,34 +355,6 @@
   },
   {
    "clave": "openbox|IPHONE 15 DAI|PINK|128GB",
-   "desde": "2026-12-23T17:18:21+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 15 PRO DAI|BLACK TITANIUM|128GB",
-   "desde": "2026-12-23T17:18:21+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 15 PRO DAI|WHITE TITANIUM|128GB",
-   "desde": "2026-12-23T17:18:21+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 15 PRO DAI|BLACK TITANIUM|256GB",
-   "desde": "2026-12-23T17:18:21+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 15 PRO DAI|NATURAL TITANIUM|256GB",
-   "desde": "2026-12-23T17:18:21+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 16 PRO DAI|DESERT TITANIUM|256GB",
-   "desde": "2026-12-23T17:18:21+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 17 DAI|LAVENDER|256GB",
-   "desde": "2026-12-23T17:18:21+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 17 PRO DAI|COSMIC ORANGE|256GB",
    "desde": "2026-12-23T17:18:21+00:00"
   }
  ]
