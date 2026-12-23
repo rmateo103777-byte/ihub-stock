@@ -123,7 +123,7 @@ header.top .wrap { display: flex; align-items: center; gap: 20px; height: 64px; 
 /* Tarjetas */
 .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
 @media (max-width: 1000px) { .grid { grid-template-columns: repeat(3, 1fr); } }
-@media (max-width: 720px) { .grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } .badge { font-size: 9px; letter-spacing: .05em; } .card .row { flex-wrap: wrap; gap: 4px; } .card .price { font-size: 16px; } }
+@media (max-width: 720px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .badge { font-size: 9px; letter-spacing: .05em; } .card .row { flex-wrap: wrap; gap: 4px; } .card .price { font-size: 16px; } }
 .card { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 10px 10px 16px; display: flex; flex-direction: column; transition: box-shadow .2s, transform .2s, border-color .2s; position: relative; }
 .card:hover { box-shadow: 0 18px 40px -22px rgba(14,23,38,.35); transform: translateY(-3px); border-color: #D6DEE8; }
 .card .ph { background: #F5F7FA; border-radius: 16px; aspect-ratio: 1; display: grid; place-items: center; overflow: hidden; margin-bottom: 14px; }
@@ -146,6 +146,7 @@ header.top .wrap { display: flex; align-items: center; gap: 20px; height: 64px; 
 .badge.new { background: #E6F6EF; color: var(--good); }
 .badge.out { background: #F1F2F4; color: #6B7280; }
 .badge.dark { background: var(--fg); color: #fff; }
+@media (max-width: 720px) { .badge { font-size: 9px; letter-spacing: .02em; padding: 4px 7px; white-space: nowrap; } .card .corner { left: 14px; top: 14px; gap: 4px; } }
 
 /* Sellado u Open Box */
 .versus { text-align: center; max-width: 720px; margin: 0 auto; }
@@ -379,7 +380,7 @@ img[data-nz].nz-raw { opacity: 1; }
 .nav26 p { margin: 0; color: var(--muted); }
 .nav26-btns { display: flex; flex-wrap: wrap; gap: 10px; }
 @media (max-width: 640px) { .nav26-btns, .nav26-btns .btn { width: 100%; } }
-.ofz .wrap { display: grid; gap: 28px; padding-top: 48px; padding-bottom: 52px; }
+.ofz .wrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; padding-top: 48px; padding-bottom: 52px; }
 .ofz-txt { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 18px 32px; }
 .ofz-txt > div:first-child { max-width: 720px; }
 .ofz-tag { display: inline-block; background: #fff; color: var(--offer); font-weight: 800; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; }
@@ -391,7 +392,7 @@ img[data-nz].nz-raw { opacity: 1; }
 .ofz-btn { background: #fff; color: var(--offer); }
 .ofz-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
 .ofz-grid .card { color: var(--fg); }
-@media (max-width: 980px) { .ofz-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 980px) { .ofz-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .menu a[href="#/ofertas"] { color: var(--offer); }
 </style>
 </head>
@@ -676,14 +677,14 @@ const reloj = h => h ? `<span class="of-clock" data-fin="${esc(h)}">${quedan(h)}
 setInterval(() => document.querySelectorAll("[data-fin]").forEach(e => { e.textContent = quedan(e.dataset.fin); }), 30000);
 
 function preparar(d, cfg) {
-  const nuevos = new Set((d.ingresos || []).map(i => i.clave));
+  const nuevos = new Map((d.ingresos || []).map(i => [i.clave, Date.parse(i.desde) || 1]));
   const ofertas = ofertasActivas(cfg);
   const productos = d.productos.map(p => {
     if (!p.color && /DUALSENSE/.test(p.modelo)) p = { ...p, color: /GALACTIC/.test(p.modelo) ? "GALACTIC PURPLE" : /CAMUFLAJE|CAMO/.test(p.modelo) ? "GRAY CAMO" : /WHITE/.test(p.modelo) ? "WHITE" : /BLACK/.test(p.modelo) ? "BLACK" : "" };
     const o = ofertas.find(o => o.modelo === p.modelo && (!o.lista || o.lista === p.lista)) || ofertas.find(o => o.modelo === "*" && (!o.lista || o.lista === p.lista));  // "*" = todo el stock
     const id = slug([p.lista, p.modelo, p.color, p.capacidad, p.bateria || ""].join(" "));
     const bateria = p.lista === "openbox" ? p.bateria : null;
-    return { ...p, bateria, id, sec: seccionDe(p), nuevo: nuevos.has([p.lista, p.modelo, p.color, p.capacidad].join("|")),
+    return { ...p, bateria, id, sec: seccionDe(p), nuevo: nuevos.has([p.lista, p.modelo, p.color, p.capacidad].join("|")), llego: nuevos.get([p.lista, p.modelo, p.color, p.capacidad].join("|")) || 0,
       antes: o?.descuento ? p.precio : null, precio: o?.descuento ? Math.max(0, p.precio - o.descuento) : p.precio, oferta: o ? (o.texto || "Oferta") : "", hasta: o?.hasta || "" };
   });
   return { productos, cfg, revisado: d.revisado || d.actualizado };
@@ -697,7 +698,7 @@ function grupos(filtro = () => true) {
     g.get(k).items.push(p);
   }
   return [...g.values()].map(x => ({ ...x, desde: Math.min(...x.items.map(i => i.precio)), antes: [...x.items].sort((a, b) => a.precio - b.precio)[0].antes,
-    nuevo: x.items.some(i => i.nuevo), oferta: x.items.find(i => i.oferta)?.oferta, hasta: x.items.find(i => i.hasta)?.hasta }));
+    nuevo: x.items.some(i => i.nuevo), llego: Math.max(...x.items.map(i => i.llego || 0)), oferta: x.items.find(i => i.oferta)?.oferta, hasta: x.items.find(i => i.hasta)?.hasta }));
 }
 const rango = m => { const n = parseInt((m.match(/\d+/) || [0])[0]); return (/DUO/.test(m) ? 99 : n) * 10 + (/PRO MAX|ULTRA/.test(m) ? 3 : /PRO/.test(m) ? 2 : /AIR|PLUS/.test(m) ? 1 : 0); };
 const ordenar = arr => arr.sort((a, b) => (a.lista === "openbox") - (b.lista === "openbox") || rango(b.modelo) - rango(a.modelo) || b.desde - a.desde);
@@ -755,7 +756,11 @@ function inicio() {
   const quiere = hc.destacado || cfg.destacado || "IPHONE 18 PRO MAX";
   const haySellado = m => D.productos.some(p => p.modelo === m && p.lista === "nuevos");  // la portada nunca muestra un equipo agotado
   const destacado = haySellado(quiere) ? quiere : ((cfg.siempre || []).find(haySellado) || (D.productos.find(p => p.lista === "nuevos" && p.sec === "iphone") || {}).modelo || quiere);
-  const heroImg = cfg.imagen_destacado || fotoReal(destacado, "") || IMG960(imagen(destacado));
+  // Lo último que entró va primero: ocupa la portada y la sección "Recién llegados" (dura lo mismo que la etiqueta).
+  const recientes = todos.filter(g => g.llego).sort((a, b) => b.llego - a.llego || (b.sec === "iphone") - (a.sec === "iphone") || rango(b.modelo) - rango(a.modelo));
+  const estrella = hc.destacado ? null : recientes[0];
+  const heroM = estrella ? estrella.modelo : destacado, heroUrl = estrella ? urlG(estrella) : `#/p/nuevos/${slug(destacado)}`;
+  const heroImg = estrella ? fotoReal(heroM, estrella.items.find(i => i.llego === estrella.llego).color) : cfg.imagen_destacado || fotoReal(destacado, "") || IMG960(imagen(destacado));
   const sellados = ordenar(todos.filter(g => g.sec === "iphone" && g.lista === "nuevos"));
   const agotados = (cfg.siempre || []).filter(m => !sellados.some(g => g.modelo === m)).slice(0, Math.max(0, 8 - sellados.length));
   const enStock = D.productos.length, modelosN = new Set(D.productos.map(p => p.modelo)).size;
@@ -776,11 +781,14 @@ function inicio() {
       <div class="btns"><a class="btn btn-p" href="#/c/iphone/sellados">Ver Sellados</a><a class="btn btn-o" href="#/c/iphone/openbox">Ver Open Box</a></div>
     </div>
     <div class="art"><div class="glow"></div>
-      <a href="#/p/nuevos/${slug(destacado)}" aria-label="${esc(nombre(destacado))}">${heroImg ? `<img ${/^https?:/.test(heroImg) && !/wikimedia/.test(heroImg) ? "data-nz" : "src"}="${heroImg}" alt="${esc(nombre(destacado))}">` : ""}</a>
+      <a href="${heroUrl}" aria-label="${esc(nombre(heroM))}">${heroImg ? `<img ${/^https?:/.test(heroImg) && !/wikimedia/.test(heroImg) ? "data-nz" : "src"}="${heroImg}" alt="${esc(nombre(heroM))}">` : esc(nombre(heroM))}</a>
       <span class="pill a"><i></i>Stock en vivo · ${enStock} equipos</span>
-      <span class="pill b">${esc(hc.etiqueta || "Nuevo: " + nombre(destacado))}</span>
+      <span class="pill b">${esc(estrella ? `Recién llegado: ${nombre(heroM)}${estrella.lista === "openbox" ? " · Open Box" : ""}` : hc.etiqueta || "Nuevo: " + nombre(destacado))}</span>
     </div>
   </div></section>
+  ${recientes.length ? `<section class="sec card-bg"><div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Lo último en bodega</span><h2>Recién llegados</h2></div></div>
+    <div class="grid">${recientes.slice(0, 8).map(tarjeta).join("")}</div></div></section>` : ""}
   ${navidad(cfg)}
   ${promo()}
   <section class="trust"><div class="wrap">
