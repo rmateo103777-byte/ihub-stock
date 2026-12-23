@@ -88,7 +88,7 @@ header.top .wrap { display: flex; align-items: center; gap: 20px; height: 64px; 
 .hero p { color: var(--muted); font-size: 18px; max-width: 440px; margin: 18px 0 30px; }
 .hero .btns { display: flex; gap: 12px; flex-wrap: wrap; }
 .hero .art { position: relative; display: grid; place-items: center; }
-.hero .art img { width: min(500px, 100%); aspect-ratio: 1 / 1.05; object-fit: contain; filter: drop-shadow(0 30px 40px rgba(14,23,38,.18)); animation: up .9s cubic-bezier(.2,.8,.2,1) both; position: relative; }
+.hero .art img { width: min(500px, 100%); aspect-ratio: 1 / 1.05; object-fit: contain; animation: up .9s cubic-bezier(.2,.8,.2,1) both; position: relative; }
 .hero .art .glow { position: absolute; width: 95%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgba(4,119,214,.16), transparent 65%); }
 .hero .pill { position: absolute; z-index: 2; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; font-size: 13px; font-weight: 600; box-shadow: 0 10px 30px -12px rgba(14,23,38,.25); display: flex; gap: 6px; align-items: center; }
 .hero .pill.a { top: 12%; left: 2%; } .hero .pill.b { bottom: 14%; right: 0; }
@@ -127,7 +127,7 @@ header.top .wrap { display: flex; align-items: center; gap: 20px; height: 64px; 
 .card { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 10px 10px 16px; display: flex; flex-direction: column; transition: box-shadow .2s, transform .2s, border-color .2s; position: relative; }
 .card:hover { box-shadow: 0 18px 40px -22px rgba(14,23,38,.35); transform: translateY(-3px); border-color: #D6DEE8; }
 .card .ph { background: #F5F7FA; border-radius: 16px; aspect-ratio: 1; display: grid; place-items: center; overflow: hidden; margin-bottom: 14px; }
-.card .ph img { width: 82%; height: 82%; object-fit: contain; transition: transform .35s; }
+.card .ph img { width: 82%; height: 82%; object-fit: contain; transition: transform .35s, opacity .3s; backface-visibility: hidden; }
 .card .ph img.cover { width: 100%; height: 100%; object-fit: cover; }
 .card:hover .ph img { transform: scale(1.04); }
 .card .badge { align-self: flex-start; margin: 0 6px 8px; }
@@ -227,8 +227,11 @@ header.top .wrap { display: flex; align-items: center; gap: 20px; height: 64px; 
 .pdp-head .meta { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; font-size: 13px; color: var(--muted); margin-top: 10px; }
 .pdp { display: grid; grid-template-columns: 1.08fr 1fr; gap: 44px; align-items: start; padding-bottom: 60px; }
 .gal { position: sticky; top: 84px; }
-.gal-main { background: #F2F4F7; border-radius: 28px; aspect-ratio: 1; display: grid; place-items: center; overflow: hidden; }
+.gal-main { position: relative; background: #F2F4F7; border-radius: 28px; aspect-ratio: 1; display: grid; place-items: center; overflow: hidden; }
 .gal-main img { width: 86%; height: 86%; object-fit: contain; }
+.gal-main > * { grid-area: 1 / 1; }
+.gal-main img { transition: opacity .28s ease; }
+.gal-main .ref { align-self: end; margin-bottom: 14px; font-size: 12px; color: var(--muted); background: #fff; border-radius: 999px; padding: 5px 12px; z-index: 1; }
 .gal-main img.fit { width: 80%; height: 80%; object-fit: contain; }
 .thumbs { display: flex; gap: 10px; margin-top: 12px; overflow-x: auto; }
 .thumbs button { width: 74px; height: 74px; border-radius: 14px; border: 2px solid transparent; padding: 0; overflow: hidden; background: #F2F4F7; cursor: pointer; flex: none; }
@@ -468,67 +471,105 @@ img[data-nz].nz-raw { opacity: 1; }
    Cada foto del fabricante viene con márgenes y fondos distintos. Aquí se quita el fondo
    (desde los bordes hacia adentro), se recorta al producto y se centra en un lienzo cuadrado
    con el mismo margen para todas. Resultado: todas las tarjetas se ven del mismo tamaño. */
-const NZ = new Map();
-function normalizar(url) {
-  if (NZ.has(url)) return NZ.get(url);
-  const pr = new Promise((ok, mal) => {
-    const im = new Image(); im.crossOrigin = "anonymous"; im.decoding = "async";
-    im.onerror = () => mal(new Error("img"));
-    im.onload = () => {
-      try {
-        const k = Math.min(1, 900 / Math.max(im.naturalWidth, im.naturalHeight));
-        const W = Math.max(1, Math.round(im.naturalWidth * k)), H = Math.max(1, Math.round(im.naturalHeight * k));
-        const c = document.createElement("canvas"); c.width = W; c.height = H;
-        const x = c.getContext("2d", { willReadFrequently: true }); x.drawImage(im, 0, 0, W, H);
-        const d = x.getImageData(0, 0, W, H), p = d.data;
-        // Quita el fondo por capas: blanco exterior, luego la caja gris interior si la hay.
-        const caja0 = (X0, Y0, X1, Y1) => {
-          let br = 0, bg = 0, bb = 0, n = 0;
-          for (const [cx, cy] of [[X0, Y0], [X1, Y0], [X0, Y1], [X1, Y1]]) { const o = (cy * W + cx) * 4; if (p[o + 3] > 200) { br += p[o]; bg += p[o + 1]; bb += p[o + 2]; n++; } }
-          if (n) { br /= n; bg /= n; bb /= n; }
-          const claro = n >= 3 && br > 196 && bg > 196 && bb > 196;
-          const es = i => { const o = i * 4; if (p[o + 3] < 24) return true; if (!claro) return false; return Math.abs(p[o] - br) + Math.abs(p[o + 1] - bg) + Math.abs(p[o + 2] - bb) < 30; };
-          const vis = new Uint8Array(W * H), pila = [];
-          for (let i = X0; i <= X1; i++) pila.push(Y0 * W + i, Y1 * W + i);
-          for (let j = Y0; j <= Y1; j++) pila.push(j * W + X0, j * W + X1);
-          while (pila.length) {
-            const i = pila.pop(); if (vis[i]) continue; vis[i] = 1;
-            const xx = i % W, yy = (i - xx) / W;
-            if (xx < X0 || xx > X1 || yy < Y0 || yy > Y1 || !es(i)) continue; p[i * 4 + 3] = 0;
-            pila.push(i - 1, i + 1, i - W, i + W);
-          }
-          let a0 = W, b0 = H, a1 = -1, b1 = -1;
-          for (let y = Y0; y <= Y1; y++) for (let xx = X0; xx <= X1; xx++) if (p[(y * W + xx) * 4 + 3] > 24) { if (xx < a0) a0 = xx; if (xx > a1) a1 = xx; if (y < b0) b0 = y; if (y > b1) b1 = y; }
-          return [a0, b0, a1, b1];
-        };
-        let r = [0, 0, W - 1, H - 1];
-        for (let k = 0; k < 3; k++) {
-          const q = caja0(...r);
-          if (q[2] < 0) { r = q; break; }
-          const igual = q[0] === r[0] && q[1] === r[1] && q[2] === r[2] && q[3] === r[3];
-          r = q; if (igual) break;
-        }
-        const [x0, y0, x1, y1] = r;
-        if (x1 < 0) return mal(new Error("vacía"));
-        x.putImageData(d, 0, 0);
-        const bw = x1 - x0 + 1, bh = y1 - y0 + 1, S = 800, caja = S * 0.8, e = Math.min(caja / bw, caja / bh);
-        const o = document.createElement("canvas"); o.width = S; o.height = S;
-        const ox = o.getContext("2d"); ox.imageSmoothingQuality = "high";
-        ox.drawImage(c, x0, y0, bw, bh, (S - bw * e) / 2, (S - bh * e) / 2, bw * e, bh * e);
-        o.toBlob(b => b ? ok(URL.createObjectURL(b)) : mal(new Error("blob")), "image/png");
-      } catch (err) { mal(err); }
-    };
-    im.src = url;
-  });
-  NZ.set(url, pr); return pr;
+const NZ = new Map(), TALLAS = [400, 800, 1200, 1600];
+/* Pide a cada marca su foto oficial en alta (nunca la miniatura), sea cual sea la URL guardada en tienda.json.
+   En las de Apple y PlayStation el equipo ocupa solo una parte del cuadro: "hd" en tienda.json guarda el encuadre
+   (x, y, ancho y alto de 0 a 1, píxeles reales del recorte y formato) para pedir únicamente el equipo, en su máximo detalle.
+   Si una foto nueva no trae "hd", el encuadre se calcula solo. */
+const ES_APPLE = /storeimages\.cdn-apple\.com$/, ES_PS = /gmedia\.playstation\.com$/;
+async function fotoHD(url, S) {
+  let u; try { u = new URL(url); } catch { return url; }
+  const base = u.origin + u.pathname, ap = ES_APPLE.test(u.host), fin = j => ap ? (j ? "&fmt=jpeg&qlt=92" : "&fmt=png-alpha") : "&qlt=92";
+  if (ap || ES_PS.test(u.host)) {
+    const hd = cajaHD(url), lado = S * .84;  // el equipo ocupa el 80 % del lienzo; el resto es margen del recorte
+    if (hd === "n") return `${base}?scl=1${fin(false)}`;  // original pequeño: se pide entero, tal cual es
+    if (hd) { const [x, y, w, h, pw, ph, f] = hd.split(","), k = Math.min(1, lado / Math.max(pw, ph)); return `${base}?cropN=${x},${y},${w},${h}&wid=${Math.round(pw * k)}${fin(f === "j")}`; }
+    const [x, y, w, h, pw, ph] = await MOTOR(`${base}?wid=500${fin(false)}`, 0);
+    return `${base}?cropN=${x},${y},${w},${h}&wid=${Math.round(pw * lado / Math.max(pw, ph))}${fin(false)}`;
+  }
+  if (u.host === "images.samsung.com") return `${base}?wid=1920&fmt=png-alpha`;
+  if (u.host === "cdn.shopify.com") { u.searchParams.set("width", Math.round(S * 1.6)); return u.href; }
+  return url;  // Xiaomi, ZTE…: la URL ya es el original
 }
+let CAJAS = null;
+const cajaHD = url => { if (!CAJAS && D) CAJAS = new Map(Object.values(D.cfg.imagenes || {}).flat().filter(x => x && x.hd).map(x => [x.url, x.hd])); return CAJAS ? CAJAS.get(url) : ""; };
+/* Recorte: corre en un Worker para no trabar la página (si el navegador no puede, en la página misma). */
+function motorFotos() {
+  const recortar = (p, W, H) => {
+    const pila = new Int32Array(W * H);
+    // Quita el fondo por capas: blanco exterior, luego la caja gris interior si la hay.
+    const caja0 = (X0, Y0, X1, Y1) => {
+      let br = 0, bg = 0, bb = 0, n = 0;
+      for (const [cx, cy] of [[X0, Y0], [X1, Y0], [X0, Y1], [X1, Y1]]) { const o = (cy * W + cx) * 4; if (p[o + 3] > 200) { br += p[o]; bg += p[o + 1]; bb += p[o + 2]; n++; } }
+      if (n) { br /= n; bg /= n; bb /= n; }
+      const claro = n >= 3 && br > 196 && bg > 196 && bb > 196;
+      const es = i => { const o = i * 4; if (p[o + 3] < 24) return true; if (!claro) return false; return Math.abs(p[o] - br) + Math.abs(p[o + 1] - bg) + Math.abs(p[o + 2] - bb) < 30; };
+      const vis = new Uint8Array(W * H); let t = 0;
+      const mete = i => { if (!vis[i]) { vis[i] = 1; pila[t++] = i; } };
+      for (let i = X0; i <= X1; i++) { mete(Y0 * W + i); mete(Y1 * W + i); }
+      for (let j = Y0; j <= Y1; j++) { mete(j * W + X0); mete(j * W + X1); }
+      while (t) {
+        const i = pila[--t]; if (!es(i)) continue; p[i * 4 + 3] = 0;
+        const x = i % W, y = (i - x) / W;
+        if (x > X0) mete(i - 1); if (x < X1) mete(i + 1); if (y > Y0) mete(i - W); if (y < Y1) mete(i + W);
+      }
+      let a0 = W, b0 = H, a1 = -1, b1 = -1;
+      for (let y = Y0; y <= Y1; y++) for (let x = X0; x <= X1; x++) if (p[(y * W + x) * 4 + 3] > 24) { if (x < a0) a0 = x; if (x > a1) a1 = x; if (y < b0) b0 = y; if (y > b1) b1 = y; }
+      return [a0, b0, a1, b1];
+    };
+    let r = [0, 0, W - 1, H - 1];
+    for (let k = 0; k < 3; k++) {
+      const q = caja0(...r), igual = q.every((v, i) => v === r[i]);
+      r = q; if (r[2] < 0 || igual) break;
+    }
+    return r;
+  };
+  const lienzo = (w, h) => { if (typeof document === "undefined") return new OffscreenCanvas(w, h); const c = document.createElement("canvas"); c.width = w; c.height = h; return c; };
+  return async (url, S) => {
+    const res = await fetch(url, { mode: "cors", credentials: "omit" }); if (!res.ok) throw new Error("foto " + res.status);
+    const im = await createImageBitmap(await res.blob());
+    const k = Math.min(1, 2400 / Math.max(im.width, im.height)), W = Math.round(im.width * k), H = Math.round(im.height * k);
+    const c = lienzo(W, H), x = c.getContext("2d", { willReadFrequently: true });
+    x.imageSmoothingQuality = "high"; x.drawImage(im, 0, 0, W, H); if (im.close) im.close();
+    const d = x.getImageData(0, 0, W, H), [x0, y0, x1, y1] = recortar(d.data, W, H);
+    if (x1 < 0) throw new Error("vacía");
+    if (!S) { const m = Math.max(x1 - x0, y1 - y0) * .02 + 2, l = Math.max(0, x0 - m), t = Math.max(0, y0 - m), pw = Math.min(W, x1 + 1 + m) - l, ph = Math.min(H, y1 + 1 + m) - t; return [...[l / W, t / H, pw / W, ph / H].map(v => +v.toFixed(4)), pw, ph]; }
+    x.putImageData(d, 0, 0);
+    // El lienzo final nunca es más grande que lo que da la foto: así no se inventan píxeles.
+    const bw = x1 - x0 + 1, bh = y1 - y0 + 1; S = Math.min(S, Math.ceil(Math.max(bw, bh) / 0.8));
+    const e = S * 0.8 / Math.max(bw, bh), o = lienzo(S, S), ox = o.getContext("2d");
+    ox.imageSmoothingQuality = "high";
+    ox.drawImage(c, x0, y0, bw, bh, (S - bw * e) / 2, (S - bh * e) / 2, bw * e, bh * e);
+    return o.convertToBlob ? o.convertToBlob({ type: "image/webp", quality: .92 }) : new Promise((ok, mal) => o.toBlob(b => b ? ok(b) : mal(new Error("blob")), "image/webp", .92));
+  };
+}
+const MOTOR = (() => {
+  let directo; const aqui = (u, s) => (directo = directo || motorFotos())(u, s);
+  try {
+    if (typeof OffscreenCanvas === "undefined" || !new OffscreenCanvas(1, 1).getContext("2d")) return aqui;
+    const src = `const m=(${motorFotos})();onmessage=async e=>{const{n,u,s}=e.data;try{postMessage({n,b:await m(u,s)})}catch(x){postMessage({n,e:String(x)})}}`;
+    const w = new Worker(URL.createObjectURL(new Blob([src], { type: "text/javascript" }))), esp = new Map(); let n = 0, roto = false;
+    w.onmessage = ({ data }) => { const p = esp.get(data.n); esp.delete(data.n); if (p) data.b ? p.ok(data.b) : p.mal(new Error(data.e)); };
+    w.onerror = () => { roto = true; esp.forEach(p => aqui(p.u, p.s).then(p.ok, p.mal)); esp.clear(); };
+    return (u, s) => roto ? aqui(u, s) : new Promise((ok, mal) => { esp.set(++n, { ok, mal, u, s }); w.postMessage({ n, u, s }); });
+  } catch { return aqui; }
+})();
+/* Talla según el espacio real en pantalla × densidad (1x, 2x, 3x): hace el papel de srcset sobre la foto ya recortada. */
+const talla = px => TALLAS.find(t => t >= px * Math.min(3, devicePixelRatio || 1)) || TALLAS[TALLAS.length - 1];
+function normalizar(url, S = 800) {
+  const k = S + "|" + url; if (NZ.has(k)) return NZ.get(k);
+  const pr = fotoHD(url, S).then(hd => MOTOR(hd, S)).catch(() => MOTOR(url, S)).then(b => URL.createObjectURL(b));  // si la grande falla, la guardada
+  pr.catch(() => {}); NZ.set(k, pr); return pr;
+}
+function cargarFoto(img) {
+  const u = img.getAttribute("data-nz"), px = +img.getAttribute("data-px") || img.parentElement?.clientWidth || img.clientWidth || 300;
+  const listo = c => img.decode().catch(() => {}).then(() => img.classList.add(c));
+  return normalizar(u, talla(px)).then(b => { img.src = b; return listo("nz-ok"); })
+    .catch(() => { img.onerror = () => { img.outerHTML = tile((img.alt || "IHUB").toUpperCase()); }; img.src = u; return listo("nz-raw"); });
+}
+const VISOR = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { VISOR.unobserve(e.target); cargarFoto(e.target); } }), { rootMargin: "700px" }) : null;
 function hidratar(raiz) {
-  (raiz || document).querySelectorAll("img[data-nz]:not([data-nzh])").forEach(img => {
-    img.setAttribute("data-nzh", "1");
-    const u = img.getAttribute("data-nz");
-    normalizar(u).then(b => { img.src = b; img.classList.add("nz-ok"); })
-      .catch(() => { img.src = u; img.classList.add("nz-raw"); });
-  });
+  (raiz || document).querySelectorAll("img[data-nz]:not([data-nzh])").forEach(img => { img.setAttribute("data-nzh", "1"); VISOR ? VISOR.observe(img) : cargarFoto(img); });
 }
 new MutationObserver(() => hidratar()).observe(document.documentElement, { childList: true, subtree: true });
 
@@ -577,8 +618,9 @@ function fotos(m, col) {
   const mapa = (D && D.cfg.imagenes) || {};
   const k = Object.keys(mapa).filter(k => m.startsWith(k)).sort((a, b) => b.length - a.length)[0];
   const lista = (k ? [].concat(mapa[k]) : []).map(x => typeof x === "string" ? { url: x } : x).filter(x => x && x.url);
-  if (col) { const i = lista.findIndex(x => x.color && String(col).toUpperCase().includes(String(x.color).toUpperCase())); if (i > 0) lista.unshift(lista.splice(i, 1)[0]); }
-  return lista.map(x => ({ s: x.url, l: x.url }));
+  const C = String(col || "").toUpperCase(), es = x => String(x.color || "").toUpperCase(); let i = -1;
+  if (C) { i = lista.findIndex(x => es(x) === C); if (i < 0) i = lista.findIndex(x => es(x) && C.includes(es(x))); if (i > 0) lista.unshift(lista.splice(i, 1)[0]); }
+  return lista.map((x, n) => ({ s: x.url, l: x.url, exacta: n === 0 && i >= 0 }));
 }
 
 /* ---------- Secciones de la tienda (se crean solas según lo que haya en stock) ---------- */
@@ -781,7 +823,7 @@ function inicio() {
       <div class="btns"><a class="btn btn-p" href="#/c/iphone/sellados">Ver Sellados</a><a class="btn btn-o" href="#/c/iphone/openbox">Ver Open Box</a></div>
     </div>
     <div class="art"><div class="glow"></div>
-      <a href="${heroUrl}" aria-label="${esc(nombre(heroM))}">${heroImg ? `<img ${/^https?:/.test(heroImg) && !/wikimedia/.test(heroImg) ? "data-nz" : "src"}="${heroImg}" alt="${esc(nombre(heroM))}">` : esc(nombre(heroM))}</a>
+      <a href="${heroUrl}" aria-label="${esc(nombre(heroM))}">${heroImg ? `<img ${/^https?:/.test(heroImg) && !/wikimedia/.test(heroImg) ? `data-px="500" data-nz` : "src"}="${heroImg}" alt="${esc(nombre(heroM))}">` : esc(nombre(heroM))}</a>
       <span class="pill a"><i></i>Stock en vivo · ${enStock} equipos</span>
       <span class="pill b">${esc(estrella ? `Recién llegado: ${nombre(heroM)}${estrella.lista === "openbox" ? " · Open Box" : ""}` : hc.etiqueta || "Nuevo: " + nombre(destacado))}</span>
     </div>
@@ -1011,12 +1053,29 @@ function pintarConfig() {
   pintarGaleria();
 }
 function pintarGaleria() {
-  const { g } = SEL, fs = fotos(g.modelo, SEL.color).map(f => ({ s: f.s, l: f.l, fit: false }));
+  const { g } = SEL, caja = $("gal-main"), fs = fotos(g.modelo, SEL.color).map(f => ({ s: f.s, l: f.l, exacta: f.exacta, fit: false }));
   const v = imagen(g.modelo); if (v && !fs.length) fs.push({ s: v, l: IMG960(v), fit: true });
   if (SEL.foto >= fs.length) SEL.foto = 0;
-  const f = fs[SEL.foto];
-  $("gal-main").innerHTML = f ? (f.fit ? `<img class="fit" src="${f.l}" alt="${esc(nombre(g.modelo))}">` : `<img data-nz="${f.l}" alt="${esc(nombre(g.modelo))}">`) : tile(g.modelo);
-  $("gal-thumbs").innerHTML = fs.length > 1 ? fs.map((x, i) => `<button data-foto="${i}" aria-pressed="${i === SEL.foto}" aria-label="Foto ${i + 1}"><img ${x.fit ? "src" : "data-nz"}="${x.s}" alt=""></button>`).join("") : "";
+  const f = fs[SEL.foto], alt = esc(nombre(g.modelo)), px = Math.round(caja.clientWidth) || 600;
+  const varios = new Set(g.items.map(i => i.color)).size > 1;
+  const nota = f && !f.fit && varios && SEL.foto === 0 && !f.exacta ? `<span class="ref">Imagen referencial · color ${esc(titulo(SEL.color))}</span>` : "";
+  $("gal-thumbs").innerHTML = fs.length > 1 ? fs.map((x, i) => `<button data-foto="${i}" aria-pressed="${i === SEL.foto}" aria-label="Foto ${i + 1}"><img ${x.fit ? "src" : `data-px="${px}" data-nz`}="${x.s}" alt=""></button>`).join("") : "";
+  // La foto anterior se queda hasta que la nueva está lista; así no hay parpadeo ni cuadro en blanco.
+  const turno = SEL.turno = (SEL.turno || 0) + 1, clave = f ? f.l : "", sel = SEL;
+  caja.querySelectorAll(".ref").forEach(e => e.remove());
+  if (nota) caja.insertAdjacentHTML("beforeend", nota);
+  if (caja.dataset.foto === clave && caja.querySelector("img, .tile")) return;
+  if (!f || f.fit) { caja.dataset.foto = clave; caja.innerHTML = (f ? `<img class="fit" src="${f.l}" alt="${alt}">` : tile(g.modelo)) + nota; return; }
+  const img = new Image(); img.alt = nombre(g.modelo); img.setAttribute("data-nz", f.l); img.setAttribute("data-nzh", "1"); img.setAttribute("data-px", px);
+  const listo = () => {
+    if (SEL !== sel || sel.turno !== turno) return;
+    const viejas = [...caja.children].filter(e => !e.classList.contains("ref") && e !== img);
+    caja.dataset.foto = clave; const c = img.className; img.className = ""; caja.prepend(img); if (viejas.length) caja.prepend(...viejas);
+    img.offsetWidth; img.className = c; setTimeout(() => viejas.forEach(e => e.remove()), 300);
+  };
+  cargarFoto(img).then(listo);
+  // Precarga: el resto de colores del equipo, en segundo plano y a la misma calidad.
+  if (!SEL.pre) { SEL.pre = true; (async () => { for (const c of new Set(g.items.map(i => i.color))) { const o = fotos(g.modelo, c)[0]; if (o && SEL === sel) await normalizar(o.l, talla(px)).then(b => { const p = new Image(); p.src = b; return p.decode(); }).catch(() => {}); } })(); }
 }
 document.addEventListener("click", e => {
   if (!SEL) return;
