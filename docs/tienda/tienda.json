@@ -303,462 +303,562 @@
       "hasta": "2026-12-25"
     }
   ],
-  "_imagenes_ayuda": "Imágenes oficiales de cada producto (de la web del fabricante). El nombre del modelo va como en el stock; el más específico gana. Para ligar una imagen a un color: {\"url\": \"...\", \"color\": \"ORANGE\"}. La web las recorta y centra solas para que todas se vean del mismo tamaño.",
+  "_imagenes_ayuda": "Imágenes oficiales de cada producto (de la web del fabricante). El nombre del modelo va como en el stock; el más específico gana. Para ligar una imagen a un color: {\"url\": \"...\", \"color\": \"ORANGE\"}. La web las recorta y centra solas para que todas se vean del mismo tamaño. \"hd\" es el encuadre del equipo dentro de la foto (lo calcula la web sola si falta).",
   "imagenes": {
     "IPHONE 14": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-14-finish-select-202209-6-1inch-midnight?wid=900&hei=900&fmt=png-alpha",
-        "color": "MIDNIGHT"
+        "color": "MIDNIGHT",
+        "hd": "0.3748,0.211,0.2504,0.5797,1282,1670,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-14-finish-select-202209-6-1inch-purple?wid=900&hei=900&fmt=png-alpha",
-        "color": "PURPLE"
+        "color": "PURPLE",
+        "hd": "0.3748,0.211,0.2504,0.5797,1282,1670,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-14-finish-select-202209-6-1inch-blue?wid=900&hei=900&fmt=png-alpha",
-        "color": "BLUE"
+        "color": "BLUE",
+        "hd": "0.3748,0.211,0.2504,0.5797,1282,1670,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-14-finish-select-202209-6-1inch-starlight?wid=900&hei=900&fmt=png-alpha",
-        "color": "STARLIGHT"
+        "color": "STARLIGHT",
+        "hd": "0.3748,0.211,0.2504,0.5797,1282,1670,j"
       }
     ],
     "IPHONE 14 PRO": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-14-pro-finish-select-202209-6-1inch-deeppurple?wid=900&hei=900&fmt=png-alpha",
-        "color": "DEEP PURPLE"
+        "color": "DEEP PURPLE",
+        "hd": "0.3658,0.2092,0.2684,0.5815,1374,1675,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-14-pro-finish-select-202209-6-1inch-spaceblack?wid=900&hei=900&fmt=png-alpha",
-        "color": "SPACE BLACK"
+        "color": "SPACE BLACK",
+        "hd": "0.3658,0.2092,0.2684,0.5815,1374,1675,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-14-pro-finish-select-202209-6-1inch-silver?wid=900&hei=900&fmt=png-alpha",
-        "color": "SILVER"
+        "color": "SILVER",
+        "hd": "0.3658,0.2092,0.2684,0.5815,1374,1675,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-14-pro-finish-select-202209-6-1inch-gold?wid=900&hei=900&fmt=png-alpha",
-        "color": "GOLD"
+        "color": "GOLD",
+        "hd": "0.3658,0.2092,0.2684,0.5815,1374,1675,j"
       }
     ],
     "IPHONE 14 PRO MAX": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-14-pro-finish-select-202209-6-7inch-deeppurple?wid=900&hei=900&fmt=png-alpha",
-        "color": "DEEP PURPLE"
+        "color": "DEEP PURPLE",
+        "hd": "0.3563,0.1799,0.2875,0.6314,1472,1818,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-14-pro-finish-select-202209-6-7inch-spaceblack?wid=900&hei=900&fmt=png-alpha",
-        "color": "SPACE BLACK"
+        "color": "SPACE BLACK",
+        "hd": "0.3563,0.1799,0.2875,0.6314,1472,1818,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-14-pro-finish-select-202209-6-7inch-silver?wid=900&hei=900&fmt=png-alpha",
-        "color": "SILVER"
+        "color": "SILVER",
+        "hd": "0.3563,0.1799,0.2875,0.6314,1472,1818,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-14-pro-finish-select-202209-6-7inch-gold?wid=900&hei=900&fmt=png-alpha",
-        "color": "GOLD"
+        "color": "GOLD",
+        "hd": "0.3563,0.1799,0.2885,0.6314,1477,1818,j"
       }
     ],
     "IPHONE 15": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-15-finish-select-202309-6-1inch-black?wid=900&hei=900&fmt=png-alpha",
-        "color": "BLACK"
+        "color": "BLACK",
+        "hd": "0.3728,0.2092,0.2524,0.5815,1292,1675,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-15-finish-select-202309-6-1inch-blue?wid=900&hei=900&fmt=png-alpha",
-        "color": "BLUE"
+        "color": "BLUE",
+        "hd": "0.3728,0.2092,0.2524,0.5815,1292,1675,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-15-finish-select-202309-6-1inch-green?wid=900&hei=900&fmt=png-alpha",
-        "color": "GREEN"
+        "color": "GREEN",
+        "hd": "0.3728,0.2092,0.2524,0.5815,1292,1675,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-15-finish-select-202309-6-1inch-pink?wid=900&hei=900&fmt=png-alpha",
-        "color": "PINK"
+        "color": "PINK",
+        "hd": "0.3728,0.2092,0.2524,0.5815,1292,1675,j"
       }
     ],
     "IPHONE 15 PLUS": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-15-finish-select-202309-6-7inch-pink?wid=900&hei=900&fmt=png-alpha",
-        "color": "PINK"
+        "color": "PINK",
+        "hd": "0.3653,0.1799,0.2695,0.6314,1380,1818,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-15-finish-select-202309-6-7inch-black?wid=900&hei=900&fmt=png-alpha",
-        "color": "BLACK"
+        "color": "BLACK",
+        "hd": "0.3653,0.1799,0.2695,0.6314,1380,1818,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-15-finish-select-202309-6-7inch-blue?wid=900&hei=900&fmt=png-alpha",
-        "color": "BLUE"
+        "color": "BLUE",
+        "hd": "0.3653,0.1799,0.2695,0.6314,1380,1818,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-15-finish-select-202309-6-7inch-green?wid=900&hei=900&fmt=png-alpha",
-        "color": "GREEN"
+        "color": "GREEN",
+        "hd": "0.3653,0.1799,0.2695,0.6314,1380,1818,j"
       }
     ],
     "IPHONE 15 PRO": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-15-pro-finish-select-202309-6-1inch-naturaltitanium?wid=900&hei=900&fmt=png-alpha",
-        "color": "NATURAL TITANIUM"
+        "color": "NATURAL TITANIUM",
+        "hd": "0.3658,0.211,0.2674,0.5797,1369,1670,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-15-pro-finish-select-202309-6-1inch-blacktitanium?wid=900&hei=900&fmt=png-alpha",
-        "color": "BLACK TITANIUM"
+        "color": "BLACK TITANIUM",
+        "hd": "0.3658,0.211,0.2674,0.5797,1369,1670,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-15-pro-finish-select-202309-6-1inch-bluetitanium?wid=900&hei=900&fmt=png-alpha",
-        "color": "BLUE TITANIUM"
+        "color": "BLUE TITANIUM",
+        "hd": "0.3658,0.211,0.2674,0.5797,1369,1670,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-15-pro-finish-select-202309-6-1inch-whitetitanium?wid=900&hei=900&fmt=png-alpha",
-        "color": "WHITE TITANIUM"
+        "color": "WHITE TITANIUM",
+        "hd": "0.3658,0.211,0.2674,0.5797,1369,1670,j"
       }
     ],
     "IPHONE 15 PRO MAX": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-15-pro-finish-select-202309-6-7inch-blacktitanium?wid=900&hei=900&fmt=png-alpha",
-        "color": "BLACK TITANIUM"
+        "color": "BLACK TITANIUM",
+        "hd": "0.3563,0.1817,0.2874,0.6259,1471,1803,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-15-pro-finish-select-202309-6-7inch-bluetitanium?wid=900&hei=900&fmt=png-alpha",
-        "color": "BLUE TITANIUM"
+        "color": "BLUE TITANIUM",
+        "hd": "0.3563,0.1817,0.2874,0.6259,1471,1803,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-15-pro-finish-select-202309-6-7inch-naturaltitanium?wid=900&hei=900&fmt=png-alpha",
-        "color": "NATURAL TITANIUM"
+        "color": "NATURAL TITANIUM",
+        "hd": "0.3563,0.1817,0.2874,0.6259,1471,1803,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-15-pro-finish-select-202309-6-7inch-whitetitanium?wid=900&hei=900&fmt=png-alpha",
-        "color": "WHITE TITANIUM"
+        "color": "WHITE TITANIUM",
+        "hd": "0.3563,0.1817,0.2874,0.6259,1471,1803,j"
       }
     ],
     "IPHONE 16": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-1inch-black?wid=900&hei=900&fmt=png-alpha",
-        "color": "BLACK"
+        "color": "BLACK",
+        "hd": "0.3648,0.2092,0.2704,0.5815,1384,1675,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-1inch-pink?wid=900&hei=900&fmt=png-alpha",
-        "color": "PINK"
+        "color": "PINK",
+        "hd": "0.3648,0.2092,0.2704,0.5815,1384,1675,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-1inch-teal?wid=900&hei=900&fmt=png-alpha",
-        "color": "TEAL"
+        "color": "TEAL",
+        "hd": "0.3648,0.2092,0.2704,0.5815,1384,1675,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-1inch-ultramarine?wid=900&hei=900&fmt=png-alpha",
-        "color": "ULTRAMARINE"
+        "color": "ULTRAMARINE",
+        "hd": "0.3648,0.2092,0.2704,0.5815,1384,1675,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-1inch-white?wid=900&hei=900&fmt=png-alpha",
-        "color": "WHITE"
+        "color": "WHITE",
+        "hd": "0.3648,0.2092,0.2704,0.5815,1384,1675,j"
       }
     ],
     "IPHONE 16 PLUS": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-7inch-black?wid=900&hei=900&fmt=png-alpha",
-        "color": "BLACK"
+        "color": "BLACK",
+        "hd": "0.3553,0.1799,0.2895,0.6314,1482,1818,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-7inch-pink?wid=900&hei=900&fmt=png-alpha",
-        "color": "PINK"
+        "color": "PINK",
+        "hd": "0.3553,0.1799,0.2895,0.6314,1482,1818,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-7inch-teal?wid=900&hei=900&fmt=png-alpha",
-        "color": "TEAL"
+        "color": "TEAL",
+        "hd": "0.3553,0.1799,0.2895,0.6314,1482,1818,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-7inch-ultramarine?wid=900&hei=900&fmt=png-alpha",
-        "color": "ULTRAMARINE"
+        "color": "ULTRAMARINE",
+        "hd": "0.3552,0.178,0.2895,0.6333,1482,1824,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-7inch-white?wid=900&hei=900&fmt=png-alpha",
-        "color": "WHITE"
+        "color": "WHITE",
+        "hd": "0.3552,0.178,0.2895,0.6333,1482,1824,j"
       }
     ],
     "IPHONE 16 PRO": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-pro-finish-select-202409-6-3inch-blacktitanium?wid=900&hei=900&fmt=png-alpha",
-        "color": "BLACK TITANIUM"
+        "color": "BLACK TITANIUM",
+        "hd": "0.3668,0.2111,0.2663,0.5778,1363,1664,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-pro-finish-select-202409-6-3inch-deserttitanium?wid=900&hei=900&fmt=png-alpha",
-        "color": "DESERT TITANIUM"
+        "color": "DESERT TITANIUM",
+        "hd": "0.3668,0.211,0.2664,0.5797,1364,1670,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-pro-finish-select-202409-6-3inch-whitetitanium?wid=900&hei=900&fmt=png-alpha",
-        "color": "WHITE TITANIUM"
+        "color": "WHITE TITANIUM",
+        "hd": "0.3668,0.2111,0.2663,0.5778,1363,1664,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-pro-finish-select-202409-6-3inch-naturaltitanium?wid=900&hei=900&fmt=png-alpha",
-        "color": "NATURAL TITANIUM"
+        "color": "NATURAL TITANIUM",
+        "hd": "0.3668,0.2111,0.2663,0.5778,1363,1664,j"
       }
     ],
     "IPHONE 16 PRO MAX": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-pro-finish-select-202409-6-9inch-blacktitanium?wid=900&hei=900&fmt=png-alpha",
-        "color": "BLACK TITANIUM"
+        "color": "BLACK TITANIUM",
+        "hd": "0.3573,0.1817,0.2854,0.6259,1461,1803,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-pro-finish-select-202409-6-9inch-whitetitanium?wid=900&hei=900&fmt=png-alpha",
-        "color": "WHITE TITANIUM"
+        "color": "WHITE TITANIUM",
+        "hd": "0.3573,0.1817,0.2854,0.6259,1461,1803,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-pro-finish-select-202409-6-9inch-deserttitanium?wid=900&hei=900&fmt=png-alpha",
-        "color": "DESERT TITANIUM"
+        "color": "DESERT TITANIUM",
+        "hd": "0.3573,0.1817,0.2854,0.6259,1461,1803,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-pro-finish-select-202409-6-9inch-naturaltitanium?wid=900&hei=900&fmt=png-alpha",
-        "color": "NATURAL TITANIUM"
+        "color": "NATURAL TITANIUM",
+        "hd": "0.3573,0.1817,0.2854,0.6259,1461,1803,j"
       }
     ],
     "IPHONE 17": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-lavender-202509?wid=900&hei=900&fmt=png-alpha",
-        "color": "LAVENDER"
+        "color": "LAVENDER",
+        "hd": "0.2668,0.1168,0.4664,0.837,1866,3176,p"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-black-202509?wid=900&hei=900&fmt=png-alpha",
-        "color": "BLACK"
+        "color": "BLACK",
+        "hd": "0.2668,0.1168,0.4664,0.837,1866,3176,p"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-mistblue-202509?wid=900&hei=900&fmt=png-alpha",
-        "color": "MIST BLUE"
+        "color": "MIST BLUE",
+        "hd": "0.2668,0.1168,0.4664,0.837,1866,3176,p"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-sage-202509?wid=900&hei=900&fmt=png-alpha",
-        "color": "SAGE"
+        "color": "SAGE",
+        "hd": "0.2668,0.1168,0.4664,0.837,1866,3176,p"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-white-202509?wid=900&hei=900&fmt=png-alpha",
-        "color": "WHITE"
+        "color": "WHITE",
+        "hd": "0.2668,0.1168,0.4664,0.837,1866,3176,p"
       }
     ],
     "IPHONE 17 AIR": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-air-finish-select-lightgold-202509?wid=900&hei=900&fmt=png-alpha",
-        "color": "LIGHT GOLD"
+        "color": "LIGHT GOLD",
+        "hd": "0.2541,0.0802,0.4908,0.8765,1963,3325,p"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-air-finish-select-spaceblack-202509?wid=900&hei=900&fmt=png-alpha",
-        "color": "SPACE BLACK"
+        "color": "SPACE BLACK",
+        "hd": "0.2541,0.0802,0.4908,0.8765,1963,3325,p"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-air-finish-select-skyblue-202509?wid=900&hei=900&fmt=png-alpha",
-        "color": "SKY BLUE"
+        "color": "SKY BLUE",
+        "hd": "0.2541,0.0802,0.4908,0.8765,1963,3325,p"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-air-finish-select-cloudwhite-202509?wid=900&hei=900&fmt=png-alpha",
-        "color": "CLOUD WHITE"
+        "color": "CLOUD WHITE",
+        "hd": "0.2541,0.0802,0.4908,0.8765,1963,3325,p"
       }
     ],
     "IPHONE 17 PRO": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-pro-finish-select-202509-6-3inch-cosmicorange?wid=900&hei=900&fmt=png-alpha",
-        "color": "COSMIC ORANGE"
+        "color": "COSMIC ORANGE",
+        "hd": "0.3658,0.2056,0.2685,0.5852,1375,1685,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-pro-finish-select-202509-6-3inch-silver?wid=900&hei=900&fmt=png-alpha",
-        "color": "SILVER"
+        "color": "SILVER",
+        "hd": "0.3658,0.2056,0.2685,0.5852,1375,1685,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-pro-finish-select-202509-6-3inch-deepblue?wid=900&hei=900&fmt=png-alpha",
-        "color": "DEEP BLUE"
+        "color": "DEEP BLUE",
+        "hd": "0.3658,0.2056,0.2685,0.5852,1375,1685,j"
       }
     ],
     "IPHONE 17 PRO MAX": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-pro-finish-select-202509-6-9inch-cosmicorange?wid=900&hei=900&fmt=png-alpha",
-        "color": "COSMIC ORANGE"
+        "color": "COSMIC ORANGE",
+        "hd": "0.3708,0.2056,0.2595,0.5852,1329,1685,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-pro-finish-select-202509-6-9inch-silver?wid=900&hei=900&fmt=png-alpha",
-        "color": "SILVER"
+        "color": "SILVER",
+        "hd": "0.3708,0.2056,0.2595,0.5852,1329,1685,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-pro-finish-select-202509-6-9inch-deepblue?wid=900&hei=900&fmt=png-alpha",
-        "color": "DEEP BLUE"
+        "color": "DEEP BLUE",
+        "hd": "0.3708,0.2056,0.2595,0.5852,1329,1685,j"
       }
     ],
     "IPHONE 17E": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17e-finish-select-softpink-202603?wid=900&hei=900&fmt=png-alpha",
-        "color": "SOFT PINK"
+        "color": "SOFT PINK",
+        "hd": "0.1393,0.0415,0.7213,0.9181,2885,3483,p"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17e-finish-select-white-202603?wid=900&hei=900&fmt=png-alpha",
-        "color": "WHITE"
+        "color": "WHITE",
+        "hd": "0.1393,0.0415,0.7213,0.9181,2885,3483,p"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17e-finish-select-black-202603?wid=900&hei=900&fmt=png-alpha",
-        "color": "BLACK"
+        "color": "BLACK",
+        "hd": "0.1393,0.0415,0.7213,0.9181,2885,3483,p"
       }
     ],
     "IPHONE 18 PRO": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-burgundy-202609?wid=900&hei=900&fmt=png-alpha",
-        "color": "BURGUNDY"
+        "color": "BURGUNDY",
+        "hd": "0.1688,0.1157,0.6633,0.836,2653,3172,p"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-glacier-202609?wid=900&hei=900&fmt=png-alpha",
-        "color": "GLACIER"
+        "color": "GLACIER",
+        "hd": "0.1688,0.1157,0.6633,0.836,2653,3172,p"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-silver-202609?wid=900&hei=900&fmt=png-alpha",
-        "color": "SILVER"
+        "color": "SILVER",
+        "hd": "0.1688,0.1157,0.6633,0.836,2653,3172,p"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-black-202609?wid=900&hei=900&fmt=png-alpha",
-        "color": "BLACK"
+        "color": "BLACK",
+        "hd": "0.1688,0.1157,0.6633,0.836,2653,3172,p"
       }
     ],
     "IPHONE 18 PRO MAX": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-max-finish-select-burgundy-202609?wid=900&hei=900&fmt=png-alpha",
-        "color": "BURGUNDY"
+        "color": "BURGUNDY",
+        "hd": "0.1435,0.0416,0.7131,0.9116,2852,3459,p"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-max-finish-select-glacier-202609?wid=900&hei=900&fmt=png-alpha",
-        "color": "GLACIER"
+        "color": "GLACIER",
+        "hd": "0.1435,0.0416,0.7131,0.9116,2852,3459,p"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-max-finish-select-silver-202609?wid=900&hei=900&fmt=png-alpha",
-        "color": "SILVER"
+        "color": "SILVER",
+        "hd": "0.1435,0.0416,0.7131,0.9116,2852,3459,p"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-max-finish-select-black-202609?wid=900&hei=900&fmt=png-alpha",
-        "color": "BLACK"
+        "color": "BLACK",
+        "hd": "0.1435,0.0416,0.7131,0.9116,2852,3459,p"
       }
     ],
     "IPHONE DUO": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-duo-finish-select-star-white-202609?wid=900&hei=900&fmt=png-alpha",
-        "color": "STAR WHITE"
+        "color": "STAR WHITE",
+        "hd": "0.0685,0.1182,0.863,0.765,3452,2292,p"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-duo-finish-select-night-sky-202609?wid=900&hei=900&fmt=png-alpha",
-        "color": "NIGHT SKY"
+        "color": "NIGHT SKY",
+        "hd": "0.0685,0.1182,0.863,0.7637,3452,2288,p"
       }
     ],
     "IPAD A16": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-finish-select-202503-blue-wifi?wid=900&hei=900&fmt=png-alpha",
-        "color": "BLUE"
+        "color": "BLUE",
+        "hd": "0.336,0.1741,0.328,0.6536,1679,1882,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-finish-select-202503-pink-wifi?wid=900&hei=900&fmt=png-alpha",
-        "color": "PINK"
+        "color": "PINK",
+        "hd": "0.336,0.1741,0.328,0.6536,1679,1882,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-finish-select-202503-silver-wifi?wid=900&hei=900&fmt=png-alpha",
-        "color": "SILVER"
+        "color": "SILVER",
+        "hd": "0.336,0.1741,0.328,0.6536,1679,1882,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-finish-select-202503-yellow-wifi?wid=900&hei=900&fmt=png-alpha",
-        "color": "YELLOW"
+        "color": "YELLOW",
+        "hd": "0.336,0.1741,0.328,0.6536,1679,1882,j"
       }
     ],
     "IPAD AIR": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-air-finish-select-gallery-202405-11inch-blue-wifi?wid=900&hei=900&fmt=png-alpha",
-        "color": "BLUE"
+        "color": "BLUE",
+        "hd": "0.3558,0.2057,0.2914,0.5815,1492,1675,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-air-finish-select-gallery-202405-11inch-purple-wifi?wid=900&hei=900&fmt=png-alpha",
-        "color": "PURPLE"
+        "color": "PURPLE",
+        "hd": "0.3558,0.2057,0.2914,0.5815,1492,1675,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-air-finish-select-gallery-202405-11inch-starlight-wifi?wid=900&hei=900&fmt=png-alpha",
-        "color": "STARLIGHT"
+        "color": "STARLIGHT",
+        "hd": "0.3558,0.2057,0.2914,0.5815,1492,1675,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-air-finish-select-gallery-202405-11inch-space-gray-wifi?wid=900&hei=900&fmt=png-alpha",
-        "color": "SPACE GRAY"
+        "color": "SPACE GRAY",
+        "hd": "0.3558,0.2057,0.2914,0.5815,1492,1675,j"
       }
     ],
     "IPAD PRO": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-pro-finish-select-202405-13inch-spaceblack-glossy-wifi?wid=900&hei=900&fmt=png-alpha",
-        "color": "SPACE BLACK"
+        "color": "SPACE BLACK",
+        "hd": "0.334,0.1741,0.3359,0.6517,1720,1877,j"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-pro-finish-select-202405-13inch-silver-glossy-wifi?wid=900&hei=900&fmt=png-alpha",
-        "color": "SILVER"
+        "color": "SILVER",
+        "hd": "0.334,0.1741,0.3359,0.6517,1720,1877,j"
       }
     ],
     "MACBOOK AIR": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mba13-midnight-select-202503?wid=900&hei=900&fmt=png-alpha",
-        "color": "MIDNIGHT"
+        "color": "MIDNIGHT",
+        "hd": "n"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mba13-silver-select-202503?wid=900&hei=900&fmt=png-alpha",
-        "color": "SILVER"
+        "color": "SILVER",
+        "hd": "n"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mba13-skyblue-select-202503?wid=900&hei=900&fmt=png-alpha",
-        "color": "SKY BLUE"
+        "color": "SKY BLUE",
+        "hd": "n"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mba13-starlight-select-202503?wid=900&hei=900&fmt=png-alpha",
-        "color": "STARLIGHT"
+        "color": "STARLIGHT",
+        "hd": "n"
       }
     ],
     "MACBOOK NEO": [
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/macbook-neo-blush-cto-hero-202603?wid=900&hei=900&fmt=png-alpha",
-        "color": "BLUSH"
+        "color": "BLUSH",
+        "hd": "n"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/macbook-neo-indigo-cto-hero-202603?wid=900&hei=900&fmt=png-alpha",
-        "color": "INDIGO"
+        "color": "INDIGO",
+        "hd": "n"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/macbook-neo-silver-cto-hero-202603?wid=900&hei=900&fmt=png-alpha",
-        "color": "SILVER"
+        "color": "SILVER",
+        "hd": "n"
       },
       {
         "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/macbook-neo-citrus-cto-hero-202603?wid=900&hei=900&fmt=png-alpha",
-        "color": "CITRUS"
+        "color": "CITRUS",
+        "hd": "n"
       }
     ],
     "APPLE WATCH S": [
       {
-        "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-compare-series-12-202609?wid=900&hei=900&fmt=png-alpha"
+        "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-compare-series-12-202609?wid=900&hei=900&fmt=png-alpha",
+        "hd": "n"
       }
     ],
     "APPLE WATCH SE": [
       {
-        "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-compare-se-3-202609?wid=900&hei=900&fmt=png-alpha"
+        "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-compare-se-3-202609?wid=900&hei=900&fmt=png-alpha",
+        "hd": "n"
       }
     ],
     "APPLE WATCH ULTRA": [
       {
-        "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-compare-ultra-4-202609?wid=900&hei=900&fmt=png-alpha"
+        "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-compare-ultra-4-202609?wid=900&hei=900&fmt=png-alpha",
+        "hd": "n"
       }
     ],
     "AIRPODS PRO": [
       {
-        "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-pro-3-hero-select-202509?wid=900&hei=900&fmt=png-alpha"
+        "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-pro-3-hero-select-202509?wid=900&hei=900&fmt=png-alpha",
+        "hd": "n"
       }
     ],
     "AIRPODS 5": [
       {
-        "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-5-wcc-select-202609?wid=900&hei=900&fmt=png-alpha"
+        "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-5-wcc-select-202609?wid=900&hei=900&fmt=png-alpha",
+        "hd": "n"
       }
     ],
     "AIRPODS 4": [
       {
-        "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-5-select-202609?wid=900&hei=900&fmt=png-alpha"
+        "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-5-select-202609?wid=900&hei=900&fmt=png-alpha",
+        "hd": "n"
       }
     ],
     "APPLE PENCIL PRO": [
       {
-        "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MX2D3?wid=900&hei=900&fmt=png-alpha"
+        "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MX2D3?wid=900&hei=900&fmt=png-alpha",
+        "hd": "0.4526,0.0,0.0947,1.0,379,4000,p"
       }
     ],
     "ORIGINAL 20W": [
       {
-        "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MHJA3?wid=900&hei=900&fmt=png-alpha"
+        "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MHJA3?wid=900&hei=900&fmt=png-alpha",
+        "hd": "0.0182,0.025,0.9626,0.872,2867,4168,p"
       }
     ],
     "SAMSUNG GALAXY S25 ULTRA": [
@@ -830,28 +930,39 @@
     ],
     "DUALSENSE PS5 WHITE": [
       {
-        "url": "https://gmedia.playstation.com/is/image/SIEPDC/dualsense-white-screenshot-04-en-08dec21"
+        "url": "https://gmedia.playstation.com/is/image/SIEPDC/DualsenseController-White01-1x1-01-28feb26$en",
+        "hd": "0.0643,0.2083,0.8713,0.6173,3346,2370,j"
       }
     ],
     "DUALSENSE PS5 GALACTIC": [
       {
-        "url": "https://gmedia.playstation.com/is/image/SIEPDC/dualsense-galactic-purple-screenshot-01-en-30nov21"
+        "url": "https://gmedia.playstation.com/is/image/SIEPDC/dualsense-galactic-purple-screenshot-01-en-30nov21",
+        "hd": "0.2328,0.1737,0.5344,0.6756,2052,1459,j"
       }
     ],
     "DUALSENSE PS5 CAMUFLAJE": [
       {
-        "url": "https://gmedia.playstation.com/is/image/SIEPDC/dualsense-gray-camo-screenshot-01-en-13sep22"
+        "url": "https://gmedia.playstation.com/is/image/SIEPDC/dualsense-gray-camo-screenshot-01-en-13sep22",
+        "hd": "0.0997,0.0137,0.8006,0.9863,1537,1065,j"
       }
     ],
     "SAMSUNG GALAXY S26 ULTRA": [
       {
-        "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/sm5s948bzkdeub/gallery/uk-galaxy-s26-ultra-s948-606201-sm5s948bzkdeub-thumb-554577878?$650_519_PNG$",
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/ie/s2602/gallery/ie-galaxy-s26-ultra-s948-577201-sm-s948bzkdeub-550756287?wid=1920&fmt=png-alpha",
+        "color": "BLACK"
+      },
+      {
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/ie/s2602/gallery/ie-galaxy-s26-ultra-s948-577201-sm-s948bzkdeub-550756290?wid=1920&fmt=png-alpha",
         "color": "BLACK"
       }
     ],
     "SAMSUNG GALAXY S25 FE": [
       {
-        "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/sm-s731bdbieub/gallery/uk-galaxy-s25-fe-sm-s731-sm-s731bdbieub-thumb-548911133?$650_519_PNG$",
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/ie/sm-s731bdbgeub/gallery/ie-galaxy-s25-fe-sm-s731-sm-s731bdbgeub-548940365?wid=1920&fmt=png-alpha",
+        "color": "NAVY"
+      },
+      {
+        "url": "https://images.samsung.com/is/image/samsung/p6pim/ie/sm-s731bdbgeub/gallery/ie-galaxy-s25-fe-sm-s731-sm-s731bdbgeub-548940368?wid=1920&fmt=png-alpha",
         "color": "NAVY"
       }
     ],
@@ -877,7 +988,8 @@
     ],
     "DUALSENSE PS5 COSMIC RED": [
       {
-        "url": "https://gmedia.playstation.com/is/image/SIEPDC/dualsense-cosmic-red-screenshot-04-en-08dec21"
+        "url": "https://gmedia.playstation.com/is/image/SIEPDC/dualsense-cosmic-red-screenshot-04-en-08dec21",
+        "hd": "0.2298,0.1737,0.5364,0.6775,1030,732,j"
       }
     ],
     "AFTERGLOW WAVE WIRELESS": [
@@ -887,7 +999,8 @@
     ],
     "DUALSENSE PS5 STARLIGHT BLUE": [
       {
-        "url": "https://gmedia.playstation.com/is/image/SIEPDC/DualsenseController-StarlightBlue01-1x1-01-28feb26$en?$1200px$"
+        "url": "https://gmedia.playstation.com/is/image/SIEPDC/DualsenseController-StarlightBlue01-1x1-01-28feb26$en?$1200px$",
+        "hd": "0.0643,0.2083,0.8713,0.6173,3346,2370,j"
       }
     ]
   },
