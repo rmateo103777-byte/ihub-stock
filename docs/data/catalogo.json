@@ -2,31 +2,11 @@
  "productos": [
   {
    "lista": "openbox",
-   "modelo": "IPHONE 14 DAI",
-   "categoria": "iphone",
-   "color": "BLUE",
-   "capacidad": "128GB",
-   "bateria": 85,
-   "sim": "eSIM",
-   "precio": 479.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 14 DAI",
-   "categoria": "iphone",
-   "color": "PURPLE",
-   "capacidad": "128GB",
-   "bateria": 85,
-   "sim": "eSIM",
-   "precio": 479.99
-  },
-  {
-   "lista": "openbox",
    "modelo": "IPHONE 15 DAI",
    "categoria": "iphone",
    "color": "BLACK",
    "capacidad": "128GB",
-   "bateria": 81,
+   "bateria": 80,
    "sim": "eSIM",
    "precio": 629.99
   },
@@ -64,31 +44,11 @@
    "lista": "openbox",
    "modelo": "IPHONE 16",
    "categoria": "iphone",
-   "color": "PINK",
-   "capacidad": "128GB",
-   "bateria": 91,
-   "sim": "eSIM",
-   "precio": 799.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 16",
-   "categoria": "iphone",
    "color": "TEAL",
    "capacidad": "128GB",
-   "bateria": 88,
+   "bateria": 90,
    "sim": "eSIM",
    "precio": 799.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 16",
-   "categoria": "iphone",
-   "color": "PINK",
-   "capacidad": "256GB",
-   "bateria": 89,
-   "sim": "eSIM",
-   "precio": 839.99
   },
   {
    "lista": "openbox",
@@ -248,16 +208,6 @@
   },
   {
    "lista": "gadgets",
-   "modelo": "DUALSENSE PS5 CAMUFLAJE",
-   "categoria": "palancas",
-   "color": "",
-   "capacidad": "",
-   "bateria": null,
-   "sim": "",
-   "precio": 104.99
-  },
-  {
-   "lista": "gadgets",
    "modelo": "DUALSENSE PS5 GALACTIC PURPLE V2",
    "categoria": "palancas",
    "color": "",
@@ -329,18 +279,10 @@
    "grupo": "tablet_android"
   }
  ],
- "actualizado": "2026-12-23T20:25:56+00:00",
- "revisado": "2026-12-23T20:55:22+00:00",
+ "actualizado": "2026-12-23T22:38:24+00:00",
+ "revisado": "2026-12-23T22:38:24+00:00",
  "noticias": null,
  "ingresos": [
-  {
-   "clave": "openbox|IPHONE 14 DAI|BLUE|128GB",
-   "desde": "2026-12-23T17:18:21+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 14 DAI|PURPLE|128GB",
-   "desde": "2026-12-23T17:18:21+00:00"
-  },
   {
    "clave": "openbox|IPHONE 15 DAI|BLACK|128GB",
    "desde": "2026-12-23T17:18:21+00:00"
