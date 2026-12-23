@@ -186,7 +186,7 @@
    "categoria": "iphone",
    "color": "PINK",
    "capacidad": "128GB",
-   "bateria": 87,
+   "bateria": 91,
    "sim": "eSIM",
    "precio": 799.99
   },
@@ -197,16 +197,6 @@
    "color": "TEAL",
    "capacidad": "128GB",
    "bateria": 88,
-   "sim": "eSIM",
-   "precio": 799.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 16",
-   "categoria": "iphone",
-   "color": "ULTRAMARINE",
-   "capacidad": "128GB",
-   "bateria": 89,
    "sim": "eSIM",
    "precio": 799.99
   },
@@ -289,16 +279,6 @@
    "bateria": 100,
    "sim": "Chip físico",
    "precio": 989.99
-  },
-  {
-   "lista": "nuevos",
-   "modelo": "IPHONE 17 FC",
-   "categoria": "iphone",
-   "color": "BLACK",
-   "capacidad": "256GB",
-   "bateria": 100,
-   "sim": "Chip físico",
-   "precio": 1199.99
   },
   {
    "lista": "nuevos",
@@ -499,8 +479,8 @@
    "grupo": "tablet_android"
   }
  ],
- "actualizado": "2026-12-23T17:18:21+00:00",
- "revisado": "2026-12-23T17:18:21+00:00",
+ "actualizado": "2026-12-23T17:46:03+00:00",
+ "revisado": "2026-12-23T17:46:03+00:00",
  "noticias": null,
  "ingresos": [
   {
