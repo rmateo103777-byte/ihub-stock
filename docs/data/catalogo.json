@@ -2,6 +2,26 @@
  "productos": [
   {
    "lista": "openbox",
+   "modelo": "IPHONE 14 DAI",
+   "categoria": "iphone",
+   "color": "BLUE",
+   "capacidad": "128GB",
+   "bateria": 81,
+   "sim": "eSIM",
+   "precio": 479.99
+  },
+  {
+   "lista": "openbox",
+   "modelo": "IPHONE 14 DAI",
+   "categoria": "iphone",
+   "color": "PURPLE",
+   "capacidad": "128GB",
+   "bateria": 84,
+   "sim": "eSIM",
+   "precio": 479.99
+  },
+  {
+   "lista": "openbox",
    "modelo": "IPHONE 15 DAI",
    "categoria": "iphone",
    "color": "BLACK",
@@ -269,10 +289,18 @@
    "grupo": "tablet_android"
   }
  ],
- "actualizado": "2026-12-24T17:34:52+00:00",
- "revisado": "2026-12-24T17:34:52+00:00",
+ "actualizado": "2026-12-24T22:11:24+00:00",
+ "revisado": "2026-12-24T22:11:24+00:00",
  "noticias": null,
  "ingresos": [
+  {
+   "clave": "openbox|IPHONE 14 DAI|BLUE|128GB",
+   "desde": "2026-12-24T22:11:24+00:00"
+  },
+  {
+   "clave": "openbox|IPHONE 14 DAI|PURPLE|128GB",
+   "desde": "2026-12-24T22:11:24+00:00"
+  },
   {
    "clave": "openbox|IPHONE 15 DAI|BLACK|128GB",
    "desde": "2026-12-23T17:18:21+00:00"
