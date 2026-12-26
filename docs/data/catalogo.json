@@ -2,6 +2,16 @@
  "productos": [
   {
    "lista": "openbox",
+   "modelo": "IPHONE 14 PRO DAI",
+   "categoria": "iphone",
+   "color": "SILVER",
+   "capacidad": "256GB",
+   "bateria": 76,
+   "sim": "eSIM",
+   "precio": 645.0
+  },
+  {
+   "lista": "openbox",
    "modelo": "IPHONE 15 DAI",
    "categoria": "iphone",
    "color": "BLACK",
@@ -36,9 +46,29 @@
    "categoria": "iphone",
    "color": "PINK",
    "capacidad": "128GB",
-   "bateria": 83,
+   "bateria": 81,
    "sim": "eSIM",
    "precio": 629.99
+  },
+  {
+   "lista": "openbox",
+   "modelo": "IPHONE 15 PRO DAI",
+   "categoria": "iphone",
+   "color": "BLACK TITANIUM",
+   "capacidad": "128GB",
+   "bateria": 84,
+   "sim": "eSIM",
+   "precio": 689.99
+  },
+  {
+   "lista": "openbox",
+   "modelo": "IPHONE 15 PRO DAI",
+   "categoria": "iphone",
+   "color": "WHITE TITANIUM",
+   "capacidad": "128GB",
+   "bateria": 80,
+   "sim": "eSIM",
+   "precio": 689.99
   },
   {
    "lista": "openbox",
@@ -66,7 +96,7 @@
    "categoria": "iphone",
    "color": "COSMIC ORANGE",
    "capacidad": "256GB",
-   "bateria": 99,
+   "bateria": 100,
    "sim": "eSIM",
    "precio": 1369.99
   },
@@ -279,10 +309,14 @@
    "grupo": "tablet_android"
   }
  ],
- "actualizado": "2026-12-25T22:11:15+00:00",
- "revisado": "2026-12-26T16:47:13+00:00",
+ "actualizado": "2026-12-26T20:40:30+00:00",
+ "revisado": "2026-12-26T20:40:30+00:00",
  "noticias": null,
  "ingresos": [
+  {
+   "clave": "openbox|IPHONE 14 PRO DAI|SILVER|256GB",
+   "desde": "2026-12-26T20:40:30+00:00"
+  },
   {
    "clave": "openbox|IPHONE 15 DAI|BLACK|128GB",
    "desde": "2026-12-23T17:18:21+00:00"
@@ -298,6 +332,14 @@
   {
    "clave": "openbox|IPHONE 15 DAI|PINK|128GB",
    "desde": "2026-12-23T17:18:21+00:00"
+  },
+  {
+   "clave": "openbox|IPHONE 15 PRO DAI|BLACK TITANIUM|128GB",
+   "desde": "2026-12-26T20:40:30+00:00"
+  },
+  {
+   "clave": "openbox|IPHONE 15 PRO DAI|WHITE TITANIUM|128GB",
+   "desde": "2026-12-26T20:40:30+00:00"
   },
   {
    "clave": "openbox|IPHONE 17 PRO MAX|COSMIC ORANGE|256GB",
