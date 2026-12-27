@@ -2,16 +2,6 @@
  "productos": [
   {
    "lista": "openbox",
-   "modelo": "IPHONE 14 PRO DAI",
-   "categoria": "iphone",
-   "color": "SILVER",
-   "capacidad": "256GB",
-   "bateria": 76,
-   "sim": "eSIM",
-   "precio": 645.0
-  },
-  {
-   "lista": "openbox",
    "modelo": "IPHONE 15 DAI",
    "categoria": "iphone",
    "color": "BLACK",
@@ -26,7 +16,7 @@
    "categoria": "iphone",
    "color": "BLUE",
    "capacidad": "128GB",
-   "bateria": 76,
+   "bateria": 81,
    "sim": "eSIM",
    "precio": 629.99
   },
@@ -36,7 +26,7 @@
    "categoria": "iphone",
    "color": "GREEN",
    "capacidad": "128GB",
-   "bateria": 82,
+   "bateria": 89,
    "sim": "eSIM",
    "precio": 629.99
   },
@@ -46,29 +36,9 @@
    "categoria": "iphone",
    "color": "PINK",
    "capacidad": "128GB",
-   "bateria": 81,
-   "sim": "eSIM",
-   "precio": 629.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 15 PRO DAI",
-   "categoria": "iphone",
-   "color": "BLACK TITANIUM",
-   "capacidad": "128GB",
    "bateria": 84,
    "sim": "eSIM",
-   "precio": 689.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 15 PRO DAI",
-   "categoria": "iphone",
-   "color": "WHITE TITANIUM",
-   "capacidad": "128GB",
-   "bateria": 80,
-   "sim": "eSIM",
-   "precio": 689.99
+   "precio": 629.99
   },
   {
    "lista": "openbox",
@@ -309,14 +279,10 @@
    "grupo": "tablet_android"
   }
  ],
- "actualizado": "2026-12-26T20:40:30+00:00",
- "revisado": "2026-12-26T20:40:30+00:00",
+ "actualizado": "2026-12-27T00:06:13+00:00",
+ "revisado": "2026-12-27T00:06:13+00:00",
  "noticias": null,
  "ingresos": [
-  {
-   "clave": "openbox|IPHONE 14 PRO DAI|SILVER|256GB",
-   "desde": "2026-12-26T20:40:30+00:00"
-  },
   {
    "clave": "openbox|IPHONE 15 DAI|BLACK|128GB",
    "desde": "2026-12-23T17:18:21+00:00"
@@ -332,14 +298,6 @@
   {
    "clave": "openbox|IPHONE 15 DAI|PINK|128GB",
    "desde": "2026-12-23T17:18:21+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 15 PRO DAI|BLACK TITANIUM|128GB",
-   "desde": "2026-12-26T20:40:30+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 15 PRO DAI|WHITE TITANIUM|128GB",
-   "desde": "2026-12-26T20:40:30+00:00"
   },
   {
    "clave": "openbox|IPHONE 17 PRO MAX|COSMIC ORANGE|256GB",
