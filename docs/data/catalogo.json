@@ -26,7 +26,7 @@
    "categoria": "iphone",
    "color": "GREEN",
    "capacidad": "128GB",
-   "bateria": 89,
+   "bateria": 90,
    "sim": "eSIM",
    "precio": 629.99
   },
@@ -249,8 +249,8 @@
    "grupo": "tablet_android"
   }
  ],
- "actualizado": "2026-12-28T21:02:50+00:00",
- "revisado": "2026-12-28T21:54:10+00:00",
+ "actualizado": "2026-12-28T22:04:26+00:00",
+ "revisado": "2026-12-28T22:04:26+00:00",
  "noticias": null,
  "ingresos": [
   {
