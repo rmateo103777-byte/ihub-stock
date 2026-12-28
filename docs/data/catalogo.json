@@ -51,26 +51,6 @@
    "precio": 799.99
   },
   {
-   "lista": "openbox",
-   "modelo": "IPHONE 17 PRO MAX",
-   "categoria": "iphone",
-   "color": "COSMIC ORANGE",
-   "capacidad": "256GB",
-   "bateria": 96,
-   "sim": "eSIM",
-   "precio": 1369.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 17 PRO MAX FC",
-   "categoria": "iphone",
-   "color": "COSMIC ORANGE",
-   "capacidad": "256GB",
-   "bateria": 100,
-   "sim": "eSIM",
-   "precio": 1369.99
-  },
-  {
    "lista": "nuevos",
    "modelo": "IPHONE 16 FC",
    "categoria": "iphone",
@@ -99,6 +79,26 @@
    "bateria": 100,
    "sim": "Chip físico",
    "precio": 989.99
+  },
+  {
+   "lista": "nuevos",
+   "modelo": "IPHONE DUO",
+   "categoria": "iphone",
+   "color": "NIGHT SKY",
+   "capacidad": "512GB",
+   "bateria": 100,
+   "sim": "",
+   "precio": 2769.99
+  },
+  {
+   "lista": "nuevos",
+   "modelo": "IPHONE DUO",
+   "categoria": "iphone",
+   "color": "STAR WHITE",
+   "capacidad": "512GB",
+   "bateria": 100,
+   "sim": "",
+   "precio": 2769.99
   },
   {
    "lista": "nuevos",
@@ -248,16 +248,6 @@
   },
   {
    "lista": "gadgets",
-   "modelo": "ORIGINAL 20W USB-C POWER ADAPTER",
-   "categoria": "cubos",
-   "color": "WHITE",
-   "capacidad": "",
-   "bateria": null,
-   "sim": "",
-   "precio": 70.0
-  },
-  {
-   "lista": "gadgets",
    "modelo": "REDMI PAD 2 8GB RAM",
    "categoria": "android",
    "color": "GRAPHITE GRAY",
@@ -279,8 +269,8 @@
    "grupo": "tablet_android"
   }
  ],
- "actualizado": "2026-12-27T00:06:13+00:00",
- "revisado": "2026-12-28T09:26:27+00:00",
+ "actualizado": "2026-12-28T19:47:01+00:00",
+ "revisado": "2026-12-28T19:47:01+00:00",
  "noticias": null,
  "ingresos": [
   {
@@ -300,8 +290,12 @@
    "desde": "2026-12-23T17:18:21+00:00"
   },
   {
-   "clave": "openbox|IPHONE 17 PRO MAX|COSMIC ORANGE|256GB",
-   "desde": "2026-12-25T22:11:15+00:00"
+   "clave": "nuevos|IPHONE DUO|NIGHT SKY|512GB",
+   "desde": "2026-12-28T19:47:01+00:00"
+  },
+  {
+   "clave": "nuevos|IPHONE DUO|STAR WHITE|512GB",
+   "desde": "2026-12-28T19:47:01+00:00"
   }
  ]
 }
