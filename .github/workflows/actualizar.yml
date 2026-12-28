@@ -1,46 +1,60 @@
-# Actualiza el stock de IHUB desde Mundo Celular (cada 20 min, 6:00-22:00 Ecuador)
+# Vigila la lista de Mundo Celular y actualiza el stock de IHUB cada 10 min, de 6:00 a 22:00 (Ecuador).
+# GitHub se salta casi todos los horarios cortos, por eso cada ejecución se queda vigilando unas 5 horas
+# y al terminar lanza la siguiente. Una ejecución nueva (botón, horario o cambio de código) reemplaza a la anterior.
 name: Actualizar stock
 
 on:
   schedule:
-    - cron: "*/20 11-23,0-3 * * *"   # cada 20 min, de 6:00 a 22:00 hora de Ecuador
+    - cron: "*/20 9-23,0-2 * * *"    # arranque de cada mañana y respaldo si la cadena se corta
   workflow_dispatch: {}               # botón "Run workflow" para actualizar al instante
   push:
     paths: ["actualizar.py"]
 
 permissions:
   contents: write
+  actions: write   # para lanzar la siguiente ejecución
 
-concurrency: actualizar
+concurrency:
+  group: actualizar
+  cancel-in-progress: true
 
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 350
     env:
       SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
       SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
       MARGENES_JSON: ${{ secrets.MARGENES_JSON }}
     steps:
-      - name: Revisar configuración
-        if: env.SUPABASE_SECRET_KEY == '' && env.MARGENES_JSON == ''
-        run: echo "::notice::Falta el secreto MARGENES_JSON (o la llave de Supabase) en Settings → Secrets → Actions. No se actualiza nada todavía."
       - uses: actions/checkout@v4
-        if: env.SUPABASE_SECRET_KEY != '' || env.MARGENES_JSON != ''
       - uses: actions/setup-python@v5
-        if: env.SUPABASE_SECRET_KEY != '' || env.MARGENES_JSON != ''
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-        if: env.SUPABASE_SECRET_KEY != '' || env.MARGENES_JSON != ''
       - run: python -m playwright install --with-deps chromium
-        if: env.SUPABASE_SECRET_KEY != '' || env.MARGENES_JSON != ''
-      - run: python actualizar.py
-        if: env.SUPABASE_SECRET_KEY != '' || env.MARGENES_JSON != ''
-      - name: Guardar cambios
-        if: env.SUPABASE_SECRET_KEY != '' || env.MARGENES_JSON != ''
+      - name: Vigilar y actualizar
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "iHub bot"
           git config user.email "bot@users.noreply.github.com"
-          git add docs/data/catalogo.json
-          git diff --cached --quiet || (git commit -m "Stock actualizado" && (git push || (git pull --rebase -q origin main && git push)))
+          en_horario() { h=$(TZ=America/Guayaquil date +%-H); [ "$h" -ge 6 ] && [ "$h" -lt 22 ]; }
+          fin=$(( $(date +%s) + 5 * 3600 )); fallos=0
+          while true; do
+            git pull --rebase -q origin main || true
+            if timeout 300 python actualizar.py; then
+              fallos=0
+              git add docs/data/catalogo.json
+              git diff --cached --quiet || git commit -q -m "Stock actualizado"
+              git push -q || { git pull --rebase -q origin main && git push -q; } || echo "::warning::No se pudo subir; se reintenta en la siguiente vuelta"
+            else
+              fallos=$((fallos + 1)); echo "::warning::No se pudo leer la lista (intento $fallos)"
+              git checkout -q -- docs/data/catalogo.json
+              [ "$fallos" -ge 6 ] && { echo "::error::Una hora sin poder leer la lista de Mundo Celular"; exit 1; }
+            fi
+            en_horario || [ "$(TZ=America/Guayaquil date +%-H)" -lt 6 ] || exit 0   # después de las 22:00 termina
+            [ "$(date +%s)" -ge "$fin" ] && break
+            sleep 600
+          done
+          gh workflow run actualizar.yml --ref main
