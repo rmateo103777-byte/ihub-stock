@@ -668,7 +668,10 @@ function descripcion(m) {
   if (/NINTENDO|SWITCH/.test(m)) return "Control inalámbrico para Nintendo Switch.";
   if (/ADAPTER|CUBO|CARGADOR/.test(m)) return "Cargador original USB-C de carga rápida.";
   if (/PAD/.test(m)) return "Tablet con pantalla grande, buena batería y excelente precio.";
-  if (/ULTRA/.test(m)) return "La gama más alta de Samsung Galaxy: pantalla enorme, zoom de largo alcance y S Pen.";
+  if (/SAMSUNG.*ULTRA/.test(m)) return "La gama más alta de Samsung Galaxy: pantalla enorme, zoom de largo alcance y S Pen.";
+  if (/POCO.*ULTRA/.test(m)) return "Lo más alto de POCO: pantalla AMOLED de 6,9 pulgadas, cámara de 200 MP y carga rápida de 100 W.";
+  if (/XIAOMI.*ULTRA/.test(m)) return "Lo más alto de Xiaomi: cámara Leica con teleobjetivo de 200 MP y pantalla OLED de 6,9 pulgadas.";
+  if (/POCO/.test(m)) return "POCO con pantalla fluida, gran batería y mucha potencia por su precio.";
   if (/SAMSUNG/.test(m)) return "Samsung Galaxy con pantalla AMOLED, buenas cámaras y Galaxy AI.";
   if (/XIAOMI|REDMI/.test(m)) return "Xiaomi con excelente relación precio/calidad: pantalla AMOLED, carga rápida y mucha memoria.";
   return "Producto original con garantía IHUB.";
