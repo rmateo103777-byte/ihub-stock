@@ -63,17 +63,6 @@
   },
   {
    "lista": "openbox",
-   "modelo": "POCO F9 ULTRA 16RAM (NC) DAI",
-   "categoria": "android",
-   "color": "DARK CHERRY",
-   "capacidad": "512GB",
-   "bateria": 100,
-   "sim": "",
-   "precio": 1029.99,
-   "grupo": "android_alta"
-  },
-  {
-   "lista": "openbox",
    "modelo": "POCO F9 ULTRA 16RAM (WC) DAI",
    "categoria": "android",
    "color": "BLACK",
@@ -126,17 +115,6 @@
   },
   {
    "lista": "nuevos",
-   "modelo": "POCO F9 ULTRA 16RAM (NC) DAI",
-   "categoria": "android",
-   "color": "DARK CHERRY",
-   "capacidad": "512GB",
-   "bateria": 100,
-   "sim": "",
-   "precio": 1029.99,
-   "grupo": "android_alta"
-  },
-  {
-   "lista": "nuevos",
    "modelo": "POCO F9 ULTRA 16RAM (WC) DAI",
    "categoria": "android",
    "color": "BLACK",
@@ -166,17 +144,6 @@
    "bateria": 100,
    "sim": "",
    "precio": 1365.0,
-   "grupo": "android_alta"
-  },
-  {
-   "lista": "nuevos",
-   "modelo": "XIAOMI 17T PRO 12RAM DAI",
-   "categoria": "android",
-   "color": "DEEP BLUE",
-   "capacidad": "512GB",
-   "bateria": 100,
-   "sim": "",
-   "precio": 830.0,
    "grupo": "android_alta"
   },
   {
@@ -359,8 +326,8 @@
    "grupo": "tablet_android"
   }
  ],
- "actualizado": "2026-12-29T17:50:54+00:00",
- "revisado": "2026-12-29T18:11:25+00:00",
+ "actualizado": "2026-12-29T18:21:40+00:00",
+ "revisado": "2026-12-29T18:21:40+00:00",
  "noticias": null,
  "ingresos": [
   {
@@ -384,19 +351,11 @@
    "desde": "2026-12-29T17:50:54+00:00"
   },
   {
-   "clave": "openbox|POCO F9 ULTRA 16RAM (NC) DAI|DARK CHERRY|512GB",
-   "desde": "2026-12-29T17:50:54+00:00"
-  },
-  {
    "clave": "openbox|POCO F9 ULTRA 16RAM (WC) DAI|BLACK|512GB",
    "desde": "2026-12-29T17:50:54+00:00"
   },
   {
    "clave": "nuevos|POCO F9 ULTRA 16RAM (NC) DAI|BLACK|512GB",
-   "desde": "2026-12-29T17:50:54+00:00"
-  },
-  {
-   "clave": "nuevos|POCO F9 ULTRA 16RAM (NC) DAI|DARK CHERRY|512GB",
    "desde": "2026-12-29T17:50:54+00:00"
   },
   {
@@ -409,10 +368,6 @@
   },
   {
    "clave": "nuevos|XIAOMI 17 ULTRA (NC) 16RAM DAI|BLACK|512GB",
-   "desde": "2026-12-29T17:40:38+00:00"
-  },
-  {
-   "clave": "nuevos|XIAOMI 17T PRO 12RAM DAI|DEEP BLUE|512GB",
    "desde": "2026-12-29T17:40:38+00:00"
   },
   {
