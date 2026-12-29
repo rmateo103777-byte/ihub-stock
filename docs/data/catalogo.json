@@ -94,17 +94,6 @@
   },
   {
    "lista": "nuevos",
-   "modelo": "SAMSUNG GALAXY A57 5G 8RAM DAI",
-   "categoria": "android",
-   "color": "AWESOME NAVY",
-   "capacidad": "256GB",
-   "bateria": 100,
-   "sim": "",
-   "precio": 559.99,
-   "grupo": "android_media"
-  },
-  {
-   "lista": "nuevos",
    "modelo": "XIAOMI 17 ULTRA (NC) 16RAM DAI",
    "categoria": "android",
    "color": "BLACK",
@@ -283,8 +272,8 @@
    "grupo": "tablet_android"
   }
  ],
- "actualizado": "2026-12-29T19:33:28+00:00",
- "revisado": "2026-12-29T21:46:53+00:00",
+ "actualizado": "2026-12-29T21:57:09+00:00",
+ "revisado": "2026-12-29T21:57:09+00:00",
  "noticias": null,
  "ingresos": [
   {
@@ -306,10 +295,6 @@
   {
    "clave": "nuevos|POCO F9 ULTRA 16RAM (WC) DAI|BLACK|512GB",
    "desde": "2026-12-29T19:33:28+00:00"
-  },
-  {
-   "clave": "nuevos|SAMSUNG GALAXY A57 5G 8RAM DAI|AWESOME NAVY|256GB",
-   "desde": "2026-12-29T17:40:38+00:00"
   },
   {
    "clave": "nuevos|XIAOMI 17 ULTRA (NC) 16RAM DAI|BLACK|512GB",
