@@ -24,16 +24,6 @@
    "lista": "openbox",
    "modelo": "IPHONE 15 DAI",
    "categoria": "iphone",
-   "color": "GREEN",
-   "capacidad": "128GB",
-   "bateria": 90,
-   "sim": "eSIM",
-   "precio": 629.99
-  },
-  {
-   "lista": "openbox",
-   "modelo": "IPHONE 15 DAI",
-   "categoria": "iphone",
    "color": "PINK",
    "capacidad": "128GB",
    "bateria": 84,
@@ -326,8 +316,8 @@
    "grupo": "tablet_android"
   }
  ],
- "actualizado": "2026-12-29T18:21:40+00:00",
- "revisado": "2026-12-29T18:31:57+00:00",
+ "actualizado": "2026-12-29T18:42:13+00:00",
+ "revisado": "2026-12-29T18:42:13+00:00",
  "noticias": null,
  "ingresos": [
   {
@@ -336,10 +326,6 @@
   },
   {
    "clave": "openbox|IPHONE 15 DAI|BLUE|128GB",
-   "desde": "2026-12-23T17:18:21+00:00"
-  },
-  {
-   "clave": "openbox|IPHONE 15 DAI|GREEN|128GB",
    "desde": "2026-12-23T17:18:21+00:00"
   },
   {
