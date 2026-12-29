@@ -920,12 +920,22 @@
     ],
     "ZTE NUVIA V80 MAX": [
       {
-        "url": "https://www.ztedevices.com/content/dam/nubia/global/products/smartphones/nubia/nubia-v80-max/nubia%20V80%20Max-front.png"
+        "url": "https://www.ztedevices.com/content/dam/nubia/global/products/smartphones/nubia/nubia-v80-max/nubia%20V80%20Max-front.png",
+        "color": "DORADO"
+      },
+      {
+        "url": "https://cdn.dam.alkosto.com/products/6902176163470/6902176163470-001.webp",
+        "color": "NEGRO"
       }
     ],
     "REDMI PAD 2": [
       {
-        "url": "https://i02.appmifile.com/960_operatorx_operatorx_opx/25/06/2025/e0600c6969ac39175681aa866d2ef9bf.png"
+        "url": "https://i02.appmifile.com/960_operatorx_operatorx_opx/25/06/2025/e0600c6969ac39175681aa866d2ef9bf.png",
+        "color": "GRAPHITE GRAY"
+      },
+      {
+        "url": "https://i02.appmifile.com/928_operatorx_operatorx_xm/07/07/2026/f1f4765e42baef43513cfa934f402b9b.png",
+        "color": "LAVENDER PURPLE"
       }
     ],
     "DUALSENSE PS5 WHITE": [
@@ -1001,6 +1011,26 @@
       {
         "url": "https://gmedia.playstation.com/is/image/SIEPDC/DualsenseController-StarlightBlue01-1x1-01-28feb26$en?$1200px$",
         "hd": "0.0643,0.2083,0.8713,0.6173,3346,2370,j"
+      }
+    ],
+    "XIAOMI 17 ULTRA": [
+      {
+        "url": "https://i05.appmifile.com/42_item_es/10/02/2026/83e53eb14c660ce0189cd3dae258254f.png",
+        "color": "BLACK"
+      },
+      {
+        "url": "https://i05.appmifile.com/635_item_es/10/02/2026/4b034843d6ed03d6f7dfc2ebdf0b027d.png",
+        "color": "BLACK"
+      }
+    ],
+    "POCO F9 ULTRA": [
+      {
+        "url": "https://i02.appmifile.com/7_operatorx_operatorx_xm/21/08/2026/1b2a5ab6e18faf510b8565a88e6b60ff.png",
+        "color": "BLACK"
+      },
+      {
+        "url": "https://i02.appmifile.com/117_operatorx_operatorx_xm/21/08/2026/6b25092993d65ae7019f80ba049c5c22.png",
+        "color": "BLACK"
       }
     ]
   },
