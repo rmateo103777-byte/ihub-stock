@@ -82,6 +82,50 @@
   },
   {
    "lista": "nuevos",
+   "modelo": "SAMSUNG GALAXY A57 5G 8RAM DAI",
+   "categoria": "android",
+   "color": "AWESOME NAVY",
+   "capacidad": "256GB",
+   "bateria": 100,
+   "sim": "",
+   "precio": 559.99,
+   "grupo": "android_media"
+  },
+  {
+   "lista": "nuevos",
+   "modelo": "XIAOMI 17 ULTRA (NC) 16RAM DAI",
+   "categoria": "android",
+   "color": "BLACK",
+   "capacidad": "512GB",
+   "bateria": 100,
+   "sim": "",
+   "precio": 1365.0,
+   "grupo": "android_alta"
+  },
+  {
+   "lista": "nuevos",
+   "modelo": "XIAOMI 17T PRO 12RAM DAI",
+   "categoria": "android",
+   "color": "DEEP BLUE",
+   "capacidad": "512GB",
+   "bateria": 100,
+   "sim": "",
+   "precio": 830.0,
+   "grupo": "android_alta"
+  },
+  {
+   "lista": "nuevos",
+   "modelo": "XIAOMI 17T PRO 12RAM DAI",
+   "categoria": "android",
+   "color": "DEEP VIOLET",
+   "capacidad": "512GB",
+   "bateria": 100,
+   "sim": "",
+   "precio": 830.0,
+   "grupo": "android_alta"
+  },
+  {
+   "lista": "nuevos",
    "modelo": "XIAOMI REDMI NOTE 17 PRO 8GB RAM",
    "categoria": "android",
    "color": "BLACK",
@@ -249,8 +293,8 @@
    "grupo": "tablet_android"
   }
  ],
- "actualizado": "2026-12-28T22:04:26+00:00",
- "revisado": "2026-12-29T17:30:22+00:00",
+ "actualizado": "2026-12-29T17:40:38+00:00",
+ "revisado": "2026-12-29T17:40:38+00:00",
  "noticias": null,
  "ingresos": [
   {
@@ -268,6 +312,22 @@
   {
    "clave": "openbox|IPHONE 15 DAI|PINK|128GB",
    "desde": "2026-12-23T17:18:21+00:00"
+  },
+  {
+   "clave": "nuevos|SAMSUNG GALAXY A57 5G 8RAM DAI|AWESOME NAVY|256GB",
+   "desde": "2026-12-29T17:40:38+00:00"
+  },
+  {
+   "clave": "nuevos|XIAOMI 17 ULTRA (NC) 16RAM DAI|BLACK|512GB",
+   "desde": "2026-12-29T17:40:38+00:00"
+  },
+  {
+   "clave": "nuevos|XIAOMI 17T PRO 12RAM DAI|DEEP BLUE|512GB",
+   "desde": "2026-12-29T17:40:38+00:00"
+  },
+  {
+   "clave": "nuevos|XIAOMI 17T PRO 12RAM DAI|DEEP VIOLET|512GB",
+   "desde": "2026-12-29T17:40:38+00:00"
   }
  ]
 }
