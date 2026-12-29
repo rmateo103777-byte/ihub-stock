@@ -72,6 +72,28 @@
   },
   {
    "lista": "nuevos",
+   "modelo": "POCO F9 ULTRA 16RAM (NC) DAI",
+   "categoria": "android",
+   "color": "BLACK",
+   "capacidad": "512GB",
+   "bateria": 100,
+   "sim": "",
+   "precio": 1029.99,
+   "grupo": "android_alta"
+  },
+  {
+   "lista": "nuevos",
+   "modelo": "POCO F9 ULTRA 16RAM (WC) DAI",
+   "categoria": "android",
+   "color": "BLACK",
+   "capacidad": "512GB",
+   "bateria": 100,
+   "sim": "",
+   "precio": 1049.99,
+   "grupo": "android_alta"
+  },
+  {
+   "lista": "nuevos",
    "modelo": "SAMSUNG GALAXY A57 5G 8RAM DAI",
    "categoria": "android",
    "color": "AWESOME NAVY",
@@ -90,17 +112,6 @@
    "bateria": 100,
    "sim": "",
    "precio": 1365.0,
-   "grupo": "android_alta"
-  },
-  {
-   "lista": "nuevos",
-   "modelo": "XIAOMI 17T PRO 12RAM DAI",
-   "categoria": "android",
-   "color": "DEEP VIOLET",
-   "capacidad": "512GB",
-   "bateria": 100,
-   "sim": "",
-   "precio": 830.0,
    "grupo": "android_alta"
   },
   {
@@ -272,8 +283,8 @@
    "grupo": "tablet_android"
   }
  ],
- "actualizado": "2026-12-29T19:23:13+00:00",
- "revisado": "2026-12-29T19:23:13+00:00",
+ "actualizado": "2026-12-29T19:33:28+00:00",
+ "revisado": "2026-12-29T19:33:28+00:00",
  "noticias": null,
  "ingresos": [
   {
@@ -289,15 +300,19 @@
    "desde": "2026-12-23T17:18:21+00:00"
   },
   {
+   "clave": "nuevos|POCO F9 ULTRA 16RAM (NC) DAI|BLACK|512GB",
+   "desde": "2026-12-29T19:33:28+00:00"
+  },
+  {
+   "clave": "nuevos|POCO F9 ULTRA 16RAM (WC) DAI|BLACK|512GB",
+   "desde": "2026-12-29T19:33:28+00:00"
+  },
+  {
    "clave": "nuevos|SAMSUNG GALAXY A57 5G 8RAM DAI|AWESOME NAVY|256GB",
    "desde": "2026-12-29T17:40:38+00:00"
   },
   {
    "clave": "nuevos|XIAOMI 17 ULTRA (NC) 16RAM DAI|BLACK|512GB",
-   "desde": "2026-12-29T17:40:38+00:00"
-  },
-  {
-   "clave": "nuevos|XIAOMI 17T PRO 12RAM DAI|DEEP VIOLET|512GB",
    "desde": "2026-12-29T17:40:38+00:00"
   }
  ]
