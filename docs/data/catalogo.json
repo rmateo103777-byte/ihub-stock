@@ -262,6 +262,26 @@
   },
   {
    "lista": "gadgets",
+   "modelo": "MACBOOK NEO",
+   "categoria": "macbook",
+   "color": "BLUSH",
+   "capacidad": "256GB",
+   "bateria": 100,
+   "sim": "",
+   "precio": 999.99
+  },
+  {
+   "lista": "gadgets",
+   "modelo": "MACBOOK NEO",
+   "categoria": "macbook",
+   "color": "SILVER",
+   "capacidad": "256GB",
+   "bateria": 100,
+   "sim": "",
+   "precio": 999.99
+  },
+  {
+   "lista": "gadgets",
    "modelo": "REDMI PAD 2 8GB RAM",
    "categoria": "android",
    "color": "GRAPHITE GRAY",
@@ -283,8 +303,8 @@
    "grupo": "tablet_android"
   }
  ],
- "actualizado": "2026-12-30T18:24:38+00:00",
- "revisado": "2026-12-30T18:55:27+00:00",
+ "actualizado": "2026-12-30T19:05:43+00:00",
+ "revisado": "2026-12-30T19:05:43+00:00",
  "noticias": null,
  "ingresos": [
   {
@@ -306,6 +326,14 @@
   {
    "clave": "gadgets|APPLE WATCH S12 46MM|BLACK|32GB",
    "desde": "2026-12-30T16:52:13+00:00"
+  },
+  {
+   "clave": "gadgets|MACBOOK NEO|BLUSH|256GB",
+   "desde": "2026-12-30T19:05:43+00:00"
+  },
+  {
+   "clave": "gadgets|MACBOOK NEO|SILVER|256GB",
+   "desde": "2026-12-30T19:05:43+00:00"
   }
  ]
 }
