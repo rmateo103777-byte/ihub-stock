@@ -74,16 +74,6 @@
    "lista": "nuevos",
    "modelo": "IPHONE 18 PRO MAX FC",
    "categoria": "iphone",
-   "color": "BLACK",
-   "capacidad": "256GB",
-   "bateria": 100,
-   "sim": "eSIM",
-   "precio": 1789.99
-  },
-  {
-   "lista": "nuevos",
-   "modelo": "IPHONE 18 PRO MAX FC",
-   "categoria": "iphone",
    "color": "BURGUNDY",
    "capacidad": "256GB",
    "bateria": 100,
@@ -293,14 +283,10 @@
    "grupo": "tablet_android"
   }
  ],
- "actualizado": "2026-12-30T16:52:13+00:00",
- "revisado": "2026-12-30T18:14:22+00:00",
+ "actualizado": "2026-12-30T18:24:38+00:00",
+ "revisado": "2026-12-30T18:24:38+00:00",
  "noticias": null,
  "ingresos": [
-  {
-   "clave": "nuevos|IPHONE 18 PRO MAX FC|BLACK|256GB",
-   "desde": "2026-12-30T16:52:13+00:00"
-  },
   {
    "clave": "nuevos|IPHONE 18 PRO MAX FC|BURGUNDY|256GB",
    "desde": "2026-12-30T16:52:13+00:00"
