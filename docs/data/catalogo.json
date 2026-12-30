@@ -72,6 +72,26 @@
   },
   {
    "lista": "nuevos",
+   "modelo": "IPHONE 18 PRO MAX FC",
+   "categoria": "iphone",
+   "color": "BLACK",
+   "capacidad": "256GB",
+   "bateria": 100,
+   "sim": "eSIM",
+   "precio": 1789.99
+  },
+  {
+   "lista": "nuevos",
+   "modelo": "IPHONE 18 PRO MAX FC",
+   "categoria": "iphone",
+   "color": "BURGUNDY",
+   "capacidad": "256GB",
+   "bateria": 100,
+   "sim": "eSIM",
+   "precio": 1789.99
+  },
+  {
+   "lista": "nuevos",
    "modelo": "POCO F9 ULTRA 16RAM (NC) DAI",
    "categoria": "android",
    "color": "BLACK",
@@ -201,13 +221,14 @@
   },
   {
    "lista": "gadgets",
-   "modelo": "APPLE PENCIL PRO",
+   "modelo": "APPLE WATCH S12 46MM",
    "categoria": "otros",
-   "color": "WHITE",
-   "capacidad": "",
+   "color": "BLACK",
+   "capacidad": "32GB",
    "bateria": 100,
    "sim": "",
-   "precio": 165.0
+   "precio": 595.0,
+   "grupo": "watch"
   },
   {
    "lista": "gadgets",
@@ -272,8 +293,8 @@
    "grupo": "tablet_android"
   }
  ],
- "actualizado": "2026-12-29T21:57:09+00:00",
- "revisado": "2026-12-30T03:21:49+00:00",
+ "actualizado": "2026-12-30T16:52:13+00:00",
+ "revisado": "2026-12-30T16:52:13+00:00",
  "noticias": null,
  "ingresos": [
   {
@@ -289,6 +310,14 @@
    "desde": "2026-12-23T17:18:21+00:00"
   },
   {
+   "clave": "nuevos|IPHONE 18 PRO MAX FC|BLACK|256GB",
+   "desde": "2026-12-30T16:52:13+00:00"
+  },
+  {
+   "clave": "nuevos|IPHONE 18 PRO MAX FC|BURGUNDY|256GB",
+   "desde": "2026-12-30T16:52:13+00:00"
+  },
+  {
    "clave": "nuevos|POCO F9 ULTRA 16RAM (NC) DAI|BLACK|512GB",
    "desde": "2026-12-29T19:33:28+00:00"
   },
@@ -299,6 +328,10 @@
   {
    "clave": "nuevos|XIAOMI 17 ULTRA (NC) 16RAM DAI|BLACK|512GB",
    "desde": "2026-12-29T17:40:38+00:00"
+  },
+  {
+   "clave": "gadgets|APPLE WATCH S12 46MM|BLACK|32GB",
+   "desde": "2026-12-30T16:52:13+00:00"
   }
  ]
 }
