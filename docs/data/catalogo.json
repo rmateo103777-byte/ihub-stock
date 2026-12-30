@@ -54,16 +54,6 @@
    "lista": "nuevos",
    "modelo": "IPHONE 16 FC",
    "categoria": "iphone",
-   "color": "TEAL",
-   "capacidad": "128GB",
-   "bateria": 100,
-   "sim": "Chip físico",
-   "precio": 989.99
-  },
-  {
-   "lista": "nuevos",
-   "modelo": "IPHONE 16 FC",
-   "categoria": "iphone",
    "color": "ULTRAMARINE",
    "capacidad": "128GB",
    "bateria": 100,
@@ -303,8 +293,8 @@
    "grupo": "tablet_android"
   }
  ],
- "actualizado": "2026-12-30T19:05:43+00:00",
- "revisado": "2026-12-30T22:42:59+00:00",
+ "actualizado": "2026-12-30T22:53:18+00:00",
+ "revisado": "2026-12-30T22:53:18+00:00",
  "noticias": null,
  "ingresos": [
   {
